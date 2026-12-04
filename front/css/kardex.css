@@ -1,0 +1,327 @@
+/* ============================================================================
+ *  INCASA · css/kardex.css
+ *  ---------------------------------------------------------------------------
+ *  Lo propio de los módulos del KARDEX sobre los componentes existentes
+ *  (tarjeta, campo, tabla, etiqueta, subpestanas). Una sola pieza con
+ *  personalidad: la RUTA de la bobina (planta → bodega → planta), que se
+ *  repite en el formulario de movimiento y en la trazabilidad del certificado.
+ * ==========================================================================*/
+
+/* ---------- Tablas densas de reporte ---------- */
+.kx-tabla { font-size: 13.5px; }
+.kx-tabla th, .kx-tabla td { white-space: nowrap; }
+.kx-tabla td.kx-texto { white-space: normal; min-width: 220px; }
+.kx-tabla tfoot th {
+  border-top: 2px solid var(--borde-fuerte);
+  background: var(--superficie-tenue);
+  font-weight: 600;
+}
+.kx-tabla tr[data-clic] { cursor: pointer; }
+.kx-tabla tr[data-clic]:hover td { background: var(--superficie-tenue); }
+.kx-tabla .kx-grupo th {
+  background: var(--superficie-2);
+  font-family: var(--titular);
+  font-size: 15px;
+  letter-spacing: .02em;
+  text-align: left;
+}
+.kx-tabla .kx-sub { display: block; color: var(--texto-3); font-size: 12px; }
+.kx-tabla .kx-neg { color: var(--error-texto); }
+.kx-tabla .kx-pos { color: var(--ok-texto); }
+.kx-tabla tr.kx-anulado td { opacity: .55; text-decoration: line-through; }
+.kx-tipo { min-width: 38px; justify-content: center; font-family: var(--dato); font-weight: 600; }
+
+/* ---------- Encabezado de tarjeta con acciones ---------- */
+.kx-cabeza {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  padding: 16px 18px 0;
+}
+.kx-cabeza h3 { font-family: var(--titular); font-size: 20px; }
+.kx-cabeza p { color: var(--texto-2); font-size: 13px; }
+.kx-cabeza .acciones { margin-left: auto; display: flex; gap: 8px; flex-wrap: wrap; }
+
+/* ---------- Cifras resumen (sin el «número gigante»: son cifras de control) ---------- */
+.kx-cifras {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0;
+  margin: 0 0 18px;
+  background: var(--superficie);
+  border: 1px solid var(--borde);
+  border-radius: var(--r-md);
+  overflow: hidden;
+}
+.kx-cifras > div {
+  padding: 12px 16px;
+  box-shadow: 1px 0 0 var(--borde), 0 1px 0 var(--borde);
+}
+.kx-cifras dt { font-size: 12.5px; color: var(--texto-2); }
+.kx-cifras dd { font-family: var(--dato); font-size: 19px; font-weight: 500; margin-top: 2px; }
+.kx-cifras dd small { font-size: 12px; color: var(--texto-3); margin-left: 4px; font-family: var(--cuerpo); }
+.kx-cifras .kx-alerta dd { color: var(--error-texto); }
+
+/* ---------- La ruta: origen → destino ---------- */
+.kx-ruta {
+  display: flex;
+  align-items: stretch;
+  gap: 0;
+  overflow-x: auto;
+  padding: 4px 2px 10px;
+  scrollbar-width: thin;
+}
+.kx-parada {
+  position: relative;
+  flex: none;
+  min-width: 120px;
+  padding: 10px 14px;
+  border: 1px solid var(--borde);
+  border-radius: var(--r-md);
+  background: var(--superficie);
+}
+.kx-parada b {
+  display: block;
+  font-family: var(--titular);
+  font-size: 24px;
+  line-height: 1;
+  letter-spacing: .02em;
+}
+.kx-parada span { display: block; font-size: 12px; color: var(--texto-2); margin-top: 3px; }
+.kx-parada--bodega { border-color: var(--accion); box-shadow: inset 0 -3px 0 var(--accion); }
+.kx-parada--vacia b { color: var(--texto-3); }
+.kx-parada--actual { background: var(--pill-ok); }
+.kx-tramo {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-width: 96px;
+  padding: 0 6px;
+  font-size: 12px;
+  color: var(--texto-2);
+  text-align: center;
+}
+.kx-tramo::before {
+  content: "";
+  display: block;
+  width: 100%;
+  height: 2px;
+  margin: 4px 0;
+  background: linear-gradient(90deg, var(--borde-fuerte), var(--accion));
+  order: 1;
+}
+.kx-tramo .kx-tipo { order: 0; }
+.kx-tramo small { order: 2; font-family: var(--dato); }
+.kx-tramo--anulado { opacity: .45; }
+
+/* ---------- Selector de tipo de movimiento ---------- */
+.kx-tipos {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+}
+.kx-tipos label {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 12px;
+  border: 1px solid var(--borde);
+  border-radius: var(--r-md);
+  cursor: pointer;
+  background: var(--superficie);
+}
+.kx-tipos label:hover { border-color: var(--borde-fuerte); }
+.kx-tipos input { position: absolute; opacity: 0; pointer-events: none; }
+.kx-tipos label:has(input:checked) { border-color: var(--accion); box-shadow: 0 0 0 2px var(--accion) inset; }
+.kx-tipos label:has(input:focus-visible) { outline: 3px solid var(--accion); outline-offset: 2px; }
+.kx-tipos b { display: block; font-size: 14px; }
+.kx-tipos small { display: block; font-size: 12px; color: var(--texto-2); line-height: 1.35; }
+
+/* ---------- Bloque de certificado en el formulario ---------- */
+.kx-cert {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: var(--r-md);
+  background: var(--superficie-tenue);
+  font-size: 13px;
+}
+.kx-cert[hidden] { display: none; }
+.kx-cert--error { background: var(--rojo-100); color: var(--error-texto); }
+.kx-cert--ok { background: var(--pill-ok); }
+
+/* ---------- Notas de cálculo ---------- */
+.kx-notas {
+  margin: 14px 18px 18px;
+  padding-left: 18px;
+  font-size: 12.5px;
+  color: var(--texto-2);
+  max-width: 78ch;
+}
+.kx-notas li + li { margin-top: 4px; }
+
+/* ---------- Importación ---------- */
+.kx-soltar {
+  display: grid;
+  place-items: center;
+  gap: 6px;
+  padding: 28px 18px;
+  border: 2px dashed var(--borde-fuerte);
+  border-radius: var(--r-lg);
+  text-align: center;
+  color: var(--texto-2);
+  cursor: pointer;
+}
+.kx-soltar[data-sobre="si"] { border-color: var(--accion); background: var(--pill-ok); }
+.kx-soltar b { color: var(--texto); }
+
+.kx-pad { padding: 16px 18px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .kx-tramo::before { background: var(--accion); }
+}
+@media (max-width: 720px) {
+  .kx-cabeza .acciones { margin-left: 0; width: 100%; }
+  .kx-parada { min-width: 96px; }
+}
+
+.kx-sub-titulo { font-family: var(--titular); font-size: 17px; margin: 4px 0 8px; }
+.kx-cifras dd.kx-cifras__sub { font-family: var(--cuerpo); font-size: 12px; color: var(--texto-3); margin-top: 0; }
+.kx-modal .rejilla + .rejilla,
+.kx-modal .kx-ruta + .rejilla { margin-top: 14px; }
+.kx-modal .kx-ruta { margin-top: 12px; }
+.kx-cifras dd.t { font-family: var(--cuerpo); font-size: 15px; font-weight: 500; }
+.kx-soltar svg { width: 30px; height: 30px; color: var(--accion); }
+.kx-pad > .nota { margin-bottom: 14px; }
+.kx-cabeza + .tabla-scroll, .kx-cabeza + .vacio { margin-top: 10px; }
+
+/* ---- Etapa del producto (tipo TT del código contable) -------------------- */
+.kx-etapa {
+  display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 12px; line-height: 18px;
+  white-space: nowrap; background: var(--superficie-2, #eef1f4); color: var(--texto-2, #3b4652);
+  border: 1px solid var(--borde, #d8dee4);
+}
+.kx-etapa--01 { background: #eef3fb; color: #24518f; border-color: #c9d9f1; }  /* materia prima */
+.kx-etapa--02 { background: #fdf5e6; color: #8a5a06; border-color: #f0dcb2; }  /* semielaborado: en proceso */
+.kx-etapa--03 { background: #f6eef1; color: #7c3550; border-color: #e6cdd7; }  /* duro / segunda */
+.kx-etapa--04 { background: #eef6f6; color: #1f6464; border-color: #c8e2e2; }  /* regalvanizado */
+.kx-etapa--05 { background: #edf7ef; color: #23663a; border-color: #c7e5cf; }  /* producto terminado */
+.kx-etapa--06 { background: #f3f3f3; color: #555;    border-color: #dcdcdc; }  /* desperdicio */
+
+/* ---- Bloque KARDEX del pesaje --------------------------------------------- */
+.pk-registrar {
+  display: flex; gap: 10px; align-items: flex-start; margin: 4px 0 14px; cursor: pointer;
+}
+.pk-registrar input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--marca, currentColor); }
+.pk-registrar small { display: block; color: var(--texto-3); font-size: 12.5px; margin-top: 2px; }
+#kardex-pesaje .rejilla { margin-bottom: 8px; }
+
+/* ---- Carga de los datos del Excel ---------------------------------------- */
+.kx-lista-carga { margin: 8px 0 0 18px; padding: 0; display: grid; gap: 4px; font-size: 14px; }
+.kx-lista-carga--hecho { margin-top: 14px; padding: 12px 12px 12px 30px; border-radius: 10px;
+  background: var(--pill-ok, #edf7ef); color: var(--ok-texto, #23663a); }
+
+/* ---- Periodo rápido (Hoy · Semana · Mes · Año) ----------------------------- */
+.kx-chips { display: flex; flex-wrap: wrap; gap: 6px; padding: 16px 22px 0; }
+.kx-chip {
+  border: 1px solid var(--borde); background: var(--blanco, #fff); color: var(--texto-2);
+  border-radius: var(--r-full, 999px); padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer;
+  transition: background var(--sal-rapido, .15s), border-color var(--sal-rapido, .15s);
+}
+.kx-chip:hover { border-color: var(--borde-fuerte); }
+.kx-chip:focus-visible { outline: 2px solid var(--accion); outline-offset: 2px; }
+.kx-chip--activo { background: var(--pill-ambar); border-color: var(--ambar); color: var(--ambar-texto); font-weight: 600; }
+
+/* ---- Selector Semana / Mes / Año / Rango ----------------------------------- */
+.kx-segmentos { display: inline-flex; border: 1px solid var(--borde); border-radius: var(--r-md, 10px); overflow: hidden; }
+.kx-segmento { position: relative; cursor: pointer; }
+.kx-segmento input { position: absolute; opacity: 0; pointer-events: none; }
+.kx-segmento span { display: block; padding: 8px 18px; font-size: 14px; color: var(--texto-2); border-right: 1px solid var(--borde); }
+.kx-segmento:last-child span { border-right: 0; }
+.kx-segmento input:checked + span { background: var(--accion); color: var(--accion-texto, #fff); font-weight: 600; }
+.kx-segmento input:focus-visible + span { outline: 2px solid var(--accion); outline-offset: -3px; }
+.kx-periodo-texto { margin-top: 12px; color: var(--texto-2); font-size: 14px; }
+.kx-filtros-compactos .campo { flex: 1 1 150px; max-width: 220px; }
+.kx-filtros-compactos .campo:first-child { flex: 2 1 260px; max-width: none; }
+.kx-filtros-compactos > .btn { margin-left: auto; }
+
+/* ---- Pestañas de hoja, como las del libro de Excel ------------------------ */
+.kx-hojas {
+  display: flex; flex-wrap: wrap; gap: 4px; margin: 0 0 14px; padding: 6px;
+  background: var(--superficie-3, #eceff1); border: 1px solid var(--borde); border-radius: var(--r-md, 10px);
+}
+.kx-hoja {
+  border: 1px solid transparent; border-radius: 6px; padding: 6px 14px; font: inherit; font-size: 14px; font-weight: 600;
+  cursor: pointer; color: #fff; background: #555; opacity: .82; transition: opacity var(--sal-rapido, .15s), transform var(--sal-rapido, .15s);
+}
+.kx-hoja:hover { opacity: 1; }
+.kx-hoja:focus-visible { outline: 2px solid var(--accion); outline-offset: 2px; }
+.kx-hoja[aria-selected="true"] { opacity: 1; box-shadow: 0 0 0 2px var(--superficie, #fff), 0 0 0 4px var(--accion); }
+/* Colores de las pestañas del Excel «KARDEX Noviembre 3» */
+.kx-hoja--mov   { background: #1f4e3d; }
+.kx-hoja--ala   { background: #4d4d4d; }
+.kx-hoja--tre   { background: #9b2c2c; }
+.kx-hoja--gal   { background: #f4f6f3; color: #1f4e3d; border-color: #b9c7b4; }
+.kx-hoja--verde { background: #7f9a3c; }
+.kx-hoja--claro { background: #92d36e; color: #17361f; }
+.kx-hoja--cons  { background: #00a3d9; }
+.kx-hoja--des   { background: #9c8f5e; }
+.kx-hoja-ayuda { display: flex; align-items: center; gap: 6px; color: var(--texto-3); font-size: 13px; margin: -4px 0 12px; }
+.kx-hoja-ayuda svg { width: 15px; height: 15px; }
+
+/* ---- Fila para teclear como en el Excel ----------------------------------- */
+.kx-captura { padding: 14px 18px; margin-bottom: 14px; border-left: 4px solid var(--accion); }
+.kx-captura__titulo { display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; margin-bottom: 10px; }
+.kx-captura__titulo span { color: var(--texto-3); font-size: 13px; }
+.kx-captura__fila { display: flex; flex-wrap: wrap; gap: 8px; align-items: flex-end; }
+.kx-c { display: flex; flex-direction: column; gap: 3px; flex: 1 1 96px; min-width: 80px; }
+.kx-c > span { font-size: 12px; font-weight: 600; color: var(--texto-2); }
+.kx-c input, .kx-c select {
+  height: 38px; padding: 0 9px; border: 1px solid var(--campo-borde, var(--borde)); border-radius: 8px;
+  background: var(--campo-fondo, #fff); font: inherit; font-size: 14px; color: inherit; width: 100%;
+}
+.kx-c input:focus, .kx-c select:focus { outline: 2px solid var(--accion); outline-offset: 0; border-color: transparent; }
+.kx-c--base { flex: 2 1 150px; }
+.kx-c--corto { flex: 0 1 70px; min-width: 62px; }
+.kx-c--fecha { flex: 1 1 140px; }
+.kx-c__guardar { height: 38px; flex: none; }
+.kx-captura__calc { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 12px; min-height: 36px; align-items: flex-start; font-size: 13.5px; }
+.kx-calc__dato { display: flex; flex-direction: column; gap: 2px; }
+.kx-calc__dato small { color: var(--texto-3); font-size: 11.5px; }
+.kx-calc__dato--ancho { flex: 1 1 260px; }
+.kx-calc__dato small + b small, .kx-calc__dato b small { color: var(--texto-3); font-weight: 400; }
+.kx-calc__vacio { color: var(--texto-3); }
+.kx-calc__error { flex-basis: 100%; color: var(--error-texto); background: var(--pill-error); padding: 6px 10px; border-radius: 8px; }
+.kx-calc__aviso { flex-basis: 100%; color: var(--ambar-texto); background: var(--pill-ambar); padding: 6px 10px; border-radius: 8px; }
+.kx-libro td { white-space: nowrap; }
+.kx-libro td.kx-texto { white-space: normal; min-width: 220px; }
+.kx-prueba { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; margin-top: 16px; padding: 12px 14px;
+  border: 1px dashed var(--borde-fuerte); border-radius: 10px; }
+.kx-prueba span { color: var(--texto-3); font-size: 13px; flex: 1 1 260px; }
+.kx-prueba label { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.kx-prueba input { width: 70px; height: 34px; padding: 0 8px; border: 1px solid var(--campo-borde, var(--borde)); border-radius: 8px; font: inherit; }
+.kx-peligro { border-color: var(--rojo-300, #f0b4b4); }
+.kx-peligro p { margin: 6px 0 12px; color: var(--texto-2); }
+.kx-calc__dato .kx-etapa { align-self: flex-start; margin-top: 3px; }
+.kx-libro td.kx-texto .kx-etapa { margin-top: 3px; }
+
+/* ---- Hojas: colores que faltaban y la fila «Además» ------------------------ */
+.kx-hoja--amarillo { background: #ffe94a; color: #3a3200; }
+.kx-hoja--neutro   { background: #ffffff; color: #333; border-color: #c9ced3; }
+.kx-hoja--gal      { background: #92d050; color: #17361f; border-color: transparent; }
+.kx-hoja--sistema  { background: transparent; color: var(--texto-2); border-color: var(--borde); font-weight: 500; opacity: 1; }
+.kx-hoja--sistema:hover { border-color: var(--borde-fuerte); }
+.kx-hoja--sistema[aria-selected="true"] { background: var(--accion); color: var(--accion-texto, #fff); border-color: transparent; box-shadow: none; }
+.kx-hojas + .kx-hojas--sistema { margin-top: -8px; }
+.kx-hojas--sistema { background: transparent; border-style: dashed; align-items: center; }
+.kx-hojas__rotulo { font-size: 12px; font-weight: 600; color: var(--texto-3); padding: 0 6px 0 4px; }
+.kx-modo { margin: 0 0 14px; }
+.kx-hoja-ayuda b { color: var(--texto-2); }

@@ -107,6 +107,20 @@ public class Pesaje {
 
     protected Pesaje() { }
 
+    @Column(name = "lectura_id", length = 36, updatable = false)
+    private String lecturaId;
+    @Column(name = "modelo_captura", length = 170, updatable = false)
+    private String modeloCaptura;
+    @Column(name = "capacidad_captura", precision = 10, scale = 2, updatable = false)
+    private BigDecimal capacidadCaptura;
+    @Column(name = "division_captura", precision = 10, scale = 3, updatable = false)
+    private BigDecimal divisionCaptura;
+    void fijarLectura(String id, Instant instante) { lecturaId = id; if (instante != null) capturadoEn = instante; }
+    public String getLecturaId() { return lecturaId; }
+    public String getModeloCaptura() { return modeloCaptura == null ? bascula.modeloCompleto() : modeloCaptura; }
+    public BigDecimal getCapacidadCaptura() { return capacidadCaptura == null ? bascula.getCapacidadKg() : capacidadCaptura; }
+    public BigDecimal getDivisionCaptura() { return divisionCaptura == null ? bascula.getDivisionKg() : divisionCaptura; }
+
     Pesaje(String folio, Produccion produccion, TipoPesaje tipo, Bascula bascula, Usuario operario,
            BigDecimal bruto, BigDecimal tara, boolean estable, String origenLectura) {
         Instant ahora = Instant.now();
@@ -114,6 +128,9 @@ public class Pesaje {
         this.produccion = produccion;
         this.tipo = tipo;
         this.bascula = bascula;
+        this.modeloCaptura = bascula.modeloCompleto();
+        this.capacidadCaptura = bascula.getCapacidadKg();
+        this.divisionCaptura = bascula.getDivisionKg();
         this.operarioId = operario.getId();
         this.operario = operario.nombreCompleto();
         this.pesoBruto = bruto;

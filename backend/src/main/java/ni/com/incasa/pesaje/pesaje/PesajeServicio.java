@@ -31,15 +31,24 @@ public class PesajeServicio {
     private final CatalogoServicio catalogos;
     private final Auditor auditor;
     private final boolean aceptarSimulador;
+    private final ni.com.incasa.pesaje.bascula.ServicioSerie serie;
+    private final ni.com.incasa.pesaje.kardex.MovimientoRepositorio movimientos;
+    private final ni.com.incasa.pesaje.kardex.MovimientoServicio kardex;
 
     public PesajeServicio(PesajeRepositorio pesajes, ProduccionServicio producciones,
                           CatalogoServicio catalogos, Auditor auditor,
-                          @Value("${incasa.pesaje.aceptar-simulador}") boolean aceptarSimulador) {
+                          @Value("${incasa.pesaje.aceptar-simulador}") boolean aceptarSimulador,
+                          ni.com.incasa.pesaje.bascula.ServicioSerie serie,
+                          ni.com.incasa.pesaje.kardex.MovimientoRepositorio movimientos,
+                          ni.com.incasa.pesaje.kardex.MovimientoServicio kardex) {
         this.pesajes = pesajes;
         this.producciones = producciones;
         this.catalogos = catalogos;
         this.auditor = auditor;
         this.aceptarSimulador = aceptarSimulador;
+        this.serie = serie;
+        this.movimientos = movimientos;
+        this.kardex = kardex;
     }
 
     /* ====================================================================
@@ -72,6 +81,16 @@ public class PesajeServicio {
         Bascula bascula = catalogos.basculaActiva();
         BigDecimal bruto = unDecimal(p.pesoBruto());
         BigDecimal tara = unDecimal(p.tara());
+        String lecturaId = null;
+        java.time.Instant instanteLectura = null;
+        if (Planta.ORIGEN_CONECTADA.equals(origen)) {
+            var lectura = serie.consumir(p.lecturaId(), bascula, s.usuario().getId());
+            bruto = BigDecimal.valueOf(lectura.bruto()).setScale(1, RoundingMode.UNNECESSARY);
+            tara = BigDecimal.valueOf(lectura.tara()).setScale(1, RoundingMode.UNNECESSARY);
+            estable = lectura.estable();
+            lecturaId = lectura.lecturaId();
+            instanteLectura = lectura.ts();
+        }
 
         if (bruto.signum() <= 0) {
             throw ApiExcepcion.validacion("pesoBruto", "El peso bruto debe ser mayor que cero");
@@ -96,7 +115,14 @@ public class PesajeServicio {
         r.setCodigoBobina(bobina);
         r.setCantidad(tipo == TipoPesaje.SALIDA ? cantidadProducida(produccion, p.cantidad(), r.getPesoNeto()) : null);
         r.setObservaciones(Texto.opcional(p.observaciones()));
+        r.fijarLectura(lecturaId, instanteLectura);
         pesajes.save(r);
+        auditor.anotar(s.usuario(), "CAPTURAR_PESAJE", "pesaje", r.getId(),
+                r.getFolio() + " · origen " + origen + (lecturaId == null ? "" : " · lectura " + lecturaId));
+
+        // El mismo pesaje queda registrado en el KARDEX (turno, máquina,
+        // certificado). Si el movimiento no es válido se revierte todo.
+        if (p.kardex() != null) kardex.desdePesaje(s, r, produccion, p.kardex());
 
         // Una salida puede completar lo pedido y cerrar la producción sola.
         Cierre cierre = tipo == TipoPesaje.SALIDA ? producciones.evaluarCierre(produccion, s.usuario()) : null;
@@ -148,6 +174,10 @@ public class PesajeServicio {
     public void anular(SesionActual s, Long id, String motivo) {
         s.exigir(Permiso.CORREGIR);
         Pesaje r = cargar(id);
+        if (movimientos.vigentesConPesaje(id) > 0) {
+            throw new ApiExcepcion(org.springframework.http.HttpStatus.CONFLICT, "PESAJE_EN_KARDEX",
+                    "El pesaje " + r.getFolio() + " respalda un movimiento del KARDEX: anula primero ese movimiento");
+        }
         String m = Texto.opcional(motivo);
         if (m == null) m = "Baja desde el historial";
         if (m.length() > 300) m = m.substring(0, 300);
@@ -207,6 +237,7 @@ public class PesajeServicio {
 
     /** La celda no resuelve centésimas: el peso se guarda con un decimal. */
     private static BigDecimal unDecimal(Double kg) {
+        if (kg == null || !Double.isFinite(kg)) throw ApiExcepcion.validacion("pesoBruto", "Peso inválido");
         return BigDecimal.valueOf(kg).setScale(1, RoundingMode.HALF_UP);
     }
 }

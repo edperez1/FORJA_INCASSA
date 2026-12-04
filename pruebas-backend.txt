@@ -1,0 +1,282 @@
+[INFO] Scanning for projects...
+[INFO] Loaded 24675 auto-discovered prefixes for remote repository central (prefixes-central.txt)
+[INFO] 
+[INFO] ------------------------< ni.com.incasa:pesaje >------------------------
+[INFO] Building INCASA Sistema de Pesaje 3.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] Loaded 24675 auto-discovered prefixes for remote repository maven-central (prefixes-maven-central.txt)
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to flyway-community-db-support (https://maven.pkg.github.com/flyway/flyway-community-db-support): HTTP Status: 401
+[WARNING] Could not transfer metadata /.meta/prefixes.txt from/to MavenFeed (https://red-gate.pkgs.visualstudio.com/MavenFeed/_packaging/MavenFeed/maven/v1/): HTTP Status: 401
+[INFO] 
+[INFO] --- resources:3.5.0:resources (default-resources) @ pesaje ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] Copying 101 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.15.0:compile (default-compile) @ pesaje ---
+[INFO] Loaded 64 auto-discovered prefixes for remote repository apache.snapshots (prefixes-apache.snapshots.txt)
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 122 source files with javac [debug parameters release 21] to target\classes
+[INFO] /C:/lokito/Forja/FORJA_INCASSA/FORJA_INCASSA/backend/src/main/java/ni/com/incasa/pesaje/kardex/CertificadoServicio.java: Some input files use or override a deprecated API.
+[INFO] /C:/lokito/Forja/FORJA_INCASSA/FORJA_INCASSA/backend/src/main/java/ni/com/incasa/pesaje/kardex/CertificadoServicio.java: Recompile with -Xlint:deprecation for details.
+[INFO] 
+[INFO] --- resources:3.5.0:testResources (default-testResources) @ pesaje ---
+[INFO] Copying 1 resource from src\test\resources to target\test-classes
+[INFO] 
+[INFO] --- compiler:3.15.0:testCompile (default-testCompile) @ pesaje ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 6 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] /C:/lokito/Forja/FORJA_INCASSA/FORJA_INCASSA/backend/src/test/java/ni/com/incasa/pesaje/ContratoApiTest.java: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\backend\src\test\java\ni\com\incasa\pesaje\ContratoApiTest.java uses unchecked or unsafe operations.
+[INFO] /C:/lokito/Forja/FORJA_INCASSA/FORJA_INCASSA/backend/src/test/java/ni/com/incasa/pesaje/ContratoApiTest.java: Recompile with -Xlint:unchecked for details.
+[INFO] 
+[INFO] --- surefire:3.5.6:test (default-test) @ pesaje ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ni.com.incasa.pesaje.bascula.ArranqueSinBasculaTest
+19:29:46.888 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ni.com.incasa.pesaje.bascula.ArranqueSinBasculaTest]: ArranqueSinBasculaTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:29:47.012 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ni.com.incasa.pesaje.PesajeApplication for test class ni.com.incasa.pesaje.bascula.ArranqueSinBasculaTest
+19:29:47.076 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ni.com.incasa.pesaje.bascula.ArranqueSinBasculaTest]: ArranqueSinBasculaTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+19:29:47.077 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ni.com.incasa.pesaje.PesajeApplication for test class ni.com.incasa.pesaje.bascula.ArranqueSinBasculaTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-28T19:29:47.362-06:00  INFO 5400 --- [incasa-pesaje] [           main] n.c.i.p.bascula.ArranqueSinBasculaTest   : Starting ArranqueSinBasculaTest using Java 25.0.3 with PID 5400 (started by ervin in C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\backend)
+2026-11-28T19:29:47.363-06:00  INFO 5400 --- [incasa-pesaje] [           main] n.c.i.p.bascula.ArranqueSinBasculaTest   : The following 1 profile is active: "test"
+2026-11-28T19:29:47.948-06:00  INFO 5400 --- [incasa-pesaje] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-28T19:29:48.020-06:00  INFO 5400 --- [incasa-pesaje] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 66 ms. Found 21 JPA repository interfaces.
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+OpenJDK 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+WARNING: A Java agent has been loaded dynamically (C:\Users\ervin\.m2\repository\net\bytebuddy\byte-buddy-agent\1.18.11\byte-buddy-agent-1.18.11.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+2026-11-28T19:29:49.000-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-11-28T19:29:49.013-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-11-28T19:29:49.013-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.24]
+2026-11-28T19:29:49.061-06:00  INFO 5400 --- [incasa-pesaje] [           main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1678 ms
+2026-11-28T19:29:50.226-06:00  INFO 5400 --- [incasa-pesaje] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-11-28T19:29:51.143-06:00  INFO 5400 --- [incasa-pesaje] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:arranque user=SA
+2026-11-28T19:29:51.149-06:00  INFO 5400 --- [incasa-pesaje] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-11-28T19:29:51.221-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:arranque (H2 2.4)
+2026-11-28T19:29:51.446-06:00  WARN 5400 --- [incasa-pesaje] [           main] o.f.c.internal.database.base.Database    : Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026-11-28T19:29:51.570-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2026-11-28T19:29:51.578-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 9 migrations (execution time 00:00.065s)
+2026-11-28T19:29:51.595-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2026-11-28T19:29:51.673-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": << Empty Schema >>
+2026-11-28T19:29:51.738-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "1 - esquema inicial"
+2026-11-28T19:29:51.923-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "2 - permisos y cantidad"
+2026-11-28T19:29:52.017-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "3 - cantidad salidas"
+2026-11-28T19:29:52.041-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "4 - conexion y trazabilidad bascula"
+2026-11-28T19:29:52.151-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "5 - kardex catalogos"
+2026-11-28T19:29:52.537-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "6 - kardex catalogo inicial"
+2026-11-28T19:29:53.274-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "7 - kardex movimientos"
+2026-11-28T19:29:53.373-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "8 - kardex codigo alterno"
+2026-11-28T19:29:53.503-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "9 - kardex auditoria catalogo"
+2026-11-28T19:29:53.700-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 9 migrations to schema "PUBLIC", now at version v9 (execution time 00:01.579s)
+2026-11-28T19:29:54.780-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-28T19:29:54.959-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.4.5.Final
+2026-11-28T19:29:56.006-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-28T19:29:56.209-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:arranque]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: ARRANQUE/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-28T19:30:00.855-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-28T19:30:00.940-06:00  INFO 5400 --- [incasa-pesaje] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T19:30:01.299-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-11-28T19:30:07.424-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-11-28T19:30:08.482-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 57113 (http) with context path '/'
+2026-11-28T19:30:08.504-06:00  INFO 5400 --- [incasa-pesaje] [           main] n.c.i.p.bascula.ArranqueSinBasculaTest   : Started ArranqueSinBasculaTest in 21.383 seconds (process running for 22.303)
+2026-11-28T19:30:08.565-06:00  WARN 5400 --- [incasa-pesaje] [   incasa-serie] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial AUTO: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: No se detect¢ el adaptador configurado
+2026-11-28T19:30:09.259-06:00  INFO 5400 --- [incasa-pesaje] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-28T19:30:09.261-06:00  INFO 5400 --- [incasa-pesaje] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-11-28T19:30:09.265-06:00  INFO 5400 --- [incasa-pesaje] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2026-11-28T19:30:10.082-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: Fallo de prueba controlado
+2026-11-28T19:30:10.644-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: Fallo de prueba controlado
+2026-11-28T19:30:10.676-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: Fallo de prueba controlado
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 23.95 s -- in ni.com.incasa.pesaje.bascula.ArranqueSinBasculaTest
+[INFO] Running ni.com.incasa.pesaje.bascula.ServicioSerieTest
+2026-11-28T19:30:13.483-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: Cable retirado
+2026-11-28T19:30:14.234-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial AUTO: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: El adaptador dej¢ de estar disponible
+2026-11-28T19:30:14.285-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: cable retirado
+2026-11-28T19:30:14.400-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: COM3
+2026-11-28T19:30:14.426-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: fallo controlado
+2026-11-28T19:30:14.428-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: fallo controlado
+2026-11-28T19:30:14.441-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM3: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: fallo controlado
+2026-11-28T19:30:15.012-06:00  WARN 5400 --- [incasa-pesaje] [           main] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial NO_ES_UN_COM: ni.com.incasa.pesaje.comun.ApiExcepcion: Par metros seriales inv lidos
+[INFO] Tests run: 30, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 4.286 s -- in ni.com.incasa.pesaje.bascula.ServicioSerieTest
+[INFO] Running ni.com.incasa.pesaje.ContratoApiTest
+2026-11-28T19:30:15.139-06:00  INFO 5400 --- [incasa-pesaje] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ni.com.incasa.pesaje.ContratoApiTest]: ContratoApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-28T19:30:16.235-06:00  INFO 5400 --- [incasa-pesaje] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ni.com.incasa.pesaje.PesajeApplication for test class ni.com.incasa.pesaje.ContratoApiTest
+2026-11-28T19:30:16.242-06:00  INFO 5400 --- [incasa-pesaje] [           main] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [ni.com.incasa.pesaje.ContratoApiTest]: ContratoApiTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-11-28T19:30:16.329-06:00  INFO 5400 --- [incasa-pesaje] [           main] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration ni.com.incasa.pesaje.PesajeApplication for test class ni.com.incasa.pesaje.ContratoApiTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v4.1.1)
+
+2026-11-28T19:30:17.240-06:00  INFO 5400 --- [incasa-pesaje] [           main] ni.com.incasa.pesaje.ContratoApiTest     : Starting ContratoApiTest using Java 25.0.3 with PID 5400 (started by ervin in C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\backend)
+2026-11-28T19:30:17.241-06:00  INFO 5400 --- [incasa-pesaje] [           main] ni.com.incasa.pesaje.ContratoApiTest     : The following 1 profile is active: "test"
+2026-11-28T19:30:18.606-06:00  INFO 5400 --- [incasa-pesaje] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-28T19:30:18.775-06:00  INFO 5400 --- [incasa-pesaje] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 160 ms. Found 21 JPA repository interfaces.
+2026-11-28T19:30:19.887-06:00  INFO 5400 --- [incasa-pesaje] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Starting...
+2026-11-28T19:30:19.898-06:00  INFO 5400 --- [incasa-pesaje] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-2 - Added connection conn10: url=jdbc:h2:mem:incasa user=SA
+2026-11-28T19:30:19.899-06:00  INFO 5400 --- [incasa-pesaje] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-2 - Start completed.
+2026-11-28T19:30:19.901-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.flywaydb.core.FlywayExecutor         : Database: jdbc:h2:mem:incasa (H2 2.4)
+2026-11-28T19:30:19.942-06:00  WARN 5400 --- [incasa-pesaje] [           main] o.f.c.internal.database.base.Database    : Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026-11-28T19:30:19.976-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Schema history table "PUBLIC"."flyway_schema_history" does not exist yet
+2026-11-28T19:30:19.977-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbValidate     : Successfully validated 9 migrations (execution time 00:00.028s)
+2026-11-28T19:30:19.981-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.c.i.s.JdbcTableSchemaHistory         : Creating Schema History table "PUBLIC"."flyway_schema_history" ...
+2026-11-28T19:30:20.130-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Current version of schema "PUBLIC": << Empty Schema >>
+2026-11-28T19:30:20.168-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "1 - esquema inicial"
+2026-11-28T19:30:20.484-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "2 - permisos y cantidad"
+2026-11-28T19:30:20.569-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "3 - cantidad salidas"
+2026-11-28T19:30:20.581-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "4 - conexion y trazabilidad bascula"
+2026-11-28T19:30:20.656-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "5 - kardex catalogos"
+2026-11-28T19:30:20.901-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "6 - kardex catalogo inicial"
+2026-11-28T19:30:21.383-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "7 - kardex movimientos"
+2026-11-28T19:30:21.490-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "8 - kardex codigo alterno"
+2026-11-28T19:30:21.562-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Migrating schema "PUBLIC" to version "9 - kardex auditoria catalogo"
+2026-11-28T19:30:21.685-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.f.core.internal.command.DbMigrate      : Successfully applied 9 migrations to schema "PUBLIC", now at version v9 (execution time 00:01.312s)
+2026-11-28T19:30:21.930-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-11-28T19:30:22.048-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-28T19:30:22.054-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:h2:mem:incasa]
+	Database driver: H2 JDBC Driver
+	Database dialect: H2Dialect
+	Database version: 2.4.240
+	Default catalog/schema: INCASA/PUBLIC
+	Autocommit mode: undefined/unknown
+	Isolation level: READ_COMMITTED [default READ_COMMITTED]
+	JDBC fetch size: 100
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-28T19:30:23.057-06:00  INFO 5400 --- [incasa-pesaje] [           main] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-28T19:30:23.069-06:00  INFO 5400 --- [incasa-pesaje] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-28T19:30:24.597-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-11-28T19:30:24.871-06:00  INFO 5400 --- [incasa-pesaje] [           main] ni.com.incasa.pesaje.ContratoApiTest     : Started ContratoApiTest in 8.5 seconds (process running for 38.669)
+2026-11-28T19:30:24.876-06:00  WARN 5400 --- [incasa-pesaje] [   incasa-serie] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial AUTO: ni.com.incasa.pesaje.bascula.PuertoSerie$Fallo: No se detect¢ el adaptador configurado
+2026-11-28T19:30:24.906-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:24.907-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:24.908-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:27.343-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:27.343-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:27.345-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:28.015-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:28.016-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:28.020-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-11-28T19:30:29.069-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:29.070-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:29.071-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:30.187-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:30.187-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:30.189-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-28T19:30:30.635-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:30.645-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:30.668-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 8 ms
+2026-11-28T19:30:32.999-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:32.999-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:33.002-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:33.034-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:33.034-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:33.035-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:33.492-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:33.492-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:33.494-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:34.939-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:34.940-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:34.941-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:35.050-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:35.050-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:35.052-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-28T19:30:35.635-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:35.635-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:35.636-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:36.371-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:36.373-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:36.375-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:37.614-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:37.615-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:37.618-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-28T19:30:38.103-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:38.103-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:38.106-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-28T19:30:39.411-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:39.412-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:39.413-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:39.658-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:39.658-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:39.659-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:40.787-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:40.788-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:40.789-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:41.893-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:41.894-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:41.898-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 4 ms
+2026-11-28T19:30:42.377-06:00  WARN 5400 --- [incasa-pesaje] [   incasa-serie] n.c.incasa.pesaje.bascula.ServicioSerie  : Fallo serial COM99: java.lang.NullPointerException: Cannot read the array length because "bytes" is null
+2026-11-28T19:30:42.408-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:42.408-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:42.410-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-28T19:30:43.586-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:43.586-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:43.588-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:44.223-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:44.223-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:44.225-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-28T19:30:44.285-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:44.285-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:44.289-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 3 ms
+2026-11-28T19:30:44.321-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:44.321-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:44.323-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-28T19:30:44.455-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:44.455-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:44.457-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 2 ms
+2026-11-28T19:30:44.480-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:44.481-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:44.483-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+2026-11-28T19:30:46.358-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.b.t.m.w.SpringBootMockServletContext : Initializing Spring TestDispatcherServlet ''
+2026-11-28T19:30:46.358-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Initializing Servlet ''
+2026-11-28T19:30:46.359-06:00  INFO 5400 --- [incasa-pesaje] [           main] o.s.t.web.servlet.TestDispatcherServlet  : Completed initialization in 1 ms
+[INFO] Tests run: 27, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 31.38 s -- in ni.com.incasa.pesaje.ContratoApiTest
+[INFO] Running ni.com.incasa.pesaje.kardex.ExportadorKardexTest
+    filas exportadas: 5316 ú no importables (peso 0): 5
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.463 s -- in ni.com.incasa.pesaje.kardex.ExportadorKardexTest
+[INFO] Running ni.com.incasa.pesaje.kardex.KardexExcelVerificacionTest
+[INFO] Tests run: 10, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.368 s -- in ni.com.incasa.pesaje.kardex.KardexExcelVerificacionTest
+[INFO] Running ni.com.incasa.pesaje.kardex.LectorKardexCsvTest
+[INFO] Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.022 s -- in ni.com.incasa.pesaje.kardex.LectorKardexCsvTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 75, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:45 min
+[INFO] Finished at: 2026-11-28T19:30:48-06:00
+[INFO] ------------------------------------------------------------------------

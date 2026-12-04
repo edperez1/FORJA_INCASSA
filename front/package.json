@@ -5,6 +5,7 @@
   "type": "module",
   "description": "INCASA · Sistema de Pesaje — acero y alambrón · Industria Centroamericana, S.A.",
   "scripts": {
+    "test": "node --test tests/*.test.js",
     "dev": "vite",
     "build": "vite build",
     "build:java": "vite build --outDir ../backend/src/main/resources/static --emptyOutDir",

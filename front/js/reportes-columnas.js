@@ -9,6 +9,7 @@
  *  ==========================================================================*/
 
 import { kg, fechaHora } from './ui.js';
+import { descripcionOrigen } from './origen-peso.js';
 
 /** Nombre legible del tipo de pesaje. */
 export const NOMBRE_TIPO = {
@@ -47,7 +48,7 @@ export const COLUMNAS = [
   { titulo: 'Neto (kg)',      ancho: 19, valor: r => kg(r.pesoNeto), num: true },
   // Sólo las salidas: el producto que dejaron, en la unidad de su producción.
   { titulo: 'Producido',      ancho: 20, valor: r => (r.cantidad != null ? `${r.cantidad} ${r.unidadProduccion || ''}` : ''), num: true },
-  { titulo: 'Observaciones',  ancho: 30, valor: r => r.observaciones || '' }
+  { titulo: 'Observaciones / origen', ancho: 30, valor: r => [r.observaciones, descripcionOrigen(r)].filter(Boolean).join(' · ') }
 ];
 
 /** Ancho imprimible del A4 apaisado con los márgenes del reporte. */

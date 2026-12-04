@@ -21,9 +21,16 @@
     <!-- 21 es LTS. El JDK instalado es 24, que compila sin problema contra 21. -->
     <java.version>21</java.version>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+    <!-- Permite compilar en otra salida si Windows mantiene un JAR en uso. -->
+    <incasa.build.directory>${project.basedir}/target</incasa.build.directory>
   </properties>
 
   <dependencies>
+    <dependency>
+      <groupId>com.fazecast</groupId>
+      <artifactId>jSerialComm</artifactId>
+      <version>2.11.4</version>
+    </dependency>
     <dependency>
       <groupId>org.springframework.boot</groupId>
       <artifactId>spring-boot-starter-web</artifactId>
@@ -74,23 +81,23 @@
       <artifactId>spring-boot-starter-test</artifactId>
       <scope>test</scope>
     </dependency>
-    <!-- Las pruebas corren sobre H2 en modo SQL Server: no tocan la base real -->
+    <!-- H2 en modo SQL Server: pruebas y perfil «escritorio» del instalador de demostración -->
     <dependency>
       <groupId>com.h2database</groupId>
       <artifactId>h2</artifactId>
-      <scope>test</scope>
+      <scope>runtime</scope>
     </dependency>
 
     <!-- =====================================================================
          PENDIENTES (anadir cuando toque, no antes):
 
-           com.fazecast:jSerialComm       lectura del puerto serie del Hiweight X10
            org.apache.pdfbox / openhtmltopdf  certificado y ticket en PDF
                                           (hoy los arma el navegador con jsPDF)
          ===================================================================== -->
   </dependencies>
 
   <build>
+    <directory>${incasa.build.directory}</directory>
     <plugins>
       <plugin>
         <groupId>org.springframework.boot</groupId>

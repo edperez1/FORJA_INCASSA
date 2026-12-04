@@ -1,0 +1,53 @@
+{
+  "htmlHttpIgualJar": true,
+  "baseDePrueba": "H2 temporal, sin modificar SQL Server de planta",
+  "jar": "backend/target-panel/pesaje-3.0.0.jar",
+  "lector": "jSerialComm real",
+  "sha256": "6486FDE063D6764E8545C703D7AC327317DF15868F3DCA6782C0706C4949EBC8",
+  "version": "bascula-x10-usb-v3",
+  "fecha": "2026-10-29",
+  "dispositivos": [],
+  "pruebasFrontend": 19,
+  "bundle": "/assets/panel-blRvZQBB.js",
+  "equipo": {
+    "id": 1,
+    "codigo": "BASC-01",
+    "marca": "Hiweight",
+    "modelo": "X10",
+    "modeloCompleto": "Hiweight X10",
+    "capacidadKg": 4600.0,
+    "divisionKg": 0.5,
+    "tipo": "plataforma",
+    "unidad": "kg"
+  },
+  "jsHttpIgualJar": true,
+  "estado": {
+    "tipo": "estado",
+    "estado": "PUERTO_INEXISTENTE",
+    "puerto": "AUTO",
+    "tramas": [],
+    "errores": [],
+    "estadoFisico": "DESCONECTADA",
+    "capturaFisicaHabilitada": false,
+    "vigenciaMs": 3000,
+    "puertoConfigurado": "AUTO",
+    "dispositivos": []
+  },
+  "perfilProvisional": {
+    "puerto": "AUTO",
+    "baudios": 9600,
+    "bits": 8,
+    "paridad": 0,
+    "parada": 1,
+    "flujo": 0,
+    "terminador": "AUTO",
+    "parser": "AUTO",
+    "formato": "(?<estado>ST|US),(?<bruto>[+-]?[0-9]+(?:\\.[0-9]+)?),(?<tara>[+]?[0-9]+(?:\\.[0-9]+)?),(?<unidad>kg)",
+    "unidad": "kg",
+    "estable": "ST",
+    "esperaMs": 3000,
+    "reconexionMs": 5000
+  },
+  "pruebasBackend": 51,
+  "reempaquetadoFinal": "Solo se retiró la división no confirmada de la página de acceso; el HTML y JavaScript de Pesaje verificados por HTTP se conservan."
+}

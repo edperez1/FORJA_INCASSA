@@ -1,0 +1,40 @@
+﻿INCASA - SISTEMA DE PESAJE Y KARDEX (version de demostracion 3.1.0)
+====================================================
+
+No necesitas instalar nada mas: Java y la base de datos ya vienen incluidos.
+
+1. ABRIR
+   Instala con doble clic en FORJA_2.exe (Siguiente, Siguiente, Instalar).
+   Luego doble clic en "INCASA" (acceso directo del Escritorio, o INCASA.exe).
+   Espera unos 15 segundos: aparece un icono junto al reloj de Windows
+   y el navegador se abre solo.
+
+2. USUARIOS Y CONTRASEÑAS (ya vienen creados)
+
+   Usuario      Contraseña   Rol
+   ----------   ----------   ---------------------------------------
+   admin        Forja2026    Propietario: todo, incluida Administración
+   supervisor   Forja2026    Supervisor: pesar, corregir y anular
+   operario     Forja2026    Operario: pesar y terminar producciones
+
+   Puedes cambiar tu contraseña en "Mi perfil".
+   Estas cuentas son solo de esta version de prueba, no de la planta.
+
+3. KARDEX
+   Menu KARDEX -> pestaña "Cargar y borrar datos" -> "Cargar los datos del Excel"
+   para ver los movimientos reales de noviembre (KARDEX Noviembre 3).
+   OJO: son 5,316 movimientos y tarda unos 10 minutos. Presiona el boton
+   UNA sola vez y espera, sin cerrar ni recargar la pagina.
+   Ahi mismo puedes borrarlos para empezar limpio.
+
+4. PESAR SIN BASCULA
+   Esta version simula la bascula: puedes pesar y generar certificados
+   para practicar. Ningun dato sale de tu computadora.
+
+5. CERRAR
+   Clic derecho en el icono INCASA junto al reloj -> "Cerrar INCASA".
+   Cerrar el navegador NO apaga el sistema.
+
+6. VOLVER A EMPEZAR DE CERO
+   Cierra INCASA y borra la carpeta:  %LOCALAPPDATA%\INCASA-Pesaje
+   (pegalo en la barra de direcciones del Explorador).

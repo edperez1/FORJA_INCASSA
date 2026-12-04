@@ -25,6 +25,10 @@ public enum Permiso {
     GESTIONAR_CATALOGOS(false),
     /** Registro de auditoría. */
     VER_AUDITORIA(false),
+    /** KARDEX: entradas, salidas, devoluciones, traslados, terminados, desperdicios y certificados. */
+    REGISTRAR_MOVIMIENTOS(false),
+    /** KARDEX: periodos, inventario físico y ajustes, consumo contable e importación. */
+    GESTIONAR_INVENTARIO(false),
     /** Crear y editar administradores. Sólo el propietario. */
     GESTIONAR_ADMINISTRADORES(true),
     /** Decidir qué puede hacer cada rol. Sólo el propietario. */

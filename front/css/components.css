@@ -5,28 +5,30 @@
    ==========================================================================*/
 
 /* ============ MARCA ========================================
-   El logotipo oficial (`public/logo-incasa.jpg`) YA contiene el texto
-   «INCASA · Industria Centroamericana, S.A.», así que nunca se repite al lado.
-   Sólo se le acompaña del nombre del sistema cuando hace falta contexto.
-
-   El JPG tiene fondo opaco #48555D, así que se presenta como una placa con
-   esquinas redondeadas: en la barra lateral se funde con el pizarra y sobre
-   blanco se lee como un distintivo deliberado, no como un recorte. */
+   Logotipo FORJA en PNG con fondo transparente (`public/`):
+     · logo-forja.png            amarillo #EED601 · sobre fondos oscuros
+     · logo-forja-verde.png      verde #00361F    · sobre blanco (ticket PDF)
+     · isotipo-forja(-verde).png sólo el yunque, para espacios bajos
+     · favicon-forja.png         pestaña del navegador
+   El logotipo ya dice «FORJA»: al lado sólo va el nombre del módulo.
+   Se ajusta por ALTO y el ancho sale solo (el logo es apaisado). */
 
 .marca { display: flex; align-items: center; gap: 14px; min-width: 0; }
 
 .marca__logo {
   flex: none;
   display: block;
-  width: 52px;
+  width: auto;
   height: 52px;
   object-fit: contain;
-  background: var(--logo-fondo);
-  border-radius: var(--r-md);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, .25);
 }
-.marca__logo--sm { width: 44px; height: 44px; border-radius: var(--r-sm); }
-.marca__logo--lg { width: 76px; height: 76px; border-radius: var(--r-lg); }
+.marca__logo--sm { height: 44px; }
+.marca__logo--lg { height: 76px; }
+
+/* La barra superior es clara u oscura según el tema: el logo cambia de color. */
+.marca__logo--tema-oscuro { display: none; }
+:root[data-tema="oscuro"] .marca__logo--tema-claro  { display: none; }
+:root[data-tema="oscuro"] .marca__logo--tema-oscuro { display: block; }
 
 .marca__texto { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
 .marca__sistema {
@@ -76,18 +78,18 @@
 .btn--primario {
   background: var(--accion);
   color: var(--accion-texto);
-  box-shadow: 0 2px 10px rgba(0, 135, 68, .26);
+  box-shadow: 0 2px 10px rgba(1, 122, 52, .26);
 }
 .btn--primario:hover:not(:disabled) {
   background: var(--accion-hover);
-  box-shadow: 0 6px 18px rgba(0, 135, 68, .34);
+  box-shadow: 0 6px 18px rgba(1, 122, 52, .34);
 }
 
 /* Pizarra: acción secundaria de peso (exportar, generar). */
 .btn--pizarra {
   background: var(--pz-700);
   color: #fff;
-  box-shadow: 0 2px 10px rgba(45, 53, 57, .24);
+  box-shadow: 0 2px 10px rgba(21, 37, 37, .24);
 }
 .btn--pizarra:hover:not(:disabled) { background: var(--pz-850); }
 
@@ -95,12 +97,12 @@
    contingencia). No se usa como acción genérica. */
 .btn--ambar {
   background: linear-gradient(180deg, var(--ambar) 0%, var(--ambar-700) 100%);
-  color: #3a2a00;
-  box-shadow: 0 2px 12px rgba(244, 180, 0, .3);
+  color: #2b2700;
+  box-shadow: 0 2px 12px rgba(238, 214, 1, .3);
 }
 .btn--ambar:hover:not(:disabled) {
   filter: brightness(1.06);
-  box-shadow: 0 8px 22px rgba(244, 180, 0, .4);
+  box-shadow: 0 8px 22px rgba(238, 214, 1, .4);
 }
 
 .btn--linea {
@@ -141,7 +143,7 @@
 }
 .btn--linea[data-cargando="si"]::after,
 .btn--fantasma[data-cargando="si"]::after { color: var(--texto-2); }
-.btn--ambar[data-cargando="si"]::after { color: #3a2a00; }
+.btn--ambar[data-cargando="si"]::after { color: #2b2700; }
 
 /* Botón cuadrado sólo de icono. */
 .btn-icono {
@@ -215,7 +217,7 @@
 .campo textarea:focus {
   outline: none;
   border-color: var(--accion);
-  box-shadow: 0 0 0 3px rgba(0, 135, 68, .18);
+  box-shadow: 0 0 0 3px rgba(1, 122, 52, .18);
 }
 
 .campo input[readonly] {
@@ -477,7 +479,7 @@ th.col-fija, td.col-fija {
   right: 0;
   z-index: 3;
   background: var(--superficie);
-  box-shadow: -8px 0 12px -8px rgba(26, 32, 35, .28);
+  box-shadow: -8px 0 12px -8px rgba(11, 23, 23, .28);
 }
 thead th.col-fija { z-index: 4; background: var(--pz-700); }
 tbody tr:nth-child(even) td.col-fija { background: var(--superficie-2); }
@@ -535,7 +537,7 @@ tbody tr:hover td.col-fija { background: var(--superficie-3); }
   display: grid;
   place-items: center;
   padding: 20px;
-  background: rgba(26, 32, 35, .66);
+  background: rgba(11, 23, 23, .66);
   backdrop-filter: blur(5px);
   animation: aparecer var(--sal-normal) var(--curva);
 }
@@ -731,3 +733,7 @@ body.sin-scroll { overflow: hidden; }
   font-weight: 600;
   color: var(--error-texto);
 }
+
+/* Un <form> dentro del modal reparte el alto como el modal: así el cuerpo
+   hace scroll y el pie con los botones queda siempre a la vista. */
+.modal > form { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }

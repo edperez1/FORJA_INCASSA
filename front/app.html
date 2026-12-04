@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/jpeg" href="/logo-incasa.jpg">
+  <link rel="icon" type="image/png" href="/favicon-forja.png">
   <meta name="description" content="Panel del sistema de pesaje de INCASA: producciones, pesaje en vivo, historial, reportes y administración.">
-  <title>Panel · INCASA - Sistema de Pesaje</title>
+  <title>FORJA · Pesaje e Inventario</title>
 
   <!-- Evita el destello de tema equivocado: se aplica antes del primer pintado. -->
   <script>
@@ -23,16 +23,15 @@
   <!-- ================= BARRA LATERAL ================= -->
   <aside class="lateral" id="lateral" data-abierto="no">
 
-    <!-- Logotipo oficial. El JPG ya contiene el nombre «INCASA · Industria
-         Centroamericana, S.A.», así que sólo se le acompaña del nombre del
-         sistema, nunca del nombre de la empresa repetido. -->
+    <!-- Logotipo FORJA (amarillo sobre la barra oscura). Incluye la palabra
+         «FORJA», así que al lado sólo va el nombre del módulo. -->
     <div class="lateral__marca">
       <div class="marca">
-        <img class="marca__logo" src="/logo-incasa.jpg"
-             alt="INCASA · Industria Centroamericana, S.A." width="52" height="52">
+        <img class="marca__logo" src="/logo-forja.png"
+             alt="FORJA" width="82" height="52">
         <span class="marca__texto">
-          <span class="marca__sistema">Sistema de Pesaje</span>
-          <span class="marca__bajada">Planta Nicaragua</span>
+          <span class="marca__sistema">Pesaje e Inventario</span>
+          <span class="marca__bajada">INCASA · Nicaragua</span>
         </span>
       </div>
     </div>
@@ -41,6 +40,9 @@
          (varios separados por espacio = basta con uno). El backend vuelve a
          exigirlo en cada petición: esto sólo ordena la pantalla. -->
     <nav class="menu" aria-label="Secciones">
+      <button class="menu__item" data-vista="movimientos" data-permiso="CONSULTAR">
+        <i data-icono="clipboard-list"></i> KARDEX
+      </button>
       <button class="menu__item" data-vista="pesaje" data-permiso="PESAR">
         <i data-icono="scale"></i> Pesaje en vivo
       </button>
@@ -48,10 +50,21 @@
         <i data-icono="factory"></i> Producciones
         <span class="menu__contador num" id="contador-producciones">0</span>
       </button>
+      <!-- Inventario, reportes y control del KARDEX viven ahora dentro de la vista KARDEX (pestañas). Sus vistas se conservan desactivadas. -->
+      <button class="menu__item" data-vista="inventario" data-permiso="CONSULTAR" data-desactivado style="display:none">
+        <i data-icono="warehouse"></i> Inventario
+      </button>
+      <button class="menu__item" data-vista="kardex" data-permiso="CONSULTAR" data-desactivado style="display:none">
+        <i data-icono="layers"></i> Más reportes KARDEX
+      </button>
+      <button class="menu__item" data-vista="control" data-permiso="CONSULTAR" data-desactivado style="display:none">
+        <i data-icono="calendar-days"></i> Control de inventario
+      </button>
       <button class="menu__item" data-vista="historial" data-permiso="CONSULTAR">
         <i data-icono="history"></i> Historial
       </button>
-      <button class="menu__item" data-vista="reportes" data-permiso="CONSULTAR">
+      <!-- Reportes gerenciales de pesaje: desactivado del menú a pedido de INCASA (la vista y su código se conservan). -->
+      <button class="menu__item" data-vista="reportes" data-permiso="CONSULTAR" data-desactivado style="display:none">
         <i data-icono="chart-column"></i> Reportes
       </button>
       <button class="menu__item" data-vista="admin"
@@ -86,7 +99,8 @@
 
       <!-- Logotipo también en el encabezado superior. -->
       <div class="barra__marca">
-        <img class="marca__logo" src="/logo-incasa.jpg" alt="INCASA" width="46" height="46">
+        <img class="marca__logo marca__logo--tema-claro" src="/isotipo-forja-verde.png" alt="FORJA" width="106" height="46">
+        <img class="marca__logo marca__logo--tema-oscuro" src="/isotipo-forja.png" alt="" width="106" height="46">
       </div>
       <span class="barra__sep" aria-hidden="true"></span>
 
@@ -166,13 +180,24 @@
               </div>
             </div>
 
+            <section class="fuente" id="estado-bascula" aria-labelledby="estado-bascula-titulo">
+              <h3 class="fuente__cabeza" id="estado-bascula-titulo">
+                <i data-icono="cable"></i> Estado de la báscula
+              </h3>
+              <p class="fuente__estado" role="status" aria-live="polite" aria-atomic="true">
+                <b id="estado-fisico-texto">Desconectada</b>
+              </p>
+              <p class="fuente__estado" id="estado-fisico-mensaje">La báscula no está conectada</p>
+              <p class="fuente__estado" id="estado-fisico-diagnostico">Conecta el cable de la báscula a la computadora</p>
+            </section>
+
             <!-- ---- FUENTE DE LECTURA ----
                  Arranca SIEMPRE en modo real esperando al indicador. La
                  simulación y el ingreso manual son decisiones conscientes
                  del operario, nunca el estado por omisión. -->
             <div class="fuente" id="fuente" data-modo="esperando">
               <p class="fuente__cabeza">
-                <i data-icono="radio-tower"></i> Fuente de lectura
+                <i data-icono="radio-tower"></i> Opciones de pesaje
               </p>
 
               <p class="fuente__estado" id="fuente-estado">
@@ -181,13 +206,19 @@
               </p>
 
               <div class="fuente__botones" id="fuente-botones">
-                <button type="button" class="btn btn--ambar btn--sm" id="btn-simular">
-                  <i data-icono="play"></i> Activar Simulación de Báscula
-                </button>
                 <button type="button" class="btn btn--linea btn--sm" id="btn-manual">
                   <i data-icono="keyboard"></i> Ingreso Manual / Contingencia
                 </button>
               </div>
+              <details id="fuente-formacion">
+                <summary>Pruebas y capacitación</summary>
+                <p class="fuente__estado">La simulación sirve para practicar. No usa la báscula real.</p>
+                <div class="fuente__botones">
+                  <button type="button" class="btn btn--ambar btn--sm" id="btn-simular">
+                    <i data-icono="play"></i> Activar Simulación de Báscula
+                  </button>
+                </div>
+              </details>
 
               <!-- Ingreso manual (modo contingencia) -->
               <div class="fuente__manual" id="fuente-manual" hidden>
@@ -303,6 +334,9 @@
                             placeholder="Sólo si hay algo que anotar: estado de la bobina, incidencias…"></textarea>
                 </div>
               </div>
+
+              <!-- Registro en el KARDEX (js/pesaje-kardex.js) -->
+              <div id="kardex-pesaje" hidden></div>
 
               <div class="resumen-pesaje">
                 <span class="resumen-pesaje__dato">
@@ -732,6 +766,12 @@
 
       <!-- ============ VISTA · ADMINISTRACIÓN ============
            La pinta entera js/vista-admin.js al abrirla. -->
+      <!-- ============ VISTAS DEL KARDEX (se pintan desde js/vista-*.js) ============ -->
+      <section class="vista" id="vista-movimientos" hidden></section>
+      <section class="vista" id="vista-inventario" hidden></section>
+      <section class="vista" id="vista-kardex" hidden></section>
+      <section class="vista" id="vista-control" hidden></section>
+
       <section class="vista" id="vista-admin" hidden></section>
 
       <!-- ============ VISTA · PERFIL ============ -->

@@ -65,13 +65,25 @@ incasa:
     # rechaza guardar esos pesos: un certificado nunca sale de un peso inventado.
     aceptar-simulador: ${INCASA_ACEPTAR_SIMULADOR:false}
 
+  certificados:
+    # Generación automática del certificado de pesaje (PDF) al guardar cada
+    # pesaje. Se conserva el código, pero en la operación habitual de INCASA
+    # los certificados de bobina se REGISTRAN con el número que emite la
+    # planta (módulo KARDEX → Certificados). true = comportamiento anterior.
+    generacion-automatica: ${INCASA_CERTIFICADO_AUTOMATICO:false}
+
+  kardex:
+    # Capa de zinc teórica en kg por tonelada galvanizada (hoja CP ZN!N49 del
+    # KARDEX: 13). Pendiente de confirmar con INCASA; afecta sólo al reporte.
+    zinc-teorico-kg-t: ${INCASA_ZINC_TEORICO:13}
+
   bascula:
     # Marca, modelo, capacidad y división viven en la tabla `bascula` y se
     # editan desde el panel de administración.
     # true  → el backend emite lecturas sintéticas (permite probar sin hardware)
-    # false → lee el puerto serie real. Requiere implementar LectorSerie.
-    simular: ${INCASA_BASCULA_SIMULAR:true}
-    puerto-serie: ${INCASA_PUERTO_SERIE:COM3}
+    # false → lector serie real con parser provisional configurable.
+    simular: ${INCASA_BASCULA_SIMULAR:false}
+    puerto-serie: ${INCASA_PUERTO_SERIE:AUTO}
 
 logging:
   level:

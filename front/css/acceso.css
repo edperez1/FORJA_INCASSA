@@ -32,8 +32,8 @@
   position: absolute;
   inset: 0;
   background-image:
-    linear-gradient(rgba(196, 210, 218, .06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(196, 210, 218, .06) 1px, transparent 1px);
+    linear-gradient(rgba(203, 216, 224, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(203, 216, 224, .06) 1px, transparent 1px);
   background-size: 46px 46px;
   mask-image: radial-gradient(90% 70% at 30% 40%, #000 30%, transparent 100%);
 }
@@ -46,7 +46,7 @@
   bottom: -190px;
   width: 480px; height: 480px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(0, 135, 68, .2) 0%, transparent 68%);
+  background: radial-gradient(circle, rgba(1, 122, 52, .2) 0%, transparent 68%);
   pointer-events: none;
 }
 
@@ -160,7 +160,7 @@
   height: calc(100% - 8px);
   border-radius: var(--r-sm);
   background: var(--accion);
-  box-shadow: 0 2px 8px rgba(0, 135, 68, .3);
+  box-shadow: 0 2px 8px rgba(1, 122, 52, .3);
   transition: transform var(--sal-normal) var(--curva-resorte);
 }
 .pestanas[data-activa="registro"]::before { transform: translateX(calc(100% + 4px)); }

@@ -1,0 +1,10 @@
+{
+  "tipo": "estado",
+  "estado": "PUERTO_INEXISTENTE",
+  "puerto": "COM3",
+  "tramas": [],
+  "errores": [],
+  "estadoFisico": "DESCONECTADA",
+  "capturaFisicaHabilitada": false,
+  "vigenciaMs": 3000
+}

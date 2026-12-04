@@ -18,9 +18,9 @@
 export const Bascula = {
 
   /* --- Ficha técnica del equipo instalado --------------------------------
-   *  Estos tres valores son los del modelo homologado en planta. La unidad
-   *  es SIEMPRE kilogramos: el indicador no tiene conmutador de unidades y
-   *  la interfaz tampoco debe ofrecerlo.
+   *  Valores de formación, no especificaciones oficiales del indicador.
+   *  La aplicación trabaja en kg. La división del hardware se configura
+   *  en Administración y no se deduce de este simulador.
    * --------------------------------------------------------------------*/
   MODELO: 'Hiweight X10',
   CAPACIDAD: 4600.0,   // kg

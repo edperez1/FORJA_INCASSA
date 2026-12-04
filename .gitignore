@@ -7,9 +7,15 @@ Thumbs.db
 
 # Backend
 backend/target/
+backend/target-panel/
+backend/target-incasa2/
 backend/oracleJdk-27/
 # Lo genera `pnpm build:java`
 backend/src/main/resources/static/
 
 # Ajustes locales del editor
 .vscode/
+work/incasa-recuperacion/
+logs/
+prueba-datos/
+instalador/salida/

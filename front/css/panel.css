@@ -55,11 +55,11 @@
               color var(--sal-rapido) var(--curva),
               padding-left var(--sal-rapido) var(--curva);
 }
-.menu__item:hover { background: rgba(200, 208, 213, .09); color: #fff; padding-left: 16px; }
+.menu__item:hover { background: rgba(203, 216, 224, .09); color: #fff; padding-left: 16px; }
 .menu__item svg { flex: none; width: 20px; height: 20px; }
 
 /* Estado activo: verde institucional. */
-.menu__item[aria-current="page"] { background: rgba(0, 135, 68, .18); color: #fff; }
+.menu__item[aria-current="page"] { background: rgba(1, 122, 52, .18); color: #fff; }
 .menu__item[aria-current="page"]::before {
   content: "";
   position: absolute;
@@ -81,7 +81,7 @@
   margin-left: auto;
   padding: 2px 9px;
   border-radius: var(--r-full);
-  background: rgba(200, 208, 213, .16);
+  background: rgba(203, 216, 224, .16);
   font-family: var(--dato);
   font-size: 12px;
   color: var(--inv-texto);
@@ -103,15 +103,15 @@
   gap: 10px;
   padding: 11px 13px;
   border-radius: var(--r-md);
-  background: rgba(200, 208, 213, .1);
+  background: rgba(203, 216, 224, .1);
   font-family: var(--dato);
   font-size: 12.5px;
   color: var(--inv-texto-2);
   transition: background var(--sal-normal) var(--curva), color var(--sal-normal) var(--curva);
 }
-.enlace-bascula[data-estado="conectada"]  { background: rgba(0, 135, 68, .18);  color: var(--verde-300); }
-.enlace-bascula[data-estado="simulador"]  { background: rgba(244, 180, 0, .16); color: var(--ambar); }
-.enlace-bascula[data-estado="manual"]     { background: rgba(244, 180, 0, .16); color: var(--ambar); }
+.enlace-bascula[data-estado="conectada"]  { background: rgba(1, 122, 52, .18);  color: var(--verde-300); }
+.enlace-bascula[data-estado="simulador"]  { background: rgba(238, 214, 1, .16); color: var(--ambar); }
+.enlace-bascula[data-estado="manual"]     { background: rgba(238, 214, 1, .16); color: var(--ambar); }
 .enlace-bascula[data-estado="desconectada"],
 .enlace-bascula[data-estado="error"]      { background: rgba(198, 40, 40, .2);  color: var(--rojo-300); }
 
@@ -135,7 +135,7 @@
 /* Logotipo también en el encabezado superior: en pantallas anchas la barra
    lateral queda lejos del centro de atención. */
 .barra__marca { display: flex; align-items: center; gap: 14px; flex: none; }
-.barra__marca .marca__logo { width: 46px; height: 46px; }
+.barra__marca .marca__logo { width: auto; height: 40px; }
 .barra__sep { width: 1px; height: 34px; background: var(--borde); flex: none; }
 
 .barra__titulo {
@@ -228,7 +228,7 @@
   position: absolute;
   inset: 0 0 auto;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(200, 208, 213, .45), transparent);
+  background: linear-gradient(90deg, transparent, rgba(203, 216, 224, .45), transparent);
 }
 
 /* Placa de identificación del equipo, como la chapa de un indicador real. */
@@ -270,8 +270,8 @@
   position: relative;
   padding: 26px 22px 18px;
   border-radius: var(--r-md);
-  background: #0d1113;
-  border: 1px solid rgba(200, 208, 213, .16);
+  background: #081010;
+  border: 1px solid rgba(203, 216, 224, .16);
   box-shadow: inset 0 2px 24px rgba(0, 0, 0, .85);
   text-align: right;
   overflow: hidden;
@@ -297,7 +297,7 @@
   letter-spacing: .01em;
   line-height: 1;
 }
-.visor__fantasma { color: rgba(244, 180, 0, .07); user-select: none; }
+.visor__fantasma { color: rgba(238, 214, 1, .07); user-select: none; }
 
 .visor__valor {
   position: absolute;
@@ -310,9 +310,9 @@
 .visor--movimiento .visor__valor { color: var(--pz-200); }
 .visor--listo .visor__valor {
   color: var(--ambar);
-  text-shadow: 0 0 26px rgba(244, 180, 0, .55);
+  text-shadow: 0 0 26px rgba(238, 214, 1, .55);
 }
-.visor--listo { box-shadow: inset 0 2px 24px rgba(0,0,0,.85), 0 0 0 1px rgba(244, 180, 0, .4); }
+.visor--listo { box-shadow: inset 0 2px 24px rgba(0,0,0,.85), 0 0 0 1px rgba(238, 214, 1, .4); }
 .visor--sobrecarga .visor__valor {
   color: var(--rojo-300);
   text-shadow: 0 0 24px rgba(198, 40, 40, .55);
@@ -345,7 +345,7 @@
   display: flex;
   align-items: center;
   gap: 7px;
-  color: rgba(200, 208, 213, .24);
+  color: rgba(203, 216, 224, .24);
   transition: color var(--sal-normal) var(--curva);
 }
 .visor__led::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
@@ -356,7 +356,7 @@
 .capacidad__pista {
   height: 7px;
   border-radius: var(--r-full);
-  background: rgba(200, 208, 213, .14);
+  background: rgba(203, 216, 224, .14);
   overflow: hidden;
 }
 .capacidad__nivel {
@@ -387,20 +387,20 @@
   padding: 15px 16px;
   border-radius: var(--r-md);
   border: 1px dashed var(--inv-borde);
-  background: rgba(200, 208, 213, .05);
+  background: rgba(203, 216, 224, .05);
   transition: border-color var(--sal-normal) var(--curva),
               background var(--sal-normal) var(--curva);
 }
 .fuente[data-modo="simulador"],
 .fuente[data-modo="manual"] {
   border-style: solid;
-  border-color: rgba(244, 180, 0, .5);
-  background: rgba(244, 180, 0, .09);
+  border-color: rgba(238, 214, 1, .5);
+  background: rgba(238, 214, 1, .09);
 }
 .fuente[data-modo="conectada"] {
   border-style: solid;
-  border-color: rgba(0, 135, 68, .5);
-  background: rgba(0, 135, 68, .1);
+  border-color: rgba(1, 122, 52, .5);
+  background: rgba(1, 122, 52, .1);
 }
 
 .fuente__cabeza {
@@ -414,6 +414,12 @@
   color: var(--inv-texto-2);
 }
 .fuente__cabeza svg { width: 15px; height: 15px; }
+
+/* Panel físico permanente dentro del cabezal: mantiene el contraste del tema industrial. */
+#estado-bascula { color: var(--inv-texto); }
+#estado-bascula .ficha-produccion__datos dt { color: var(--inv-texto-2); }
+#estado-fisico-texto { font-size: 16px; }
+#estado-bascula[data-modo="conectada"] #estado-fisico-texto { color: var(--verde-300); }
 
 .fuente__estado {
   margin: 8px 0 12px;
@@ -440,12 +446,12 @@
 /* Botones dentro del cabezal oscuro: compactos y de alto contraste. */
 .fuente__botones .btn { min-height: 40px; padding: 9px 15px; font-size: 13.5px; }
 .fuente__botones .btn--linea {
-  background: rgba(200, 208, 213, .1);
-  border-color: rgba(200, 208, 213, .26);
+  background: rgba(203, 216, 224, .1);
+  border-color: rgba(203, 216, 224, .26);
   color: var(--inv-texto);
 }
 .fuente__botones .btn--linea:hover:not(:disabled) {
-  background: rgba(200, 208, 213, .18);
+  background: rgba(203, 216, 224, .18);
   border-color: var(--inv-texto-2);
   color: #fff;
 }
@@ -464,13 +470,13 @@
   font-family: var(--dato);
   font-size: 18px;
   font-weight: 700;
-  background: rgba(13, 17, 19, .7);
-  border-color: rgba(244, 180, 0, .4);
+  background: rgba(8, 16, 16, .7);
+  border-color: rgba(238, 214, 1, .4);
   color: var(--ambar);
 }
 .fuente__manual .campo input:focus {
   border-color: var(--ambar);
-  box-shadow: 0 0 0 3px rgba(244, 180, 0, .2);
+  box-shadow: 0 0 0 3px rgba(238, 214, 1, .2);
 }
 
 /* --- Botonera del cabezal --- */
@@ -490,7 +496,7 @@
   padding: 13px 8px;
   border-radius: var(--r-md);
   background: linear-gradient(180deg, var(--pz-700) 0%, var(--pz-850) 100%);
-  border: 1px solid rgba(200, 208, 213, .2);
+  border: 1px solid rgba(203, 216, 224, .2);
   border-bottom-width: 3px;
   font-size: 14px;
   font-weight: 600;
@@ -511,7 +517,7 @@
   flex-direction: row;
   min-height: 62px;
   background: linear-gradient(180deg, var(--verde) 0%, var(--verde-700) 100%);
-  border-color: rgba(79, 193, 127, .5);
+  border-color: rgba(63, 174, 107, .5);
   color: #fff;
   font-size: 17px;
   font-weight: 700;
@@ -670,7 +676,7 @@
   background: var(--accion);
   color: var(--accion-texto);
   transform: translateY(-1px);
-  box-shadow: 0 4px 12px rgba(0, 135, 68, .3);
+  box-shadow: 0 4px 12px rgba(1, 122, 52, .3);
 }
 
 /* ============ 5 · REPORTES ================================ */
@@ -747,7 +753,7 @@
   padding: 14px 16px;
   border-radius: var(--r-md);
   background: var(--pill-ambar);
-  border: 1px solid rgba(244, 180, 0, .4);
+  border: 1px solid rgba(238, 214, 1, .4);
 }
 .hora-pico svg { width: 26px; height: 26px; flex: none; color: var(--ambar-texto); }
 .hora-pico b {
@@ -769,9 +775,9 @@
   margin: 24px auto;
   padding: 0 0 26px;
   background: #fff;
-  color: #2d3539;
+  color: #152525;
   border-radius: var(--r-sm);
-  box-shadow: 0 8px 30px rgba(26, 32, 35, .22);
+  box-shadow: 0 8px 30px rgba(11, 23, 23, .22);
   overflow: hidden;
 }
 
@@ -784,21 +790,19 @@
   color: #fff;
 }
 .certificado__cabeza img {
-  width: 56px; height: 56px;
+  width: auto; height: 56px;
   flex: none;
   object-fit: contain;
-  background: var(--logo-fondo);
-  border-radius: var(--r-sm);
 }
 .certificado__cabeza b { display: block; font-size: 19px; font-weight: 700; letter-spacing: .04em; }
-.certificado__cabeza small { font-size: 11.5px; color: #c8d0d5; }
+.certificado__cabeza small { font-size: 11.5px; color: #cbd8e0; }
 .certificado__sello {
   margin-left: auto;
   text-align: right;
   font-size: 11px;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: #c8d0d5;
+  color: #cbd8e0;
 }
 
 .certificado__titulo {
@@ -814,7 +818,7 @@
   padding: 0 26px 18px;
   text-align: center;
   font-size: 13px;
-  color: #6e7a82;
+  color: #5f7a89;
 }
 
 .certificado__folio {
@@ -824,7 +828,7 @@
   flex-wrap: wrap;
   margin: 0 26px 20px;
   padding: 14px 18px;
-  border: 1px solid #dde2e5;
+  border: 1px solid #d6e0e6;
   border-radius: var(--r-sm);
   background: #f8f9fa;
 }
@@ -833,7 +837,7 @@
   font-weight: 600;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: #6e7a82;
+  color: #5f7a89;
 }
 .certificado__folio dd { margin-top: 3px; font-family: var(--dato); font-size: 17px; font-weight: 700; }
 
@@ -858,7 +862,7 @@
   font-weight: 600;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: #6e7a82;
+  color: #5f7a89;
 }
 .certificado__pares dd { margin-top: 2px; font-size: 15px; font-weight: 700; overflow-wrap: anywhere; }
 
@@ -866,7 +870,7 @@
 .certificado__peso {
   padding: 14px 10px;
   text-align: center;
-  border: 1px solid #dde2e5;
+  border: 1px solid #d6e0e6;
   border-radius: var(--r-sm);
   background: #fff;
 }
@@ -876,10 +880,10 @@
   font-weight: 600;
   letter-spacing: .09em;
   text-transform: uppercase;
-  color: #6e7a82;
+  color: #5f7a89;
 }
 .certificado__peso b { display: block; margin-top: 6px; font-family: var(--dato); font-size: 20px; font-weight: 700; }
-.certificado__peso--neto { border: 2px solid var(--verde); background: #e3f5eb; }
+.certificado__peso--neto { border: 2px solid var(--verde); background: #e2f2e8; }
 .certificado__peso--neto b { font-size: 25px; color: var(--verde-800); }
 
 .certificado__declaracion {
@@ -890,7 +894,7 @@
   font-size: 11.5px;
   line-height: 1.55;
   text-align: center;
-  color: #6e7a82;
+  color: #5f7a89;
 }
 
 .certificado__firmas { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin: 0 26px; }
@@ -898,14 +902,14 @@
 .certificado__firma i {
   display: block;
   height: 30px;
-  border-bottom: 1px solid #2d3539;
+  border-bottom: 1px solid #152525;
   font-style: normal;
   font-size: 13px;
-  color: #6e7a82;
+  color: #5f7a89;
   padding-top: 12px;
 }
 .certificado__firma b { display: block; margin-top: 7px; font-size: 12.5px; }
-.certificado__firma small { font-size: 10.5px; color: #6e7a82; }
+.certificado__firma small { font-size: 10.5px; color: #5f7a89; }
 
 /* ============ 7 · PERFIL ================================== */
 
@@ -928,7 +932,7 @@
   top: -90px; left: 50%;
   width: 250px; height: 250px;
   transform: translateX(-50%);
-  background: radial-gradient(circle, rgba(0, 135, 68, .2) 0%, transparent 70%);
+  background: radial-gradient(circle, rgba(1, 122, 52, .2) 0%, transparent 70%);
 }
 .perfil__ficha > * { position: relative; }
 
@@ -988,7 +992,7 @@
     position: fixed;
     inset: 0;
     z-index: 35;
-    background: rgba(26, 32, 35, .55);
+    background: rgba(11, 23, 23, .55);
     backdrop-filter: blur(2px);
     animation: aparecer var(--sal-rapido) var(--curva);
   }
@@ -997,7 +1001,7 @@
   /* En móvil el logo vuelve a la barra superior: es la única marca visible
      mientras el menú está cerrado. */
   .barra__marca { display: flex; }
-  .barra__marca .marca__logo { width: 40px; height: 40px; }
+  .barra__marca .marca__logo { width: auto; height: 34px; }
   .barra__marca .marca__texto { display: none; }
   .barra__sep { display: none; }
 

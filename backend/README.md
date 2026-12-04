@@ -155,9 +155,9 @@ ni.com.incasa.pesaje
 
 ## 7 · Pendiente
 
-- **Lector serie del indicador** (jSerialComm): llamar a
-  `BasculaWebSocketHandler.difundir(lectura)` por cada trama y poner
-  `INCASA_BASCULA_SIMULAR=false`.
+- **Integración serial**: implementada con jSerialComm y parser ASCII provisional.
+  Consulte `docs/integracion-bascula/` desde la raíz. La compatibilidad definitiva
+  con el indicador queda pendiente de verificar su protocolo en planta.
 - **PDF en el servidor**: hoy los tres endpoints responden 501 y el navegador
   genera el documento con jsPDF. Sólo hace falta si el certificado debe llevar
   firma o numeración fiscal controlada por el servidor.

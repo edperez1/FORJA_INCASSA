@@ -143,7 +143,10 @@ export const API = {
    *  { "bascula": "BASC-01", "modelo": "Hiweight X10", "peso": 1284.5,
    *    "bruto": 1310.0, "tara": 25.5, "unidad": "kg", "estable": true,
    *    "modo": "NETO", "sobrecarga": false, "capacidad": 4600.0,
-   *    "division": 0.5, "ts": "2026-08-31T15:04:11.320Z" }
+   *    "division": 0.5, "ts": "2026-08-31T15:04:11.320Z",
+   *    "origen": "conectada", "lecturaId": "UUID del servidor" }
+   *  Los mensajes {tipo:"estado", estado, puerto, ultimaTrama, ultimaValida}
+   *  describen el hardware. Abrir el WebSocket no demuestra conexión física.
    *
    *  Comandos por el mismo socket: {"comando":"CERO"|"TARA"|"BRUTO"|"NETO"}
    *
@@ -244,7 +247,9 @@ export const API = {
    *  ------------------------------------------------------------------------
    *  POST /pesajes → 201 pesaje                                    (PESAR)
    *  { produccionId, tipo: "ENTRADA"|"SALIDA", codigoBobina, cantidad?,
-   *    pesoBruto, tara, unidad: "kg", estable, origenLectura, observaciones? }
+   *    pesoBruto, tara, unidad: "kg", estable, origenLectura, observaciones?, lecturaId? }
+   *  En origen conectada, lecturaId es obligatorio y el servidor utiliza sus
+   *  propios bruto/tara/estabilidad. Los valores del cliente no son físicos.
    *    · codigoBobina es obligatorio en ENTRADA
    *    · cantidad: producto que dejó una SALIDA, en la unidad de la producción.
    *      Obligatoria salvo que esa unidad sea kg (entonces vale el neto).
@@ -276,6 +281,11 @@ export const API = {
    * ======================================================================*/
 
   guardarPesaje(pesaje)         { return this.enviar('/pesajes', 'POST', pesaje); },
+  estadoSerie()                { return this.pedir('/bascula/serie/estado'); },
+  capturarLectura(lecturaId)    { return this.enviar('/bascula/serie/capturar', 'POST', { lecturaId }); },
+  diagnosticoSerie()           { return this.pedir('/bascula/serie'); },
+  configurarSerie(datos)       { return this.enviar('/bascula/serie', 'PUT', datos); },
+  accionSerie(accion)          { return this.enviar(`/bascula/serie/${accion}`, 'POST'); },
   listarPesajes(filtros)        { return this.pedir('/pesajes' + consulta(filtros)); },
   obtenerPesaje(id)             { return this.pedir(`/pesajes/${id}`); },
   actualizarPesaje(id, cambios) { return this.enviar(`/pesajes/${id}`, 'PUT', cambios); },
@@ -389,5 +399,108 @@ export const API = {
    *  GET /auditoria?limite=200 → [ { id, en, usuario, accion, entidad, entidadId, detalle } ]
    * ======================================================================*/
 
-  auditoria(limite = 200) { return this.pedir('/auditoria' + consulta({ limite })); }
+  auditoria(limite = 200) { return this.pedir('/auditoria' + consulta({ limite })); },
+
+  /* ========================================================================
+   *  📦  8 · KARDEX                         (CONSULTAR para leer; registrar:
+   *                                         REGISTRAR_MOVIMIENTOS; control:
+   *                                         GESTIONAR_INVENTARIO)
+   *  ------------------------------------------------------------------------
+   *  Libro de movimientos que sustituye a «KARDEX Noviembre 3.xlsx».
+   *  Tipos: I saldo inicial · E entrada de producción · S salida de bodega ·
+   *         D devolución · T producto terminado · DES desperdicio ·
+   *         TR traslado · AJ ajuste por inventario físico.
+   *  Pesos siempre en kg. Fechas «aaaa-mm-dd».
+   *
+   *  GET  /kardex/catalogo → { centros, productos, tiposProducto, maquinas,
+   *                            unidades, tiposMovimiento, configuracion }
+   *  POST|PUT /kardex/productos[/id] · /kardex/centros[/id] · /kardex/maquinas[/id]
+   *
+   *  GET  /kardex/movimientos?buscar&tipo&productoId&areaId&origenId&destinoId
+   *       &certificado&turno&maquinaId&produccionId&familiaId&desde&hasta
+   *       &anulados&pagina&porPagina → { datos, meta: { total, kg, porTipo } }
+   *  POST /kardex/movimientos { tipo, fecha, productoId, origenId, destinoId,
+   *       pesoKg?, cantidad?, unidadId?, certificado?, pesajeId?, produccionId?,
+   *       maquinaId?, turno?, documento?, observaciones? }
+   *       Una salida con certificado sin pesoKg toma el peso certificado.
+   *  PUT  /kardex/movimientos/{id} { documento?, observaciones?, turno?, maquinaId? }
+   *  DELETE /kardex/movimientos/{id}?motivo=
+   *
+   *  GET  /kardex/certificados?buscar&estado&productoId&areaId&desde&hasta
+   *  GET  /kardex/certificados/{id} · /kardex/certificados/numero/{n}
+   *  POST /kardex/certificados { numero, productoId, pesoKg, fecha, areaEmisoraId?, pesajeId? }
+   *  PUT  /kardex/certificados/{id} { pesajeId?, quitarPesaje?, observaciones? }
+   *  DELETE /kardex/certificados/{id}?motivo=
+   *
+   *  Reportes: /kardex/existencias · /kardex/kardex · /kardex/kardex/producto/{id}
+   *  · /kardex/diferencias · /kardex/consumos · /kardex/produccion · /kardex/zinc
+   *  · /kardex/balance · /kardex/control-certificados
+   *  Control: /kardex/periodos · /kardex/conteos · /kardex/importaciones
+   * ======================================================================*/
+
+  kardexCatalogo()                 { return this.pedir('/kardex/catalogo'); },
+  guardarProductoKardex(id, d)     { return id ? this.enviar(`/kardex/productos/${id}`, 'PUT', d) : this.enviar('/kardex/productos', 'POST', d); },
+  guardarCentro(id, d)             { return id ? this.enviar(`/kardex/centros/${id}`, 'PUT', d) : this.enviar('/kardex/centros', 'POST', d); },
+  guardarMaquina(id, d)            { return id ? this.enviar(`/kardex/maquinas/${id}`, 'PUT', d) : this.enviar('/kardex/maquinas', 'POST', d); },
+
+  movimientos(filtros)             { return this.pedir('/kardex/movimientos' + consulta(filtros)); },
+  registrarMovimiento(d)           { return this.enviar('/kardex/movimientos', 'POST', d); },
+  corregirMovimiento(id, d)        { return this.enviar(`/kardex/movimientos/${id}`, 'PUT', d); },
+  eliminarMovimiento(id)           { return this.enviar(`/kardex/movimientos/${id}/eliminar`, 'DELETE'); },
+  /** Captura como en el Excel: probar=true sólo calcula (código, origen, destino), sin guardar. */
+  filaKardex(fila, probar = false) { return this.enviar('/kardex/movimientos/fila' + consulta({ probar: probar || '' }), 'POST', fila); },
+  cargarPrimerasFilas(n)           { return this.enviar('/kardex/carga-excel' + consulta({ primeras: n }), 'POST'); },
+  empezarDeCero(confirmacion)      { return this.enviar('/kardex/reiniciar', 'POST', { confirmacion }); },
+  anularMovimiento(id, motivo)     { return this.enviar(`/kardex/movimientos/${id}` + consulta({ motivo }), 'DELETE'); },
+
+  certificados(filtros)            { return this.pedir('/kardex/certificados' + consulta(filtros)); },
+  certificado(id)                  { return this.pedir(`/kardex/certificados/${id}`); },
+  certificadoPorNumero(n)          { return this.pedir(`/kardex/certificados/numero/${encodeURIComponent(n)}`); },
+  registrarCertificado(d)          { return this.enviar('/kardex/certificados', 'POST', d); },
+  corregirCertificado(id, d)       { return this.enviar(`/kardex/certificados/${id}`, 'PUT', d); },
+  anularCertificado(id, motivo)    { return this.enviar(`/kardex/certificados/${id}` + consulta({ motivo }), 'DELETE'); },
+
+  existencias(filtros)             { return this.pedir('/kardex/existencias' + consulta(filtros)); },
+  kardexBodega(filtros)            { return this.pedir('/kardex/kardex' + consulta(filtros)); },
+  desperdicio(filtros)             { return this.pedir('/kardex/desperdicio' + consulta(filtros)); },
+  kardexProducto(id, filtros)      { return this.pedir(`/kardex/kardex/producto/${id}` + consulta(filtros)); },
+  diferencias(filtros)             { return this.pedir('/kardex/diferencias' + consulta(filtros)); },
+  consumos(filtros)                { return this.pedir('/kardex/consumos' + consulta(filtros)); },
+  fijarConsumoAplicado(d)          { return this.enviar('/kardex/consumos/aplicado', 'POST', d); },
+  produccionKardex(filtros)        { return this.pedir('/kardex/produccion' + consulta(filtros)); },
+  zinc(filtros)                    { return this.pedir('/kardex/zinc' + consulta(filtros)); },
+  balance(filtros)                 { return this.pedir('/kardex/balance' + consulta(filtros)); },
+  controlCertificados(filtros)     { return this.pedir('/kardex/control-certificados' + consulta(filtros)); },
+
+  periodos()                       { return this.pedir('/kardex/periodos'); },
+  cerrarPeriodo(anio, mes, observaciones)  { return this.enviar('/kardex/periodos/cerrar', 'POST', { anio, mes, observaciones }); },
+  reabrirPeriodo(anio, mes, observaciones) { return this.enviar('/kardex/periodos/reabrir', 'POST', { anio, mes, observaciones }); },
+
+  conteos()                        { return this.pedir('/kardex/conteos'); },
+  conteo(id)                       { return this.pedir(`/kardex/conteos/${id}`); },
+  crearConteo(d)                   { return this.enviar('/kardex/conteos', 'POST', d); },
+  capturarConteo(id, lineas)       { return this.enviar(`/kardex/conteos/${id}/lineas`, 'PUT', lineas); },
+  quitarLineaConteo(id, lineaId)   { return this.enviar(`/kardex/conteos/${id}/lineas/${lineaId}`, 'DELETE'); },
+  cerrarConteo(id)                 { return this.enviar(`/kardex/conteos/${id}/cerrar`, 'POST'); },
+  ajustarConteo(id, motivo)        { return this.enviar(`/kardex/conteos/${id}/ajustar`, 'POST', { motivo }); },
+  anularConteo(id)                 { return this.enviar(`/kardex/conteos/${id}/anular`, 'POST'); },
+
+  importaciones()                  { return this.pedir('/kardex/importaciones'); },
+  previsualizarImportacion(archivo, contenido) { return this.enviar('/kardex/importaciones/previsualizar', 'POST', { archivo, contenido }); },
+  importarKardex(archivo, contenido, omitirErrores = false) {
+    return this.enviar('/kardex/importaciones' + consulta({ omitirErrores }), 'POST', { archivo, contenido });
+  },
+  /** CSV con el formato de la hoja «Movimientos» del KARDEX para un periodo. */
+  async exportarKardex(desde, hasta) {
+    const r = await fetch(`${this.BASE}/kardex/exportar` + consulta({ desde, hasta }), { headers: this.cabeceras() });
+    if (!r.ok) {
+      let mensaje = 'No se pudo exportar';
+      try { mensaje = (await r.json()).mensaje || mensaje; } catch { /* */ }
+      throw new Error(mensaje);
+    }
+    const nombre = (r.headers.get('Content-Disposition') || '').match(/filename="([^"]+)"/)?.[1] || `KARDEX_${desde}_${hasta}.csv`;
+    return { blob: await r.blob(), nombre, movimientos: Number(r.headers.get('X-Movimientos') || 0) };
+  },
+  /** Carga lo registrado en «KARDEX Noviembre 3.xlsx»: movimientos, levantamiento físico y consumo aplicado. */
+  cargarExcelKardex()              { return this.enviar('/kardex/carga-excel', 'POST'); }
 };

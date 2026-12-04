@@ -74,6 +74,35 @@ public class ManejadorErrores {
     }
 
     /**
+     * Dos personas guardan a la vez algo que debe ser único (el mismo número de
+     * certificado, el mismo archivo importado…): 409 con un texto claro, no 500.
+     */
+    @ExceptionHandler(org.springframework.dao.DataIntegrityViolationException.class)
+    public ResponseEntity<Map<String, Object>> integridad(org.springframework.dao.DataIntegrityViolationException e) {
+        log.warn("Conflicto de integridad: {}", e.getMostSpecificCause().getMessage());
+        return responder(HttpStatus.CONFLICT, cuerpo("CONFLICTO_DATOS",
+                "Otro usuario acaba de guardar un dato igual (por ejemplo, el mismo número). Actualiza la pantalla y revisa"));
+    }
+
+    /** Otra operación tiene ocupados esos datos (bloqueo o actualización simultánea). */
+    @ExceptionHandler({org.springframework.dao.PessimisticLockingFailureException.class,
+                       org.springframework.dao.ConcurrencyFailureException.class})
+    public ResponseEntity<Map<String, Object>> concurrencia(Exception e) {
+        log.warn("Operación simultánea: {}", e.getMessage());
+        return responder(HttpStatus.CONFLICT, cuerpo("OPERACION_EN_CURSO",
+                "Otra operación está modificando estos datos en este momento. Espera unos segundos y vuelve a intentarlo"));
+    }
+
+    /** @Valid sobre parámetros (p. ej. las líneas de un inventario físico): 422 con el motivo. */
+    @ExceptionHandler(org.springframework.web.method.annotation.HandlerMethodValidationException.class)
+    public ResponseEntity<Map<String, Object>> validacionMetodo(
+            org.springframework.web.method.annotation.HandlerMethodValidationException e) {
+        String mensaje = e.getAllErrors().stream().map(org.springframework.context.MessageSourceResolvable::getDefaultMessage)
+                .filter(java.util.Objects::nonNull).findFirst().orElse("Revisa los datos enviados");
+        return responder(HttpStatus.UNPROCESSABLE_CONTENT, cuerpo("VALIDACION", mensaje));
+    }
+
+    /**
      * Red de seguridad: nada debe salir del backend sin este formato.
      *
      * Los errores del propio Spring MVC (ruta inexistente, método no

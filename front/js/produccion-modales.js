@@ -14,6 +14,14 @@ import { Estado, ESTADO_PRODUCCION } from './estado.js';
 import { icono } from './iconos.js';
 import { nombreTipo, iconoTipo } from './reportes-columnas.js';
 import { abrirModal, aviso, esc, kg, miles, fechaHora, relativo, marcarCampos, puede } from './ui.js';
+import { producto as productoKardex } from './kardex-comun.js';
+
+/** «TRE14 · 02-02-0052 · Trefilado calibre 14»: se busca tecleando el Id KARDEX. */
+function textoProducto(e) {
+  const k = productoKardex(e.id);
+  return [k?.idKardex, k?.codigoContable, e.nombre].filter(Boolean).join(' · ');
+}
+const productosOrdenados = lista => [...lista].sort((a, b) => textoProducto(a).localeCompare(textoProducto(b), 'es'));
 
 /* ============================================================================
  *  PIEZAS COMPARTIDAS
@@ -108,7 +116,7 @@ export function formularioProduccion(produccion = null) {
               <div class="campo">
                 <label for="pr-f-producto">Producto <span class="obligatorio">*</span></label>
                 <select id="pr-f-producto" required>
-                  ${opciones(c.productos, p.productoId, p.producto)}
+                  ${opciones(productosOrdenados(c.productos), p.productoId, p.producto, textoProducto)}
                 </select>
               </div>
               <div class="campo">
@@ -314,10 +322,19 @@ export async function verProduccion(id, { alVerPesaje, alCertificar } = {}) {
       </div>
 
       <div class="modal__pie">
+        ${p.estado === 'PROCESO' && puede('REGISTRAR_MOVIMIENTOS') ? `
+          <button type="button" class="btn btn--linea" data-consumir title="La bobina sale de bodega por su certificado: no se vuelve a pesar">
+            <i data-icono="file-check"></i> Consumir bobina por certificado</button>` : ''}
         <button type="button" class="btn btn--fantasma" data-cerrar>Cerrar</button>
       </div>`,
 
     alMontar(caja, cerrar) {
+      caja.querySelector('[data-consumir]')?.addEventListener('click', async () => {
+        cerrar();
+        const { registrarMovimiento } = await import('./kardex-modales.js');
+        const m = await registrarMovimiento({ tipo: 'S', produccionId: p.id, destinoId: p.areaProcesoId });
+        if (m) { Estado.emitir('producciones', p); verProduccion(id, { alVerPesaje, alCertificar }); }
+      });
       caja.addEventListener('click', ev => {
         const ver = ev.target.closest('[data-ver]');
         const cert = ev.target.closest('[data-cert]');

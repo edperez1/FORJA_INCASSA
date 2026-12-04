@@ -263,75 +263,50 @@ endpoints en Java: el frontend no cambia.
 
 ---
 
-## 8 · El logotipo · `public/logo-incasa.jpg`
+## 8 · El logotipo FORJA · `front/public/`
 
-El logotipo oficial vive en **`public/logo-incasa.jpg`** y se carga por ruta
-absoluta (`/logo-incasa.jpg`). **Para actualizarlo basta con reemplazar ese
-archivo conservando el nombre**: no hay que tocar ningún HTML, CSS ni JS.
+Desde diciembre de 2026 el sistema usa el logotipo **FORJA** (yunque con greca),
+en PNG con fondo transparente:
 
-### Dónde aparece
+| Archivo | Color | Dónde se usa |
+|---|---|---|
+| `logo-forja.png` | Amarillo `#EED601` | Barra lateral, pantalla de acceso, vista previa del certificado, banda de los PDF (certificado y reporte) |
+| `logo-forja-verde.png` | Verde profundo `#00361F` | Ticket PDF de 80 mm (papel blanco) |
+| `isotipo-forja-verde.png` / `isotipo-forja.png` | Verde / amarillo | Barra superior (cambia según tema claro u oscuro) |
+| `favicon-forja.png` | Yunque amarillo sobre verde | Pestaña del navegador |
+| `icono-forja-256.png` | Ídem | Icono junto al reloj de Windows (instalador) |
+| `instalador/icono-forja.ico` | Ídem | Icono de INCASA.exe y del instalador |
 
-| Lugar                        | Archivo                        | Tamaño   |
-|------------------------------|--------------------------------|----------|
-| Barra lateral (sidebar)      | `app.html` → `.lateral__marca` | 52×52 px |
-| Encabezado superior (topbar) | `app.html` → `.barra__marca`   | 46×46 px |
-| Pantalla de acceso           | `index.html` → `.acceso__marca`| 76×76 px |
-| Icono de pestaña (favicon)   | `<link rel="icon">` en ambos HTML | —     |
-| Vista previa del certificado | `js/certificado-modal.js`      | 56×56 px |
-| **PDF del certificado**      | `js/reportes-pdf.js`           | 22 mm    |
-| **PDF del ticket 80 mm**     | `js/reportes-pdf.js`           | 16 mm    |
-| **PDF del reporte**          | `js/reportes-pdf.js`           | 18 mm    |
-
-### Cómo llega el logotipo al PDF
-
-jsPDF no puede leer una ruta: necesita los bytes de la imagen. `reportes-pdf.js`
-la descarga una sola vez, la convierte a *data URL* y la cachea:
-
-```js
-const RUTA_LOGO = '/logo-incasa.jpg';   // ← si renombras el archivo, cámbialo aquí
-export async function cargarLogo() { … }
-```
-
-Si el archivo faltara, el PDF **no falla**: dibuja un recuadro pizarra de
-respaldo y deja un aviso en consola. Un certificado sin logotipo es preferible a
-un error en plena jornada.
-
-### Notas del archivo actual
-
-- Fondo opaco **#48555D** (muestreado del propio JPG). La interfaz usa ese valor
-  como `--logo-fondo` para que la placa del logotipo se funda con la barra
-  lateral en lugar de parecer un recorte pegado.
-- El JPG **ya contiene el texto** «INCASA · Industria Centroamericana, S.A.», por
-  eso la interfaz nunca repite el nombre de la empresa a su lado: sólo añade
-  «Sistema de Pesaje».
-- Si algún día se dispone de una versión con fondo transparente (PNG o SVG),
-  reemplaza el archivo y quita `background: var(--logo-fondo)` de `.marca__logo`
-  en `css/components.css`.
-
----
+- **Para actualizarlo basta con reemplazar esos archivos conservando los nombres.**
+- El logotipo es apaisado (949 × 600): en pantalla se ajusta por **alto** y en
+  los PDF se dibuja con su proporción (`PROPORCION_LOGO` en `js/reportes-pdf.js`).
+- Si falta el archivo, el PDF no falla: dibuja un recuadro con «FORJA».
+- Los documentos siguen emitiéndose a nombre de **INCASA · Industria
+  Centroamericana, S.A.**: FORJA es la marca del sistema.
 
 ## 9 · Paleta corporativa
 
-Toda la paleta está en `css/tokens.css`, en dos capas: **rampas** (colores crudos
-de la marca) y **roles** (qué significa cada color). Los componentes sólo usan
-roles, así que un cambio de marca se hace en un único archivo.
+Paleta vigente desde diciembre de 2026. Toda vive en `css/tokens.css`, en dos
+capas: **rampas** (colores crudos de la marca) y **roles** (qué significa cada
+color). Los componentes sólo usan roles, así que un cambio de marca se hace en
+un único archivo (más las tintas RGB de los PDF en `js/reportes-pdf.js`).
 
-| Grupo                 | Valores               | Uso                                        |
-|-----------------------|-----------------------|--------------------------------------------|
-| **Gris pizarra**      | `#2D3539` `#3F4A50` `#48555D` | Barra lateral, cabeceras, tarjetas de alto contraste |
-| **Verde INCASA**      | `#008744` `#1E7E34`   | Botones principales, estados activos, confirmaciones |
-| **Dorado / ámbar**    | `#F4B400` `#E69A00`   | Lectura de báscula estabilizada, cifras y alertas |
-| **Blanco y nieve**    | `#FFFFFF` `#F8F9FA`   | Lienzo y contraste de texto                 |
+| Color | Hex | Uso |
+|-------|-----|-----|
+| **Amarillo** | `#EED601` | Lectura de báscula estabilizada, cifras y alertas (siempre sobre fondo oscuro) |
+| **Verde** | `#017A34` | Botones principales, estados activos, confirmaciones |
+| **Verde profundo** | `#00361F` | Barra lateral, cabeceras de tabla, hover de botones, bandas de los PDF |
+| **Gris azulado** | `#85A0B0` | Texto secundario, bordes, textos tenues de la barra lateral |
+| **Casi negro** | `#152525` | Texto principal, superficies del tema oscuro, texto de los PDF |
+| Blanco / nieve | `#FFFFFF` `#F8F9FA` | Lienzo |
 
-Dos criterios que conviene respetar al ampliar la interfaz:
-
-- **El ámbar es el idioma de la medición.** El visor se enciende en ámbar cuando
-  la lectura está estabilizada, igual que un LED de indicador industrial. Si se
-  usa como color decorativo deja de avisar.
-- **El verde es acción, no estado.** Botón principal, tecla «Capturar peso» y
-  confirmaciones. El semáforo del peso lo lleva el ámbar.
-
----
+- **El amarillo es el idioma de la medición.** Sobre fondo claro no se lee: el
+  texto amarillo en tema claro usa `--ambar-texto` (`#6B6000`).
+- **El verde es acción, no estado.**
+- El logotipo trae su fondo `#48555D` dentro del JPG: la placa del logo
+  (`--logo-fondo`) lo conserva hasta tener una versión con fondo transparente.
+- Las pestañas de colores del KARDEX (`css/kardex.css`, `.kx-hoja--*`) copian
+  los colores de las hojas del Excel a propósito, para que se reconozcan.
 
 ## 10 · Reglas del dominio
 
@@ -362,3 +337,17 @@ muestran con un decimal porque la celda no resuelve centésimas.
   neto de cada pesaje.
 - **Los catálogos se desactivan**, no se borran, para que las producciones
   antiguas conserven sus nombres.
+
+---
+
+## KARDEX (inventario, movimientos y certificados)
+
+El sistema sustituye la hoja `KARDEX Noviembre 3.xlsx`: libro de movimientos,
+certificados de bobina, existencias, kardex por bodega, diferencias por planta,
+consumo por aplicar, capa de zinc, balance, inventario físico, cierre de
+periodos e importación del Excel. Se usa desde los menús **Movimientos**,
+**Inventario**, **Reportes KARDEX** y **Control de inventario**.
+
+- Análisis funcional: [`docs/analisis-kardex-incasa.md`](docs/analisis-kardex-incasa.md)
+- Implementación, reglas y pruebas: [`docs/kardex-implementacion.md`](docs/kardex-implementacion.md)
+- Datos reales de noviembre para importar o probar: `docs/kardex-datos/movimientos-noviembre-2026.csv`

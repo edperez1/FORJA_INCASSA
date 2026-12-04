@@ -15,6 +15,8 @@
 
 import '../css/admin.css';
 import { API } from './api.js';
+import { montarSerie } from './serie-admin.js';
+import { pintarProductosKardex, pintarCentros, pintarMaquinas } from './kardex-catalogo.js';
 import {
   $, $$, esc, aviso, abrirModal, fechaHora, relativo, iniciales,
   sesion, puede, marcarCampos
@@ -29,6 +31,10 @@ const PESTANAS = [
   { id: 'permisos',  texto: 'Roles y permisos', icono: 'shield-check', permiso: 'GESTIONAR_PERMISOS', pintar: pintarPermisos },
   { id: 'catalogos', texto: 'Catálogos', icono: 'tags',     permiso: 'GESTIONAR_CATALOGOS', pintar: pintarCatalogos },
   { id: 'bascula',   texto: 'Báscula',   icono: 'scale',    permiso: 'GESTIONAR_CATALOGOS', pintar: pintarBascula },
+  /* KARDEX: catálogo contable (Cat. Prod, Catalog CC y máquinas) */
+  { id: 'kx-productos', texto: 'Productos KARDEX', icono: 'package', permiso: 'GESTIONAR_CATALOGOS', pintar: p => pintarProductosKardex(p) },
+  { id: 'kx-centros',   texto: 'Centros de costo', icono: 'factory', permiso: 'GESTIONAR_CATALOGOS', pintar: p => pintarCentros(p) },
+  { id: 'kx-maquinas',  texto: 'Máquinas',         icono: 'cable',   permiso: 'GESTIONAR_CATALOGOS', pintar: p => pintarMaquinas(p) },
   { id: 'auditoria', texto: 'Auditoría', icono: 'activity', permiso: 'VER_AUDITORIA',       pintar: pintarAuditoria }
 ];
 
@@ -85,6 +91,7 @@ export async function montarAdmin(contenedor) {
     try { sessionStorage.setItem(CLAVE_PESTANA, pestana.id); } catch { /* sin persistencia */ }
 
     const turno = ++turnoActual;
+    panel.onclick = null;   // las pestañas del KARDEX delegan clics en el panel
     return pestana.pintar(panel, turno);
   };
 
@@ -837,7 +844,7 @@ async function pintarBascula(panel, turno) {
             <label for="b-division">División (kg) <span class="obligatorio">*</span></label>
             <input id="b-division" type="number" required min="0.01" step="0.01" inputmode="decimal"
                    class="num" value="${esc(b.divisionKg ?? '')}">
-            <small>Resolución mínima que marca la celda.</small>
+            <small>Valor configurado: ajústelo según el indicador. No es una especificación oficial confirmada del X10.</small>
           </div>
           <div class="campo">
             <label for="b-area">Área</label>
@@ -862,6 +869,7 @@ async function pintarBascula(panel, turno) {
       </form>
     </div>`;
   montarIconos(panel);
+  montarSerie(panel);
 
   $('form', panel).addEventListener('submit', async ev => {
     ev.preventDefault();

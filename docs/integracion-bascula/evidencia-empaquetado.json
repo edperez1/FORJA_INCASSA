@@ -1,0 +1,16 @@
+{
+  "fecha": "2026-10-29",
+  "javascriptHttpIgualAlJar": true,
+  "htmlConIfModifiedSince": 200,
+  "pruebasFrontend": 15,
+  "baseTemporal": "H2 en memoria",
+  "lector": "jSerialComm real",
+  "pruebasBackend": 35,
+  "sha256": "508D3D01CB752581B75EC13CEC240EE6470B85F443307121399C94B1C60C3854",
+  "estadoFisico": "DESCONECTADA",
+  "bundle": "/assets/panel-juGwVvtv.js",
+  "htmlCacheControl": "no-store",
+  "capturaFisicaHabilitada": false,
+  "htmlHttpIgualAlJar": true,
+  "jar": "backend/target-panel/pesaje-3.0.0.jar"
+}

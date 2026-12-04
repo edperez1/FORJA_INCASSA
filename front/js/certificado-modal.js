@@ -12,9 +12,10 @@
  *  ==========================================================================*/
 
 import { abrirModal, esc, kg, miles, fechaHora } from './ui.js';
+import { descripcionOrigen } from './origen-peso.js';
 
 /** Ruta del logotipo oficial, la misma que usa el PDF. */
-const RUTA_LOGO = '/logo-incasa.jpg';
+const RUTA_LOGO = '/logo-forja.png';   // amarillo: la cabecera es oscura
 
 /**
  * Los datos del equipo (modelo, capacidad, división) vienen en el propio
@@ -55,7 +56,7 @@ export function verCertificado(registro, { alDescargarPDF, alDescargarTicket, al
         <article class="certificado">
 
           <header class="certificado__cabeza">
-            <img src="${RUTA_LOGO}" alt="INCASA" width="56" height="56">
+            <img src="${RUTA_LOGO}" alt="FORJA" width="88" height="56">
             <div>
               <b>INCASA</b>
               <small>Industria Centroamericana, S.A.</small>
@@ -156,8 +157,7 @@ export function verCertificado(registro, { alDescargarPDF, alDescargarTicket, al
           </section>
 
           <p class="certificado__declaracion">
-            Los pesos consignados proceden de la lectura directa y certificada de la
-            celda de carga del equipo indicado.<br>
+            ${esc(descripcionOrigen(registro))}<br>
             Este documento no es válido con enmiendas ni tachaduras.
           </p>
 

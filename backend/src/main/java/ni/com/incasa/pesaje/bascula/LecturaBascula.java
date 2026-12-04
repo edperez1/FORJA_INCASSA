@@ -24,5 +24,7 @@ public record LecturaBascula(
         boolean sobrecarga,
         double capacidad,
         double division,
-        Instant ts
+        Instant ts,
+        String origen,
+        String lecturaId
 ) { }

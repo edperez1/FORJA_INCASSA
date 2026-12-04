@@ -1,0 +1,28 @@
+✔ el WebSocket abierto no declara conexión física (11.8944ms)
+✔ lectura validada muestra físico y habilita captura, nunca comandos físicos (3.8361ms)
+✔ simulador backend no se convierte automáticamente en fuente física ni simulación local (0.2306ms)
+✔ sin equipo: panel permanente, COM y captura deshabilitada desde la consulta inicial (0.4102ms)
+✔ los diagnósticos del panel son explícitos y nunca habilitan captura (0.1743ms)
+✔ el panel del trabajador no contiene información técnica ni diagnósticos ocultos (3.4296ms)
+✔ WebSocket comunica datos físicos, estabilidad y pérdida sin recargar (0.4665ms)
+✔ lectura caducada o simulada jamás hace aparecer báscula conectada (0.1451ms)
+✔ al vencer la lectura también se actualizan fuente, lateral y bloqueo de captura (0.4024ms)
+✔ panel físico sigue visible y desconectado en manual o simulación local (0.1965ms)
+✔ fallo físico conserva formulario y bloquea nuevas capturas (0.2865ms)
+✔ captura inestable o antigua se rechaza sin modificar el formulario (0.1994ms)
+✔ capturar espera confirmación del servidor y evita doble pulsación (0.458ms)
+✔ el formulario exige recapturar si cambia el peso real (0.3746ms)
+✔ un fallo de captura no llena el formulario ni inventa una lectura (0.2946ms)
+✔ manual no se sobrescribe por lecturas físicas ni simuladas (0.0603ms)
+✔ todos los errores tienen título y orientación útil (0.0775ms)
+✔ documentos distinguen físico verificado, manual, simulación e histórico (0.059ms)
+✔ certificado y ticket se generan con la declaración manual (115.2518ms)
+ℹ tests 19
+ℹ suites 0
+ℹ pass 19
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 238.0889
+FIN 

@@ -137,6 +137,7 @@ public class BasculaWebSocketHandler extends TextWebSocketHandler {
 
     @Override
     protected void handleTextMessage(WebSocketSession sesion, TextMessage mensaje) {
+        if (!simular) return; // Sin protocolo confirmado no se envían comandos físicos.
         Conexion con = abiertas.get(sesion.getId());
         if (con == null) return;
         Estado e = con.estado();
@@ -178,7 +179,7 @@ public class BasculaWebSocketHandler extends TextWebSocketHandler {
         });
     }
 
-    private void enviar(String id, WebSocketSession salida, LecturaBascula lectura) {
+    private void enviar(String id, WebSocketSession salida, Object lectura) {
         try {
             if (salida.isOpen()) {
                 salida.sendMessage(new TextMessage(json.writeValueAsString(lectura)));
@@ -216,7 +217,9 @@ public class BasculaWebSocketHandler extends TextWebSocketHandler {
                     bruto > e.capacidad,
                     e.capacidad,
                     e.division,
-                    Instant.now()
+                    Instant.now(),
+                    "simulador",
+                    null
             ));
         });
     }
@@ -266,6 +269,12 @@ public class BasculaWebSocketHandler extends TextWebSocketHandler {
     /** El indicador no resuelve por debajo de su división de escala (0.5 kg). */
     private static double redondear(double kg, double division) {
         return Math.round(kg / division) * division;
+    }
+
+    public void difundirEstado(ServicioSerie.Estado estado) {
+        // El diagnóstico de tramas queda reservado a Administración.
+        var publico = estado.publico();
+        abiertas.forEach((id, con) -> enviar(id, con.salida(), publico));
     }
 
     private static String parametro(WebSocketSession sesion, String nombre, String porDefecto) {

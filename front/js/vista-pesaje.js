@@ -12,6 +12,7 @@
  *  ==========================================================================*/
 
 import { API } from './api.js';
+import { estadoFisicoVisible } from './estado-bascula.js';
 import { Bascula } from './bascula.js';
 import { Estado } from './estado.js';
 import { icono } from './iconos.js';
@@ -19,7 +20,8 @@ import { nombreTipo, iconoTipo } from './reportes-columnas.js';
 import { descargarCertificado, descargarTicket, imprimirCertificado, imprimirTicket } from './reportes.js';
 import { verCertificado } from './certificado-modal.js';
 import { formularioProduccion, terminarProduccion, avisoCierre, ruta, cantidad, producido } from './produccion-modales.js';
-import { $, $$, aviso, kg, miles, hora, hoyISO, esc, marcarCampos } from './ui.js';
+import { $, $$, aviso, kg, miles, hora, hoyISO, esc, marcarCampos, puede } from './ui.js';
+import { prepararKardexPesaje, pintarKardexPesaje, leerKardexPesaje, limpiarKardexPesaje, CAMPOS_KARDEX } from './pesaje-kardex.js';
 
 const CLAVE_PRODUCCION = 'incasa_produccion_elegida';
 
@@ -28,6 +30,9 @@ export const VistaPesaje = {
   enlaceSimulado: null,
   socketConectado: false,
   lectura: null,       // última trama recibida
+  estadoFisico: { estado: 'DESCONECTADA' },
+  captura: null,
+  versionEstado: 0,
   abiertas: [],        // producciones en PROCESO
   ultimoRegistro: null,
 
@@ -54,6 +59,19 @@ export const VistaPesaje = {
     Estado.on('pesajes', () => { this.cargarProducciones(); this.pintarRecientes(); });
 
     this.conectarBascula();
+    await this.consultarEstadoFisico();
+    this.consultaFisica = setInterval(() => this.consultarEstadoFisico(), 2000);
+    if (puede('GESTIONAR_CATALOGOS')) {
+      const reintentar = document.createElement('button');
+      reintentar.type = 'button'; reintentar.className = 'btn btn--linea btn--sm';
+      reintentar.textContent = 'Reintentar conexión';
+      reintentar.addEventListener('click', async () => {
+        try { await API.accionSerie('reconectar'); }
+        catch (e) { aviso('No se pudo reconectar', e.message, 'error'); }
+      });
+      $('#fuente-botones').append(reintentar);
+    }
+    this.vigilancia = setInterval(() => this.vigilarEstadoFisico(), 500);
     await Promise.all([this.cargarProducciones(), this.pintarRecientes()]);
     this.pintarResumen();
   },
@@ -61,6 +79,52 @@ export const VistaPesaje = {
   /** Al volver a la vista, los datos pueden haber cambiado en otra pantalla. */
   alMostrar() {
     this.cargarProducciones();
+    this.consultarEstadoFisico();
+  },
+
+  async consultarEstadoFisico() {
+    if (this.consultandoFisico) return;
+    this.consultandoFisico = true;
+    const version = this.versionEstado;
+    try {
+      const estado = await API.estadoSerie();
+      if (version === this.versionEstado) this.recibirLectura(estado);
+    } catch {
+      if (version === this.versionEstado) {
+        this.estadoFisico = { ...this.estadoFisico, estado: 'INTERRUMPIDA', capturaFisicaHabilitada: false, lecturaFisica: null };
+        this.lectura = null;
+        if (!['manual', 'simulador'].includes(this.fuente)) this.fijarFuente('esperando');
+        this.pintarEstadoFisico();
+      }
+    } finally { this.consultandoFisico = false; }
+  },
+
+  pintarEstadoFisico() {
+    const panel = estadoFisicoVisible(this.estadoFisico);
+    const texto = (selector, valor) => { if ($(selector).textContent !== valor) $(selector).textContent = valor; };
+    texto('#estado-fisico-texto', panel.tituloCliente);
+    $('#estado-bascula').dataset.modo = panel.tituloCliente === 'Conectada' ? 'conectada' : 'esperando';
+    texto('#estado-fisico-mensaje', panel.mensajeCliente);
+    const otroModo = ['simulador', 'manual'].includes(this.fuente);
+    texto('#estado-fisico-diagnostico', panel.ayudaCliente
+      + (otroModo ? (this.fuente === 'manual' ? ' Está usando ingreso manual.' : ' Está usando una simulación.') : ''));
+  },
+
+  vigilarEstadoFisico() {
+    if (this.captura?.venceEn && Date.parse(this.captura.venceEn) <= Date.now()) {
+      this.captura = null;
+      $('#folio-previo').textContent = 'Vuelva a capturar el peso';
+    }
+    const panel = estadoFisicoVisible(this.estadoFisico);
+    if (['CONECTADA', 'INESTABLE'].includes(this.estadoFisico.estado) && panel.titulo !== 'BÁSCULA CONECTADA') {
+      this.estadoFisico = { ...this.estadoFisico, estado: 'INTERRUMPIDA', lecturaFisica: null, capturaFisicaHabilitada: false };
+      if (!['manual', 'simulador'].includes(this.fuente)) {
+        this.lectura = null; this.fijarFuente('esperando');
+      }
+    }
+    this.pintarEstadoFisico();
+    this.pintarEstadoEnlace();
+    if (this.fuente === 'conectada' && !panel.captura) $('#tecla-capturar').disabled = true;
   },
 
   /** Elige una producción desde otra vista («Pesar» en Producciones). */
@@ -108,10 +172,14 @@ export const VistaPesaje = {
       this.pintarFicha();
     });
     $$('input[name="tipo"]').forEach(r => r.addEventListener('change', () => this.pintarTipo()));
+    // Bloque KARDEX del pesaje (turno A/B, máquina, certificado).
+    prepararKardexPesaje().then(() => this.pintarTipo());
     $('#tara').addEventListener('input', () => this.calcularNeto());
     $('#forma-pesaje').addEventListener('submit', ev => this.guardar(ev));
     $('#btn-limpiar').addEventListener('click', () => this.limpiarFormulario());
     $('#btn-certificado').addEventListener('click', () => this.certificarUltimo());
+    // Con la generación automática desactivada el botón no se ofrece en planta (el código se conserva).
+    $('#btn-certificado').hidden = !Estado.kardex?.certificadoAutomatico;
 
     $('#btn-nueva-produccion').addEventListener('click', async () => {
       const nueva = await formularioProduccion();
@@ -216,6 +284,7 @@ export const VistaPesaje = {
       : 'Código de lote (opcional)';
     $('#codigo-bobina').placeholder = entrada ? 'BOB-84532' : 'LOTE-001';
     $('#codigo-bobina').required = entrada;
+    pintarKardexPesaje(this.tipoElegido(), p);
   },
 
   /* ======================================================================
@@ -237,6 +306,13 @@ export const VistaPesaje = {
       trama => this.recibirLectura(trama),
       estado => {
         this.socketConectado = estado === 'conectada';
+        if (!this.socketConectado) {
+          this.versionEstado++;
+          this.estadoFisico = { ...this.estadoFisico, estado: 'INTERRUMPIDA', capturaFisicaHabilitada: false, lecturaFisica: null };
+          this.lectura = null;
+          this.pintarEstadoFisico();
+          this.consultarEstadoFisico();
+        }
         // Mientras el operario usa simulador o contingencia, el socket no manda.
         if (this.fuente === 'simulador' || this.fuente === 'manual') return;
         this.fijarFuente(this.fuenteReal());
@@ -246,10 +322,13 @@ export const VistaPesaje = {
 
   /** A qué se vuelve al salir del simulador o de la contingencia. */
   fuenteReal() {
-    return this.socketConectado ? 'conectada' : 'esperando';
+    return this.lectura?.origen === 'conectada'
+      && ['CONECTADA', 'INESTABLE'].includes(this.estadoFisico.estado) ? 'conectada' : 'esperando';
   },
 
   fijarFuente(modo) {
+    if (modo !== this.fuente) this.captura = null;
+    if (modo !== 'conectada') $('#tara').readOnly = false;
     // Al salir del simulador se detiene de verdad y se vuelve al indicador real.
     if (this.fuente === 'simulador' && modo !== 'simulador') {
       Bascula.detener();
@@ -258,6 +337,7 @@ export const VistaPesaje = {
     }
 
     this.fuente = modo;
+    this.pintarEstadoFisico();
     this.pintarFuente();
     this.pintarEstadoEnlace();
 
@@ -273,6 +353,7 @@ export const VistaPesaje = {
     caja.dataset.modo = this.fuente;
     $('#fuente-manual').hidden = this.fuente !== 'manual';
     $('#fuente-botones').hidden = this.fuente === 'manual';
+    $('#fuente-formacion').hidden = this.fuente === 'manual';
 
     const textos = {
       esperando: `<span class="fuente__esperando" aria-hidden="true"></span>
@@ -285,6 +366,11 @@ export const VistaPesaje = {
                   indicador; quedará marcado como ingreso manual.`
     };
     $('#fuente-estado').innerHTML = textos[this.fuente];
+    if (this.fuente === 'esperando' || this.fuente === 'conectada') {
+      $('#fuente-estado').textContent = this.fuente === 'conectada'
+        ? 'El peso se recibe automáticamente de la báscula.'
+        : 'Espere la conexión o use ingreso manual si está autorizado.';
+    }
 
     if (this.fuente === 'simulador') {
       btnSimular.innerHTML = `${icono('circle-stop')} Detener simulación`;
@@ -294,7 +380,7 @@ export const VistaPesaje = {
       btnSimular.className = 'btn btn--ambar btn--sm';
     }
 
-    const enVivo = this.fuente === 'simulador' || this.fuente === 'conectada';
+    const enVivo = this.fuente === 'simulador'; // Comandos físicos pendientes de protocolo oficial.
     ['#tecla-cero', '#tecla-tara', '#tecla-bruto'].forEach(s => { $(s).disabled = !enVivo; });
   },
 
@@ -305,7 +391,10 @@ export const VistaPesaje = {
       return;
     }
 
+    this.captura = null;
+    $('#tara').readOnly = false;
     this.fuente = 'simulador';
+    this.pintarEstadoFisico();
     // El simulador responde a las mismas teclas; el socket real sigue abierto
     // por debajo, pero sus tramas se ignoran mientras dure la simulación.
     const sim = Bascula.iniciar(Estado.equipo.codigo, t => this.recibirLectura(t, true), () => {});
@@ -326,6 +415,7 @@ export const VistaPesaje = {
       return aviso('Fuera de capacidad', `La báscula admite hasta ${miles(capacidad)} kg`, 'error');
     }
 
+    this.captura = { origen: 'manual' };
     $('#peso-bruto').value = kg(valor);
     this.calcularNeto();
     $('#folio-previo').textContent = 'MANUAL ' + hora(new Date().toISOString());
@@ -351,9 +441,9 @@ export const VistaPesaje = {
   },
 
   pintarEstadoEnlace() {
-    const textos = { esperando: 'esperando', conectada: 'conectada', simulador: 'simulación', manual: 'manual' };
-    $('#enlace-bascula').dataset.estado = this.fuente;
-    $('#enlace-texto').textContent = `${Estado.equipo.codigo} · ${textos[this.fuente]}`;
+    const fisico = estadoFisicoVisible(this.estadoFisico);
+    $('#enlace-bascula').dataset.estado = fisico.titulo === 'BÁSCULA CONECTADA' ? 'conectada' : 'esperando';
+    $('#enlace-texto').textContent = `${Estado.equipo.codigo} · ${fisico.tituloCliente}`;
   },
 
   /** Datos del equipo en el cabezal: salen de la báscula activa del catálogo. */
@@ -367,6 +457,7 @@ export const VistaPesaje = {
     this.limpiarVisor();
     this.pintarFuente();
     this.pintarEstadoEnlace();
+    this.pintarEstadoFisico();
   },
 
   /* ======================================================================
@@ -374,18 +465,54 @@ export const VistaPesaje = {
    * ====================================================================*/
 
   recibirLectura(t, simulada = false) {
+    if (t.tipo === 'estado') {
+      this.versionEstado++;
+      this.estadoFisico = t;
+      this.pintarEstadoFisico();
+      if (t.lecturaFisica && estadoFisicoVisible(t).titulo === 'BÁSCULA CONECTADA') {
+        this.recibirLectura(t.lecturaFisica);
+      } else {
+        if (!['manual', 'simulador'].includes(this.fuente)) {
+          this.lectura = null; this.fijarFuente('esperando');
+        }
+      }
+      this.pintarEstadoEnlace();
+      return;
+    }
+    if (!simulada && t.origen !== 'conectada') {
+      // Una muestra sintética jamás altera el estado físico que informa el backend.
+      if (this.fuente !== 'manual' && this.fuente !== 'simulador') this.fijarFuente('esperando');
+      return;
+    }
     // Durante la simulación, las tramas reales se descartan (y al revés). En
     // contingencia manda lo que teclea el operario: ninguna trama pisa el visor.
+    if (!simulada && t.origen === 'conectada' && t.lecturaId) {
+      if (this.captura?.origen === 'conectada' && (!t.estable
+          || t.bruto !== this.captura.bruto || t.tara !== this.captura.tara)) {
+        this.captura = null;
+        $('#folio-previo').textContent = 'El peso cambió. Vuelva a capturar';
+      }
+      this.versionEstado++;
+      this.estadoFisico = { ...this.estadoFisico, estado: t.estable ? 'CONECTADA' : 'INESTABLE',
+        ultimaValida: t.ts, lecturaFisica: t, capturaFisicaHabilitada: t.estable && t.bruto > 0 && t.tara < t.bruto };
+      this.pintarEstadoFisico();
+    }
     if (this.fuente === 'manual') return;
     if (simulada !== (this.fuente === 'simulador')) return;
+    if (!simulada && (!t.lecturaId || estadoFisicoVisible(this.estadoFisico).titulo !== 'BÁSCULA CONECTADA')) return;
     this.lectura = t;
+    if (!simulada) {
+      this.estadoFisico = { ...this.estadoFisico, estado: t.estable ? 'CONECTADA' : 'INESTABLE' };
+      this.fijarFuente('conectada');
+    }
 
     if (t.capacidad && !simulada) {
       Estado.equipo = { ...Estado.equipo, modelo: t.modelo || Estado.equipo.modelo,
         capacidad: t.capacidad, division: t.division ?? Estado.equipo.division };
     }
 
-    const listo = t.estable && t.bruto > 5 && !t.sobrecarga;
+    const listo = !this.capturando && t.estable && t.bruto > 0 && t.tara < t.bruto && !t.sobrecarga
+      && (simulada || estadoFisicoVisible(this.estadoFisico).captura);
 
     /* Al pasar de «en movimiento» a «estable» el número hace un conteo corto
        hasta el valor definitivo: es el instante en que el operario debe mirar
@@ -445,16 +572,42 @@ export const VistaPesaje = {
     requestAnimationFrame(paso);
   },
 
-  capturar() {
-    const t = this.lectura;
-    if (!t) return;
+  async capturar() {
+    let t = this.lectura;
+    const origen = this.fuente;
+    if (this.capturando || !['conectada', 'simulador'].includes(origen)
+      || !t || !t.estable || t.sobrecarga || Date.now() - Date.parse(t.ts) > (this.estadoFisico.vigenciaMs || 3000)) return;
+    if (origen === 'conectada') {
+      this.capturando = true;
+      this.captura = null;
+      $('#tecla-capturar').disabled = true;
+      try {
+        const respuesta = await API.capturarLectura(t.lecturaId);
+        if (this.fuente !== origen || !estadoFisicoVisible(this.estadoFisico).captura) return;
+        t = respuesta.lectura;
+        if (this.lectura?.bruto !== t.bruto || this.lectura?.tara !== t.tara) {
+          aviso('El peso cambió', 'Espere un peso estable y vuelva a capturar.', 'alerta');
+          return;
+        }
+        this.captura = { origen, lecturaId: t.lecturaId, ts: t.ts, venceEn: respuesta.venceEn, bruto: t.bruto, tara: t.tara };
+      } catch (e) {
+        aviso('No se capturó el peso', e.message || 'Espere un peso estable e intente nuevamente.', 'error');
+        return;
+      } finally {
+        this.capturando = false;
+        const lista = this.fuente === 'conectada' ? estadoFisicoVisible(this.estadoFisico).captura
+          : this.fuente === 'simulador' && this.lectura?.estable;
+        $('#tecla-capturar').disabled = !lista;
+      }
+    } else this.captura = { origen, ts: t.ts };
 
     $('#peso-bruto').value = kg(t.bruto);
-    if (!parseFloat($('#tara').value)) $('#tara').value = kg(t.tara);
+    if (this.fuente === 'conectada' || !parseFloat($('#tara').value)) $('#tara').value = kg(t.tara);
+    $('#tara').readOnly = this.fuente === 'conectada';
     this.calcularNeto();
 
     $('#folio-previo').textContent = 'CAPTURADO ' + hora(t.ts);
-    aviso('Peso capturado', `${kg(t.bruto)} kg brutos`, 'ok');
+    aviso('Peso capturado', `${kg(t.bruto)} kg. Complete el registro y guarde sin retirar la carga.`, 'ok');
     $('#codigo-bobina').focus();
   },
 
@@ -484,6 +637,14 @@ export const VistaPesaje = {
 
   async guardar(ev) {
     ev.preventDefault();
+    if (!this.captura) return aviso('Capture nuevamente', 'Seleccione una lectura válida o use ingreso manual.', 'error');
+    if (this.captura.venceEn && Date.parse(this.captura.venceEn) <= Date.now()) {
+      this.captura = null;
+      return aviso('Vuelva a capturar', 'El peso capturado venció. Capture nuevamente antes de guardar.', 'error');
+    }
+    if (this.captura.origen === 'conectada' && (this.fuente !== 'conectada' || !this.lectura?.estable)) {
+      return aviso('Comunicación interrumpida o peso inestable', 'Revise la báscula y capture nuevamente.', 'error');
+    }
 
     const produccion = this.produccionElegida();
     const tipo = this.tipoElegido();
@@ -527,9 +688,18 @@ export const VistaPesaje = {
       // Deja constancia de cómo se obtuvo el peso: una auditoría debe poder
       // distinguir una lectura certificada de una tecleada en contingencia.
       estable: this.fuente !== 'manual',
-      origenLectura: this.fuente === 'esperando' ? 'manual' : this.fuente,
+      origenLectura: this.captura.origen,
+      lecturaId: this.captura.lecturaId,
       observaciones: $('#observaciones').value.trim()
     };
+
+    // Registro en el KARDEX en la misma operación.
+    const kx = leerKardexPesaje();
+    if (kx?.error) {
+      $('#' + kx.campo)?.focus();
+      return aviso('Falta un dato del KARDEX', kx.error, 'error');
+    }
+    if (kx) pesaje.kardex = kx.datos;
 
     const boton = $('#forma-pesaje button[type="submit"]');
     boton.dataset.cargando = 'si';
@@ -540,7 +710,9 @@ export const VistaPesaje = {
       this.ultimoRegistro = registro;
 
       aviso('Pesaje guardado',
-        `Folio ${registro.folio} · ${nombreTipo(registro.tipo)} · ${kg(registro.pesoNeto)} kg netos`, 'ok');
+        `Folio ${registro.folio} · ${nombreTipo(registro.tipo)} · ${kg(registro.pesoNeto)} kg netos`
+        + (kx ? ` · registrado en el KARDEX${kx.datos.turno ? ' (turno ' + kx.datos.turno + ')' : ''}` : ''), 'ok');
+      if (kx) { limpiarKardexPesaje(); Estado.emitir('kardex', registro); }
       $('#folio-previo').textContent = registro.folio;
 
       this.limpiarFormulario(false);
@@ -554,12 +726,15 @@ export const VistaPesaje = {
         if (registro.cierre.terminada) Estado.emitir('producciones', registro);
         await avisoCierre(registro.cierre, registro);
       }
-      this.abrirCertificado(registro);
+      // Generación automática del certificado de pesaje: se conserva, pero en la
+      // operación habitual de INCASA está desactivada (incasa.certificados.
+      // generacion-automatica). Los certificados de bobina se registran en el KARDEX.
+      if (Estado.kardex?.certificadoAutomatico) this.abrirCertificado(registro);
     } catch (error) {
       aviso('No se guardó', error.message || 'Intenta de nuevo', 'error');
       marcarCampos(error, {
         codigoBobina: 'codigo-bobina', cantidad: 'cantidad', pesoBruto: 'peso-bruto', tara: 'tara',
-        observaciones: 'observaciones', produccionId: 'produccion'
+        observaciones: 'observaciones', produccionId: 'produccion', ...CAMPOS_KARDEX
       }, $('#forma-pesaje'));
       // La producción pudo cerrarse en otra terminal mientras tanto.
       if (error.codigo === 'PRODUCCION_CERRADA') this.cargarProducciones();
@@ -570,6 +745,8 @@ export const VistaPesaje = {
   },
 
   limpiarFormulario(avisar = true) {
+    this.captura = null;
+    $('#tara').readOnly = false;
     ['#peso-bruto', '#peso-neto', '#codigo-bobina', '#cantidad', '#observaciones'].forEach(s => { $(s).value = ''; });
     $('#tara').value = '0.0';
     $('#peso-manual').value = '';

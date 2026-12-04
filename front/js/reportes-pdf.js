@@ -8,7 +8,7 @@
  *    · construirTicket()       → ticket de 80 mm para la impresora térmica.
  *    · construirReporte()      → listado de producción del periodo (A4 apaisado).
  *
- *  Los tres llevan el logotipo real (`public/logo-incasa.jpg`) incrustado.
+ *  Los tres llevan el logotipo FORJA (`public/logo-forja*.png`) incrustado.
  *
  *  Este módulo se carga BAJO DEMANDA desde js/reportes.js (import dinámico):
  *  jsPDF pesa unos 300 kB y no tiene sentido que la terminal los descargue
@@ -16,6 +16,7 @@
  *  ==========================================================================*/
 
 import { jsPDF } from 'jspdf';
+import { descripcionOrigen } from './origen-peso.js';
 import autoTable from 'jspdf-autotable';
 
 import { COLUMNAS, nombreTipo } from './reportes-columnas.js';
@@ -23,14 +24,14 @@ import { kg, miles, fecha, fechaHora } from './ui.js';
 
 /* Paleta corporativa en RGB para jsPDF. */
 const TINTA = {
-  pizarra:  [63, 74, 80],     // #3F4A50
-  oscuro:   [45, 53, 57],     // #2D3539
-  verde:    [0, 135, 68],     // #008744
-  verdeOsc: [20, 92, 37],
-  verdeSuave: [227, 245, 235],
-  ambar:    [230, 154, 0],    // #E69A00
-  gris:     [110, 122, 130],
-  linea:    [221, 226, 229],
+  pizarra:  [0, 54, 31],     // #00361F verde profundo (bandas y títulos)
+  oscuro:   [21, 37, 37],    // #152525 casi negro (texto)
+  verde:    [1, 122, 52],    // #017A34 verde INCASA
+  verdeOsc: [0, 54, 31],     // #00361F
+  verdeSuave: [226, 242, 232],
+  ambar:    [238, 214, 1],   // #EED601 amarillo de medición
+  gris:     [95, 122, 137],  // #5F7A89 (gris azulado oscurecido para que se lea en papel)
+  linea:    [214, 224, 230],
   nieve:    [248, 249, 250]
 };
 
@@ -63,54 +64,64 @@ const equipoDe = (r) => ({
  *  LOGOTIPO
  * ==========================================================================*/
 
-/** Ruta del logotipo oficial. Cambia aquí si se renombra el archivo. */
-const RUTA_LOGO = '/logo-incasa.jpg';
+/** Logotipo FORJA: amarillo para la banda oscura, verde para papel blanco. */
+const LOGOS = {
+  oscuro: '/logo-forja.png',        // certificado y reporte: va sobre la banda verde profundo
+  claro:  '/logo-forja-verde.png'   // ticket: va sobre papel blanco
+};
+/** Proporción ancho / alto del logotipo (949 × 600 px). */
+const PROPORCION_LOGO = 949 / 600;
 
-let logoCache = null;
+const logoCache = {};
 
 /**
- * Carga `public/logo-incasa.jpg` y lo devuelve como data URL para jsPDF.
- * Se cachea: el operario puede emitir decenas de certificados por turno y no
- * tiene sentido volver a leer el archivo cada vez.
- *
- * Si el archivo no está, devuelve `null` y los documentos se dibujan con el
+ * Carga el logotipo y lo devuelve como data URL para jsPDF (jsPDF no lee rutas).
+ * Si el archivo no está, devuelve `false` y los documentos se dibujan con el
  * recuadro de respaldo: un certificado sin logo es mejor que un error.
+ *
+ * @param {'oscuro'|'claro'} fondo  sobre qué se va a dibujar
  */
-export async function cargarLogo() {
-  if (logoCache !== null) return logoCache;
+export async function cargarLogo(fondo = 'oscuro') {
+  if (logoCache[fondo] !== undefined) return logoCache[fondo];
+  const ruta = LOGOS[fondo] ?? LOGOS.oscuro;
 
   try {
-    const r = await fetch(RUTA_LOGO);
+    const r = await fetch(ruta);
     if (!r.ok) throw new Error(`HTTP ${r.status}`);
     const blob = await r.blob();
 
-    logoCache = await new Promise((resolver, rechazar) => {
+    logoCache[fondo] = await new Promise((resolver, rechazar) => {
       const lector = new FileReader();
       lector.onload = () => resolver(lector.result);
       lector.onerror = () => rechazar(lector.error);
       lector.readAsDataURL(blob);
     });
   } catch (e) {
-    console.warn(`[pdf] No se pudo cargar ${RUTA_LOGO}; el documento saldrá sin logotipo.`, e);
-    logoCache = false;   // false = intentado y fallido, no reintentar
+    console.warn(`[pdf] No se pudo cargar ${ruta}; el documento saldrá sin logotipo.`, e);
+    logoCache[fondo] = false;   // false = intentado y fallido, no reintentar
   }
 
-  return logoCache;
+  return logoCache[fondo];
 }
 
-/** Dibuja el logotipo, o un recuadro con las iniciales si no está disponible. */
-function dibujarLogo(doc, logo, x, y, lado) {
+/**
+ * Dibuja el logotipo con `alto` mm de alto (el ancho sale de su proporción),
+ * o un recuadro con la inicial si no está disponible. Devuelve el ancho usado.
+ */
+function dibujarLogo(doc, logo, x, y, alto) {
+  const ancho = alto * PROPORCION_LOGO;
   if (logo) {
-    // El JPG ya trae fondo pizarra opaco, así que se coloca tal cual.
-    doc.addImage(logo, 'JPEG', x, y, lado, lado);
-    return;
+    // PNG transparente, comprimido y reutilizado (alias): el PDF no engorda.
+    doc.addImage(logo, 'PNG', x, y, ancho, alto, 'logo-forja', 'FAST');
+    return ancho;
   }
   doc.setFillColor(...TINTA.pizarra);
-  doc.roundedRect(x, y, lado, lado, lado * 0.16, lado * 0.16, 'F');
-  doc.setTextColor(255, 255, 255);
+  doc.roundedRect(x, y, ancho, alto, alto * 0.16, alto * 0.16, 'F');
+  doc.setTextColor(...TINTA.ambar);
   doc.setFont('helvetica', 'bold');
-  doc.setFontSize(lado * 0.34);
-  doc.text('IC', x + lado / 2, y + lado * 0.62, { align: 'center' });
+  doc.setFontSize(alto * 0.9);
+  doc.text('FORJA', x + ancho / 2, y + alto * 0.62, { align: 'center' });
+  return ancho;
 }
 
 /** Cabecera común: banda pizarra con logotipo y subtítulo. */
@@ -119,17 +130,18 @@ function dibujarCabecera(doc, logo, ancho, subtitulo, alto = 30) {
   doc.rect(0, 0, ancho, alto, 'F');
 
   const lado = alto - 10;
-  dibujarLogo(doc, logo, 14, 5, lado);
+  const anchoLogo = dibujarLogo(doc, logo, 14, 5, lado);
+  const xTexto = 14 + anchoLogo + 5;
 
   doc.setTextColor(255, 255, 255);
   doc.setFont('helvetica', 'bold');
   doc.setFontSize(16);
-  doc.text('INCASA', 18 + lado, alto / 2 - 1);
+  doc.text('INCASA', xTexto, alto / 2 - 1);
 
   doc.setFont('helvetica', 'normal');
   doc.setFontSize(7.5);
-  doc.setTextColor(200, 208, 213);
-  doc.text('Industria Centroamericana, S.A.', 18 + lado, alto / 2 + 4.5);
+  doc.setTextColor(203, 216, 224);
+  doc.text('Industria Centroamericana, S.A.', xTexto, alto / 2 + 4.5);
 
   doc.setFontSize(9);
   doc.setTextColor(255, 255, 255);
@@ -322,11 +334,11 @@ export async function construirCertificado(registro) {
   doc.setFontSize(8);
   doc.setTextColor(...TINTA.gris);
   doc.text(
-    'Los pesos consignados proceden de la lectura directa y certificada de la celda de carga del',
+    descripcionOrigen(registro),
     ancho / 2, yFirmas - 10.5, { align: 'center' }
   );
   doc.text(
-    'equipo indicado. Este documento no es válido con enmiendas ni tachaduras.',
+    'Este documento no es válido con enmiendas ni tachaduras.',
     ancho / 2, yFirmas - 6, { align: 'center' }
   );
 
@@ -379,7 +391,7 @@ export async function construirCertificado(registro) {
 
 /** @returns {Promise<jsPDF>} */
 export async function construirTicket(registro) {
-  const logo = await cargarLogo();
+  const logo = await cargarLogo('claro');   // papel blanco: logotipo verde
 
   // 184 mm: cabe la línea «Producido» de las salidas sin apretar el pie.
   const doc = new jsPDF({ unit: 'mm', format: [80, 184] });
@@ -409,9 +421,9 @@ export async function construirTicket(registro) {
     y += 5;
   };
 
-  // Logotipo centrado en la cabecera del ticket.
-  dibujarLogo(doc, logo, 32, y, 16);
-  y += 20;
+  // Logotipo centrado en la cabecera del ticket (80 mm de ancho).
+  dibujarLogo(doc, logo, 40 - (16 * PROPORCION_LOGO) / 2, y, 16);
+  y += 23;
 
   centrado('INCASA', 13, true);
   centrado('Industria Centroamericana, S.A.', 7);
@@ -458,7 +470,7 @@ export async function construirTicket(registro) {
   }
 
   y += 5;
-  centrado('Lectura certificada de celda de carga', 6.5);
+  for (const lineaOrigen of doc.splitTextToSize(descripcionOrigen(registro), 68)) centrado(lineaOrigen, 6.5);
   const { modelo, capacidad } = equipoDe(registro);
   centrado(`${modelo} · máx. ${miles(capacidad)} kg`, 6.5);
   y += 6;
@@ -491,7 +503,7 @@ export async function construirReporte(registros, { filtros = {}, resumen = {}, 
   dibujarCabecera(doc, logo, ancho, 'Reporte de producción · Pesaje', 28);
 
   doc.setFontSize(8);
-  doc.setTextColor(200, 208, 213);
+  doc.setTextColor(203, 216, 224);
   doc.text(`Emitido: ${fechaHora(new Date().toISOString())}`, ancho - 14, 20.5, { align: 'right' });
 
   /* ---------- Franja de filtros aplicados ---------- */
@@ -561,7 +573,7 @@ export async function construirReporte(registros, { filtros = {}, resumen = {}, 
       cellPadding: 1.8,
       lineColor: TINTA.linea,
       lineWidth: 0.1,
-      textColor: [45, 53, 57],
+      textColor: [21, 37, 37],
       overflow: 'linebreak'
     },
     headStyles: {
@@ -591,8 +603,7 @@ export async function construirReporte(registros, { filtros = {}, resumen = {}, 
     doc.setFontSize(7.5);
     doc.setTextColor(...TINTA.gris);
     doc.text(
-      'INCASA · Industria Centroamericana, S.A. — Los pesos provienen de la lectura ' +
-      'certificada de la celda de carga.',
+      'INCASA · Industria Centroamericana, S.A. — Consultar el origen de cada pesaje.',
       12, alto - 6.5
     );
     doc.text(`Página ${p} de ${paginas}`, ancho - 12, alto - 6.5, { align: 'right' });

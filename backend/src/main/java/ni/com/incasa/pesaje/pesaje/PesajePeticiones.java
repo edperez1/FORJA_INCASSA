@@ -34,7 +34,30 @@ public final class PesajePeticiones {
             String unidad,
             Boolean estable,
             String origenLectura,
-            @Size(max = 500, message = "Las observaciones admiten 500 caracteres") String observaciones
+            @Size(max = 500, message = "Las observaciones admiten 500 caracteres") String observaciones,
+            @Size(max = 36) String lecturaId,
+            @jakarta.validation.Valid KardexPesaje kardex
+    ) { }
+
+    /**
+     * Registro en el KARDEX del pesaje, en la misma transacción: si el
+     * movimiento no es válido, tampoco se guarda el pesaje.
+     *
+     *  · SALIDA  → E producción (planta → SEM), DES desperdicio (→ DES) o
+     *              T producto terminado (→ PT). `certificado` es el número
+     *              de la bobina producida: nace aquí.
+     *  · ENTRADA → S salida de bodega a la planta, por el certificado que es
+     *              el código de bobina.
+     * Los campos vacíos se completan con la producción (planta de proceso) y
+     * con la bodega natural del tipo. `turno` es A o B.
+     */
+    public record KardexPesaje(
+            @Size(max = 3) String tipo,
+            Long origenId,
+            Long destinoId,
+            @Size(max = 1, message = "El turno es A o B") String turno,
+            Long maquinaId,
+            @Size(max = 20, message = "El número de certificado admite 20 caracteres") String certificado
     ) { }
 
     /**

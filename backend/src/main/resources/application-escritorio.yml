@@ -1,0 +1,32 @@
+# ============================================================================
+#  Perfil «escritorio» · instalador de DEMOSTRACIÓN / formación
+#
+#  Lo activa el lanzador INCASA.exe. No necesita SQL Server: usa H2 en modo
+#  SQL Server (el mismo motor de las pruebas) con las mismas migraciones de
+#  Flyway, guardado en %LOCALAPPDATA%\INCASA-Pesaje de cada computadora.
+#  NO es para planta: allí se sigue usando SQL Server (application.yml).
+# ============================================================================
+server:
+  port: ${INCASA_PUERTO:8765}   # distinto del servidor de planta (8080)
+
+incasa:
+  datos: ${INCASA_DATOS:${LOCALAPPDATA:${user.home}}/INCASA-Pesaje}
+  demo:
+    clave: ${INCASA_DEMO_CLAVE:Forja2026}   # clave de admin, supervisor y operario (ver COMO-USAR-INCASA.txt)
+  pesaje:
+    aceptar-simulador: true     # demo: se pueden guardar pesos del simulador
+  bascula:
+    simular: true               # demo: lecturas sintéticas, sin báscula real
+
+spring:
+  datasource:
+    url: jdbc:h2:file:${incasa.datos}/incasa;MODE=MSSQLServer;DB_CLOSE_ON_EXIT=FALSE
+    username: sa
+    password: ""
+
+logging:
+  file:
+    name: ${incasa.datos}/incasa.log
+  level:
+    root: WARN
+    ni.com.incasa.pesaje: INFO

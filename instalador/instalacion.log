@@ -1,0 +1,2443 @@
+﻿2026-12-01 12:48:08.810   Log opened. (Time zone: UTC-06:00)
+2026-12-01 12:48:08.810   Setup version: Inno Setup version 6.7.3
+2026-12-01 12:48:08.810   Original Setup EXE: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\salida\INCASA-Setup-3.1.0.exe
+2026-12-01 12:48:08.812   Setup command line: /SL5="$40878,90473747,860160,C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\salida\INCASA-Setup-3.1.0.exe" /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /TASKS="escritorio" /LOG="C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\instalacion.log"
+2026-12-01 12:48:08.812   Windows version: 10.0.26300
+2026-12-01 12:48:08.812   Windows architecture: x64 (64-bit)
+2026-12-01 12:48:08.812   Machine types supported by system: x86 x64
+2026-12-01 12:48:08.812   User privileges: None
+2026-12-01 12:48:08.814   Administrative install mode: No
+2026-12-01 12:48:08.814   Install mode root key: HKEY_CURRENT_USER
+2026-12-01 12:48:08.814   64-bit install mode: No
+2026-12-01 12:48:08.814   RedirectionGuard status for current process: Enabled in enforcing mode
+2026-12-01 12:48:08.816   Created temporary directory: C:\Users\ervin\AppData\Local\Temp\is-TYOCJPCAFU.tmp
+2026-12-01 12:48:08.916   Found 108 files to register with RestartManager.
+2026-12-01 12:48:08.916   Calling RestartManager's RmGetList.
+2026-12-01 12:48:13.145   RmGetList finished successfully.
+2026-12-01 12:48:13.145   RestartManager found no applications using one of our files.
+2026-12-01 12:48:13.175   Starting the installation process.
+2026-12-01 12:48:13.185   Directory for uninstall files: C:\Users\ervin\AppData\Local\Programs\INCASA
+2026-12-01 12:48:13.187   Will append to existing uninstall log: C:\Users\ervin\AppData\Local\Programs\INCASA\unins000.dat
+2026-12-01 12:48:13.212   -- File entry --
+2026-12-01 12:48:13.212   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\unins000.exe
+2026-12-01 12:48:13.228   Time stamp of our file: 2026-12-01 12:48:08.389
+2026-12-01 12:48:13.228   Dest file exists.
+2026-12-01 12:48:13.228   Time stamp of existing file: 2026-12-01 12:28:08.388
+2026-12-01 12:48:13.228   Version of our file: 51.1054.0.0
+2026-12-01 12:48:13.228   Version of existing file: 51.1054.0.0
+2026-12-01 12:48:13.228   Installing the file.
+2026-12-01 12:48:13.307   Leaving temporary file in place for now.
+2026-12-01 12:48:13.307   -- File entry --
+2026-12-01 12:48:13.307   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\COMO-USAR-INCASA.txt
+2026-12-01 12:48:13.310   Time stamp of our file: 2026-11-28 20:50:54.000
+2026-12-01 12:48:13.310   Dest file exists.
+2026-12-01 12:48:13.310   Time stamp of existing file: 2026-11-28 20:50:54.000
+2026-12-01 12:48:13.310   Installing the file.
+2026-12-01 12:48:13.310   Successfully installed the file.
+2026-12-01 12:48:13.310   -- File entry --
+2026-12-01 12:48:13.310   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\INCASA.exe
+2026-12-01 12:48:13.323   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:13.323   Dest file exists.
+2026-12-01 12:48:13.323   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:13.323   Installing the file.
+2026-12-01 12:48:13.371   Successfully installed the file.
+2026-12-01 12:48:13.387   -- File entry --
+2026-12-01 12:48:13.387   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\app\.jpackage.xml
+2026-12-01 12:48:13.387   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:13.387   Dest file exists.
+2026-12-01 12:48:13.387   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:13.387   Installing the file.
+2026-12-01 12:48:13.387   Successfully installed the file.
+2026-12-01 12:48:13.387   -- File entry --
+2026-12-01 12:48:13.387   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\app\INCASA.cfg
+2026-12-01 12:48:13.387   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:13.387   Dest file exists.
+2026-12-01 12:48:13.387   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:13.387   Installing the file.
+2026-12-01 12:48:13.403   Successfully installed the file.
+2026-12-01 12:48:13.403   -- File entry --
+2026-12-01 12:48:13.403   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\app\pesaje-3.0.0.jar
+2026-12-01 12:48:13.403   Time stamp of our file: 1980-01-31 18:00:00.000
+2026-12-01 12:48:13.403   Dest file exists.
+2026-12-01 12:48:13.403   Time stamp of existing file: 1980-01-31 18:00:00.000
+2026-12-01 12:48:13.403   Installing the file.
+2026-12-01 12:48:26.993   Successfully installed the file.
+2026-12-01 12:48:26.993   -- File entry --
+2026-12-01 12:48:26.993   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\release
+2026-12-01 12:48:26.993   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:26.993   Dest file exists.
+2026-12-01 12:48:26.993   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:26.993   Installing the file.
+2026-12-01 12:48:27.011   Successfully installed the file.
+2026-12-01 12:48:27.011   -- File entry --
+2026-12-01 12:48:27.011   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-console-l1-1-0.dll
+2026-12-01 12:48:27.011   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.011   Dest file exists.
+2026-12-01 12:48:27.011   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.011   Installing the file.
+2026-12-01 12:48:27.027   Successfully installed the file.
+2026-12-01 12:48:27.027   -- File entry --
+2026-12-01 12:48:27.027   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-console-l1-2-0.dll
+2026-12-01 12:48:27.027   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.027   Dest file exists.
+2026-12-01 12:48:27.027   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.027   Installing the file.
+2026-12-01 12:48:27.041   Successfully installed the file.
+2026-12-01 12:48:27.041   -- File entry --
+2026-12-01 12:48:27.041   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-datetime-l1-1-0.dll
+2026-12-01 12:48:27.057   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.057   Dest file exists.
+2026-12-01 12:48:27.057   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.057   Installing the file.
+2026-12-01 12:48:27.078   Successfully installed the file.
+2026-12-01 12:48:27.078   -- File entry --
+2026-12-01 12:48:27.078   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-debug-l1-1-0.dll
+2026-12-01 12:48:27.078   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.078   Dest file exists.
+2026-12-01 12:48:27.078   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.078   Installing the file.
+2026-12-01 12:48:27.089   Successfully installed the file.
+2026-12-01 12:48:27.105   -- File entry --
+2026-12-01 12:48:27.105   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-errorhandling-l1-1-0.dll
+2026-12-01 12:48:27.105   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.105   Dest file exists.
+2026-12-01 12:48:27.105   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.105   Installing the file.
+2026-12-01 12:48:27.121   Successfully installed the file.
+2026-12-01 12:48:27.121   -- File entry --
+2026-12-01 12:48:27.121   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-fibers-l1-1-0.dll
+2026-12-01 12:48:27.121   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.121   Dest file exists.
+2026-12-01 12:48:27.121   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.121   Installing the file.
+2026-12-01 12:48:27.137   Successfully installed the file.
+2026-12-01 12:48:27.137   -- File entry --
+2026-12-01 12:48:27.137   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-fibers-l1-1-1.dll
+2026-12-01 12:48:27.137   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.137   Dest file exists.
+2026-12-01 12:48:27.137   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.137   Installing the file.
+2026-12-01 12:48:27.154   Successfully installed the file.
+2026-12-01 12:48:27.154   -- File entry --
+2026-12-01 12:48:27.154   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-file-l1-1-0.dll
+2026-12-01 12:48:27.154   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.154   Dest file exists.
+2026-12-01 12:48:27.154   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.154   Installing the file.
+2026-12-01 12:48:27.168   Successfully installed the file.
+2026-12-01 12:48:27.168   -- File entry --
+2026-12-01 12:48:27.168   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-file-l1-2-0.dll
+2026-12-01 12:48:27.168   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.168   Dest file exists.
+2026-12-01 12:48:27.168   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.168   Installing the file.
+2026-12-01 12:48:27.186   Successfully installed the file.
+2026-12-01 12:48:27.186   -- File entry --
+2026-12-01 12:48:27.186   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-file-l2-1-0.dll
+2026-12-01 12:48:27.188   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.188   Dest file exists.
+2026-12-01 12:48:27.188   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.188   Installing the file.
+2026-12-01 12:48:27.196   Successfully installed the file.
+2026-12-01 12:48:27.196   -- File entry --
+2026-12-01 12:48:27.196   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-handle-l1-1-0.dll
+2026-12-01 12:48:27.196   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.196   Dest file exists.
+2026-12-01 12:48:27.196   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.196   Installing the file.
+2026-12-01 12:48:27.204   Successfully installed the file.
+2026-12-01 12:48:27.204   -- File entry --
+2026-12-01 12:48:27.204   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-heap-l1-1-0.dll
+2026-12-01 12:48:27.204   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.204   Dest file exists.
+2026-12-01 12:48:27.205   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.205   Installing the file.
+2026-12-01 12:48:27.210   Successfully installed the file.
+2026-12-01 12:48:27.210   -- File entry --
+2026-12-01 12:48:27.210   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-interlocked-l1-1-0.dll
+2026-12-01 12:48:27.210   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.210   Dest file exists.
+2026-12-01 12:48:27.210   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.210   Installing the file.
+2026-12-01 12:48:27.215   Successfully installed the file.
+2026-12-01 12:48:27.215   -- File entry --
+2026-12-01 12:48:27.215   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-kernel32-legacy-l1-1-1.dll
+2026-12-01 12:48:27.215   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.215   Dest file exists.
+2026-12-01 12:48:27.215   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.215   Installing the file.
+2026-12-01 12:48:27.215   Successfully installed the file.
+2026-12-01 12:48:27.215   -- File entry --
+2026-12-01 12:48:27.215   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-libraryloader-l1-1-0.dll
+2026-12-01 12:48:27.215   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.215   Dest file exists.
+2026-12-01 12:48:27.215   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.215   Installing the file.
+2026-12-01 12:48:27.215   Successfully installed the file.
+2026-12-01 12:48:27.215   -- File entry --
+2026-12-01 12:48:27.215   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-localization-l1-2-0.dll
+2026-12-01 12:48:27.215   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.215   Dest file exists.
+2026-12-01 12:48:27.215   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.215   Installing the file.
+2026-12-01 12:48:27.215   Successfully installed the file.
+2026-12-01 12:48:27.215   -- File entry --
+2026-12-01 12:48:27.215   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-memory-l1-1-0.dll
+2026-12-01 12:48:27.215   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.215   Dest file exists.
+2026-12-01 12:48:27.215   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.215   Installing the file.
+2026-12-01 12:48:27.232   Successfully installed the file.
+2026-12-01 12:48:27.232   -- File entry --
+2026-12-01 12:48:27.232   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-namedpipe-l1-1-0.dll
+2026-12-01 12:48:27.232   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.232   Dest file exists.
+2026-12-01 12:48:27.232   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.232   Installing the file.
+2026-12-01 12:48:27.232   Successfully installed the file.
+2026-12-01 12:48:27.232   -- File entry --
+2026-12-01 12:48:27.232   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-processenvironment-l1-1-0.dll
+2026-12-01 12:48:27.232   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.232   Dest file exists.
+2026-12-01 12:48:27.232   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.232   Installing the file.
+2026-12-01 12:48:27.232   Successfully installed the file.
+2026-12-01 12:48:27.232   -- File entry --
+2026-12-01 12:48:27.232   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-processthreads-l1-1-0.dll
+2026-12-01 12:48:27.232   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.232   Dest file exists.
+2026-12-01 12:48:27.232   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.232   Installing the file.
+2026-12-01 12:48:27.247   Successfully installed the file.
+2026-12-01 12:48:27.247   -- File entry --
+2026-12-01 12:48:27.247   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-processthreads-l1-1-1.dll
+2026-12-01 12:48:27.247   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.247   Dest file exists.
+2026-12-01 12:48:27.247   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.251   Installing the file.
+2026-12-01 12:48:27.254   Successfully installed the file.
+2026-12-01 12:48:27.254   -- File entry --
+2026-12-01 12:48:27.254   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-profile-l1-1-0.dll
+2026-12-01 12:48:27.254   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.254   Dest file exists.
+2026-12-01 12:48:27.256   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.256   Installing the file.
+2026-12-01 12:48:27.256   Successfully installed the file.
+2026-12-01 12:48:27.256   -- File entry --
+2026-12-01 12:48:27.256   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-rtlsupport-l1-1-0.dll
+2026-12-01 12:48:27.256   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.256   Dest file exists.
+2026-12-01 12:48:27.256   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.256   Installing the file.
+2026-12-01 12:48:27.263   Successfully installed the file.
+2026-12-01 12:48:27.263   -- File entry --
+2026-12-01 12:48:27.263   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-string-l1-1-0.dll
+2026-12-01 12:48:27.263   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.263   Dest file exists.
+2026-12-01 12:48:27.280   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.280   Installing the file.
+2026-12-01 12:48:27.280   Successfully installed the file.
+2026-12-01 12:48:27.280   -- File entry --
+2026-12-01 12:48:27.280   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-synch-l1-1-0.dll
+2026-12-01 12:48:27.280   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.280   Dest file exists.
+2026-12-01 12:48:27.280   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.280   Installing the file.
+2026-12-01 12:48:27.319   Successfully installed the file.
+2026-12-01 12:48:27.319   -- File entry --
+2026-12-01 12:48:27.319   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-synch-l1-2-0.dll
+2026-12-01 12:48:27.319   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.319   Dest file exists.
+2026-12-01 12:48:27.319   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.319   Installing the file.
+2026-12-01 12:48:27.343   Successfully installed the file.
+2026-12-01 12:48:27.343   -- File entry --
+2026-12-01 12:48:27.343   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-sysinfo-l1-1-0.dll
+2026-12-01 12:48:27.343   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.343   Dest file exists.
+2026-12-01 12:48:27.343   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.343   Installing the file.
+2026-12-01 12:48:27.359   Successfully installed the file.
+2026-12-01 12:48:27.359   -- File entry --
+2026-12-01 12:48:27.359   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-sysinfo-l1-2-0.dll
+2026-12-01 12:48:27.359   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.359   Dest file exists.
+2026-12-01 12:48:27.375   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.375   Installing the file.
+2026-12-01 12:48:27.375   Successfully installed the file.
+2026-12-01 12:48:27.375   -- File entry --
+2026-12-01 12:48:27.375   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-timezone-l1-1-0.dll
+2026-12-01 12:48:27.391   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.391   Dest file exists.
+2026-12-01 12:48:27.391   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.391   Installing the file.
+2026-12-01 12:48:27.407   Successfully installed the file.
+2026-12-01 12:48:27.407   -- File entry --
+2026-12-01 12:48:27.407   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-core-util-l1-1-0.dll
+2026-12-01 12:48:27.407   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.407   Dest file exists.
+2026-12-01 12:48:27.407   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.407   Installing the file.
+2026-12-01 12:48:27.407   Successfully installed the file.
+2026-12-01 12:48:27.407   -- File entry --
+2026-12-01 12:48:27.407   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-conio-l1-1-0.dll
+2026-12-01 12:48:27.423   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.423   Dest file exists.
+2026-12-01 12:48:27.423   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.423   Installing the file.
+2026-12-01 12:48:27.423   Successfully installed the file.
+2026-12-01 12:48:27.423   -- File entry --
+2026-12-01 12:48:27.423   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-convert-l1-1-0.dll
+2026-12-01 12:48:27.423   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.423   Dest file exists.
+2026-12-01 12:48:27.423   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.423   Installing the file.
+2026-12-01 12:48:27.439   Successfully installed the file.
+2026-12-01 12:48:27.439   -- File entry --
+2026-12-01 12:48:27.439   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-environment-l1-1-0.dll
+2026-12-01 12:48:27.439   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.439   Dest file exists.
+2026-12-01 12:48:27.439   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.439   Installing the file.
+2026-12-01 12:48:27.459   Successfully installed the file.
+2026-12-01 12:48:27.459   -- File entry --
+2026-12-01 12:48:27.459   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-filesystem-l1-1-0.dll
+2026-12-01 12:48:27.459   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.459   Dest file exists.
+2026-12-01 12:48:27.459   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.459   Installing the file.
+2026-12-01 12:48:27.473   Successfully installed the file.
+2026-12-01 12:48:27.473   -- File entry --
+2026-12-01 12:48:27.473   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-heap-l1-1-0.dll
+2026-12-01 12:48:27.473   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.473   Dest file exists.
+2026-12-01 12:48:27.473   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.473   Installing the file.
+2026-12-01 12:48:27.487   Successfully installed the file.
+2026-12-01 12:48:27.487   -- File entry --
+2026-12-01 12:48:27.487   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-locale-l1-1-0.dll
+2026-12-01 12:48:27.487   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.487   Dest file exists.
+2026-12-01 12:48:27.487   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.487   Installing the file.
+2026-12-01 12:48:27.487   Successfully installed the file.
+2026-12-01 12:48:27.487   -- File entry --
+2026-12-01 12:48:27.487   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-math-l1-1-0.dll
+2026-12-01 12:48:27.487   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.487   Dest file exists.
+2026-12-01 12:48:27.487   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.487   Installing the file.
+2026-12-01 12:48:27.502   Successfully installed the file.
+2026-12-01 12:48:27.502   -- File entry --
+2026-12-01 12:48:27.502   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-multibyte-l1-1-0.dll
+2026-12-01 12:48:27.502   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.502   Dest file exists.
+2026-12-01 12:48:27.502   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.502   Installing the file.
+2026-12-01 12:48:27.518   Successfully installed the file.
+2026-12-01 12:48:27.518   -- File entry --
+2026-12-01 12:48:27.518   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-private-l1-1-0.dll
+2026-12-01 12:48:27.518   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.518   Dest file exists.
+2026-12-01 12:48:27.518   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.518   Installing the file.
+2026-12-01 12:48:27.542   Successfully installed the file.
+2026-12-01 12:48:27.542   -- File entry --
+2026-12-01 12:48:27.542   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-process-l1-1-0.dll
+2026-12-01 12:48:27.550   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.550   Dest file exists.
+2026-12-01 12:48:27.550   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.550   Installing the file.
+2026-12-01 12:48:27.567   Successfully installed the file.
+2026-12-01 12:48:27.567   -- File entry --
+2026-12-01 12:48:27.567   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-runtime-l1-1-0.dll
+2026-12-01 12:48:27.567   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.567   Dest file exists.
+2026-12-01 12:48:27.567   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.567   Installing the file.
+2026-12-01 12:48:27.578   Successfully installed the file.
+2026-12-01 12:48:27.578   -- File entry --
+2026-12-01 12:48:27.578   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-stdio-l1-1-0.dll
+2026-12-01 12:48:27.578   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.578   Dest file exists.
+2026-12-01 12:48:27.578   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.583   Installing the file.
+2026-12-01 12:48:27.583   Successfully installed the file.
+2026-12-01 12:48:27.583   -- File entry --
+2026-12-01 12:48:27.583   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-string-l1-1-0.dll
+2026-12-01 12:48:27.583   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.583   Dest file exists.
+2026-12-01 12:48:27.583   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.583   Installing the file.
+2026-12-01 12:48:27.601   Successfully installed the file.
+2026-12-01 12:48:27.601   -- File entry --
+2026-12-01 12:48:27.601   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-time-l1-1-0.dll
+2026-12-01 12:48:27.601   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.601   Dest file exists.
+2026-12-01 12:48:27.601   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.601   Installing the file.
+2026-12-01 12:48:27.617   Successfully installed the file.
+2026-12-01 12:48:27.617   -- File entry --
+2026-12-01 12:48:27.617   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\api-ms-win-crt-utility-l1-1-0.dll
+2026-12-01 12:48:27.617   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.617   Dest file exists.
+2026-12-01 12:48:27.617   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.617   Installing the file.
+2026-12-01 12:48:27.617   Successfully installed the file.
+2026-12-01 12:48:27.617   -- File entry --
+2026-12-01 12:48:27.617   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\attach.dll
+2026-12-01 12:48:27.617   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.617   Dest file exists.
+2026-12-01 12:48:27.631   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.631   Installing the file.
+2026-12-01 12:48:27.641   Successfully installed the file.
+2026-12-01 12:48:27.641   -- File entry --
+2026-12-01 12:48:27.641   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\awt.dll
+2026-12-01 12:48:27.641   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.641   Dest file exists.
+2026-12-01 12:48:27.641   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.641   Installing the file.
+2026-12-01 12:48:27.775   Successfully installed the file.
+2026-12-01 12:48:27.775   -- File entry --
+2026-12-01 12:48:27.775   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\dt_shmem.dll
+2026-12-01 12:48:27.775   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.775   Dest file exists.
+2026-12-01 12:48:27.775   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.775   Installing the file.
+2026-12-01 12:48:27.790   Successfully installed the file.
+2026-12-01 12:48:27.791   -- File entry --
+2026-12-01 12:48:27.791   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\dt_socket.dll
+2026-12-01 12:48:27.791   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.791   Dest file exists.
+2026-12-01 12:48:27.791   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.791   Installing the file.
+2026-12-01 12:48:27.809   Successfully installed the file.
+2026-12-01 12:48:27.809   -- File entry --
+2026-12-01 12:48:27.809   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\extnet.dll
+2026-12-01 12:48:27.809   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.809   Dest file exists.
+2026-12-01 12:48:27.809   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.809   Installing the file.
+2026-12-01 12:48:27.832   Successfully installed the file.
+2026-12-01 12:48:27.832   -- File entry --
+2026-12-01 12:48:27.832   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\fontmanager.dll
+2026-12-01 12:48:27.839   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.840   Dest file exists.
+2026-12-01 12:48:27.840   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.840   Installing the file.
+2026-12-01 12:48:27.992   Successfully installed the file.
+2026-12-01 12:48:27.992   -- File entry --
+2026-12-01 12:48:27.992   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\freetype.dll
+2026-12-01 12:48:27.992   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:27.992   Dest file exists.
+2026-12-01 12:48:27.992   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:27.992   Installing the file.
+2026-12-01 12:48:28.055   Successfully installed the file.
+2026-12-01 12:48:28.055   -- File entry --
+2026-12-01 12:48:28.055   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\instrument.dll
+2026-12-01 12:48:28.055   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.055   Dest file exists.
+2026-12-01 12:48:28.055   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.055   Installing the file.
+2026-12-01 12:48:28.070   Successfully installed the file.
+2026-12-01 12:48:28.070   -- File entry --
+2026-12-01 12:48:28.070   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\j2gss.dll
+2026-12-01 12:48:28.070   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.070   Dest file exists.
+2026-12-01 12:48:28.070   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.070   Installing the file.
+2026-12-01 12:48:28.087   Successfully installed the file.
+2026-12-01 12:48:28.087   -- File entry --
+2026-12-01 12:48:28.087   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\j2pcsc.dll
+2026-12-01 12:48:28.087   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.087   Dest file exists.
+2026-12-01 12:48:28.087   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.087   Installing the file.
+2026-12-01 12:48:28.095   Successfully installed the file.
+2026-12-01 12:48:28.095   -- File entry --
+2026-12-01 12:48:28.095   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jaas.dll
+2026-12-01 12:48:28.095   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.095   Dest file exists.
+2026-12-01 12:48:28.095   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.095   Installing the file.
+2026-12-01 12:48:28.109   Successfully installed the file.
+2026-12-01 12:48:28.109   -- File entry --
+2026-12-01 12:48:28.109   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jabswitch.exe
+2026-12-01 12:48:28.109   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.109   Dest file exists.
+2026-12-01 12:48:28.109   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.109   Installing the file.
+2026-12-01 12:48:28.119   Successfully installed the file.
+2026-12-01 12:48:28.119   -- File entry --
+2026-12-01 12:48:28.119   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jaccessinspector.exe
+2026-12-01 12:48:28.119   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.119   Dest file exists.
+2026-12-01 12:48:28.119   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.119   Installing the file.
+2026-12-01 12:48:28.138   Successfully installed the file.
+2026-12-01 12:48:28.138   -- File entry --
+2026-12-01 12:48:28.138   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jaccesswalker.exe
+2026-12-01 12:48:28.138   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.138   Dest file exists.
+2026-12-01 12:48:28.138   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.138   Installing the file.
+2026-12-01 12:48:28.150   Successfully installed the file.
+2026-12-01 12:48:28.150   -- File entry --
+2026-12-01 12:48:28.150   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jar.exe
+2026-12-01 12:48:28.150   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.150   Dest file exists.
+2026-12-01 12:48:28.150   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.150   Installing the file.
+2026-12-01 12:48:28.150   Successfully installed the file.
+2026-12-01 12:48:28.150   -- File entry --
+2026-12-01 12:48:28.150   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jarsigner.exe
+2026-12-01 12:48:28.166   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.166   Dest file exists.
+2026-12-01 12:48:28.166   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.166   Installing the file.
+2026-12-01 12:48:28.166   Successfully installed the file.
+2026-12-01 12:48:28.166   -- File entry --
+2026-12-01 12:48:28.166   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\java.dll
+2026-12-01 12:48:28.166   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.166   Dest file exists.
+2026-12-01 12:48:28.166   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.166   Installing the file.
+2026-12-01 12:48:28.182   Successfully installed the file.
+2026-12-01 12:48:28.182   -- File entry --
+2026-12-01 12:48:28.182   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\java.exe
+2026-12-01 12:48:28.182   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.182   Dest file exists.
+2026-12-01 12:48:28.182   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.182   Installing the file.
+2026-12-01 12:48:28.202   Successfully installed the file.
+2026-12-01 12:48:28.202   -- File entry --
+2026-12-01 12:48:28.202   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\javaaccessbridge.dll
+2026-12-01 12:48:28.202   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.202   Dest file exists.
+2026-12-01 12:48:28.202   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.202   Installing the file.
+2026-12-01 12:48:28.229   Successfully installed the file.
+2026-12-01 12:48:28.229   -- File entry --
+2026-12-01 12:48:28.229   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\javac.exe
+2026-12-01 12:48:28.229   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.229   Dest file exists.
+2026-12-01 12:48:28.229   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.229   Installing the file.
+2026-12-01 12:48:28.245   Successfully installed the file.
+2026-12-01 12:48:28.245   -- File entry --
+2026-12-01 12:48:28.245   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\javadoc.exe
+2026-12-01 12:48:28.245   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.245   Dest file exists.
+2026-12-01 12:48:28.245   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.245   Installing the file.
+2026-12-01 12:48:28.250   Successfully installed the file.
+2026-12-01 12:48:28.250   -- File entry --
+2026-12-01 12:48:28.250   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\javajpeg.dll
+2026-12-01 12:48:28.250   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.250   Dest file exists.
+2026-12-01 12:48:28.250   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.250   Installing the file.
+2026-12-01 12:48:28.277   Successfully installed the file.
+2026-12-01 12:48:28.277   -- File entry --
+2026-12-01 12:48:28.277   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\javaw.exe
+2026-12-01 12:48:28.277   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.277   Dest file exists.
+2026-12-01 12:48:28.277   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.277   Installing the file.
+2026-12-01 12:48:28.282   Successfully installed the file.
+2026-12-01 12:48:28.282   -- File entry --
+2026-12-01 12:48:28.285   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jawt.dll
+2026-12-01 12:48:28.285   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.285   Dest file exists.
+2026-12-01 12:48:28.285   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.285   Installing the file.
+2026-12-01 12:48:28.290   Successfully installed the file.
+2026-12-01 12:48:28.290   -- File entry --
+2026-12-01 12:48:28.290   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jconsole.exe
+2026-12-01 12:48:28.292   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.292   Dest file exists.
+2026-12-01 12:48:28.292   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.292   Installing the file.
+2026-12-01 12:48:28.299   Successfully installed the file.
+2026-12-01 12:48:28.299   -- File entry --
+2026-12-01 12:48:28.299   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jdb.exe
+2026-12-01 12:48:28.299   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.299   Dest file exists.
+2026-12-01 12:48:28.299   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.299   Installing the file.
+2026-12-01 12:48:28.308   Successfully installed the file.
+2026-12-01 12:48:28.308   -- File entry --
+2026-12-01 12:48:28.308   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jdwp.dll
+2026-12-01 12:48:28.308   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.308   Dest file exists.
+2026-12-01 12:48:28.308   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.308   Installing the file.
+2026-12-01 12:48:28.358   Successfully installed the file.
+2026-12-01 12:48:28.359   -- File entry --
+2026-12-01 12:48:28.359   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jfr.exe
+2026-12-01 12:48:28.359   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.359   Dest file exists.
+2026-12-01 12:48:28.364   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.364   Installing the file.
+2026-12-01 12:48:28.380   Successfully installed the file.
+2026-12-01 12:48:28.380   -- File entry --
+2026-12-01 12:48:28.380   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jimage.dll
+2026-12-01 12:48:28.380   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.380   Dest file exists.
+2026-12-01 12:48:28.387   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.387   Installing the file.
+2026-12-01 12:48:28.402   Successfully installed the file.
+2026-12-01 12:48:28.402   -- File entry --
+2026-12-01 12:48:28.402   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jli.dll
+2026-12-01 12:48:28.402   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.402   Dest file exists.
+2026-12-01 12:48:28.402   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.402   Installing the file.
+2026-12-01 12:48:28.436   Successfully installed the file.
+2026-12-01 12:48:28.436   -- File entry --
+2026-12-01 12:48:28.436   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jrunscript.exe
+2026-12-01 12:48:28.436   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.436   Dest file exists.
+2026-12-01 12:48:28.436   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.445   Installing the file.
+2026-12-01 12:48:28.461   Successfully installed the file.
+2026-12-01 12:48:28.461   -- File entry --
+2026-12-01 12:48:28.461   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jshell.exe
+2026-12-01 12:48:28.461   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.461   Dest file exists.
+2026-12-01 12:48:28.461   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.461   Installing the file.
+2026-12-01 12:48:28.477   Successfully installed the file.
+2026-12-01 12:48:28.477   -- File entry --
+2026-12-01 12:48:28.477   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jsound.dll
+2026-12-01 12:48:28.477   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.477   Dest file exists.
+2026-12-01 12:48:28.477   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.477   Installing the file.
+2026-12-01 12:48:28.493   Successfully installed the file.
+2026-12-01 12:48:28.509   -- File entry --
+2026-12-01 12:48:28.509   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jsvml.dll
+2026-12-01 12:48:28.509   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.509   Dest file exists.
+2026-12-01 12:48:28.509   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.509   Installing the file.
+2026-12-01 12:48:28.597   Successfully installed the file.
+2026-12-01 12:48:28.597   -- File entry --
+2026-12-01 12:48:28.597   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\jwebserver.exe
+2026-12-01 12:48:28.603   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.603   Dest file exists.
+2026-12-01 12:48:28.603   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.603   Installing the file.
+2026-12-01 12:48:28.603   Successfully installed the file.
+2026-12-01 12:48:28.603   -- File entry --
+2026-12-01 12:48:28.603   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\keytool.exe
+2026-12-01 12:48:28.603   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.603   Dest file exists.
+2026-12-01 12:48:28.603   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.603   Installing the file.
+2026-12-01 12:48:28.619   Successfully installed the file.
+2026-12-01 12:48:28.619   -- File entry --
+2026-12-01 12:48:28.619   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\kinit.exe
+2026-12-01 12:48:28.619   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.619   Dest file exists.
+2026-12-01 12:48:28.619   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.619   Installing the file.
+2026-12-01 12:48:28.635   Successfully installed the file.
+2026-12-01 12:48:28.635   -- File entry --
+2026-12-01 12:48:28.635   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\klist.exe
+2026-12-01 12:48:28.635   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.635   Dest file exists.
+2026-12-01 12:48:28.635   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.635   Installing the file.
+2026-12-01 12:48:28.651   Successfully installed the file.
+2026-12-01 12:48:28.651   -- File entry --
+2026-12-01 12:48:28.651   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\ktab.exe
+2026-12-01 12:48:28.667   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.667   Dest file exists.
+2026-12-01 12:48:28.667   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.667   Installing the file.
+2026-12-01 12:48:28.677   Successfully installed the file.
+2026-12-01 12:48:28.677   -- File entry --
+2026-12-01 12:48:28.677   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\lcms.dll
+2026-12-01 12:48:28.683   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.683   Dest file exists.
+2026-12-01 12:48:28.683   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.683   Installing the file.
+2026-12-01 12:48:28.715   Successfully installed the file.
+2026-12-01 12:48:28.715   -- File entry --
+2026-12-01 12:48:28.715   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\management.dll
+2026-12-01 12:48:28.715   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.715   Dest file exists.
+2026-12-01 12:48:28.715   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.715   Installing the file.
+2026-12-01 12:48:28.731   Successfully installed the file.
+2026-12-01 12:48:28.731   -- File entry --
+2026-12-01 12:48:28.731   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\management_agent.dll
+2026-12-01 12:48:28.731   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.731   Dest file exists.
+2026-12-01 12:48:28.731   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.731   Installing the file.
+2026-12-01 12:48:28.747   Successfully installed the file.
+2026-12-01 12:48:28.747   -- File entry --
+2026-12-01 12:48:28.747   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\management_ext.dll
+2026-12-01 12:48:28.747   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.747   Dest file exists.
+2026-12-01 12:48:28.747   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.747   Installing the file.
+2026-12-01 12:48:28.763   Successfully installed the file.
+2026-12-01 12:48:28.763   -- File entry --
+2026-12-01 12:48:28.763   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\mlib_image.dll
+2026-12-01 12:48:28.763   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.763   Dest file exists.
+2026-12-01 12:48:28.763   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.763   Installing the file.
+2026-12-01 12:48:28.827   Successfully installed the file.
+2026-12-01 12:48:28.827   -- File entry --
+2026-12-01 12:48:28.827   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\msvcp140.dll
+2026-12-01 12:48:28.827   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.827   Dest file exists.
+2026-12-01 12:48:28.827   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.827   Installing the file.
+2026-12-01 12:48:28.898   Successfully installed the file.
+2026-12-01 12:48:28.898   -- File entry --
+2026-12-01 12:48:28.898   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\net.dll
+2026-12-01 12:48:28.898   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.898   Dest file exists.
+2026-12-01 12:48:28.904   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.904   Installing the file.
+2026-12-01 12:48:28.911   Successfully installed the file.
+2026-12-01 12:48:28.911   -- File entry --
+2026-12-01 12:48:28.911   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\nio.dll
+2026-12-01 12:48:28.911   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.911   Dest file exists.
+2026-12-01 12:48:28.911   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.911   Installing the file.
+2026-12-01 12:48:28.923   Successfully installed the file.
+2026-12-01 12:48:28.923   -- File entry --
+2026-12-01 12:48:28.923   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\prefs.dll
+2026-12-01 12:48:28.923   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.923   Dest file exists.
+2026-12-01 12:48:28.923   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.923   Installing the file.
+2026-12-01 12:48:28.938   Successfully installed the file.
+2026-12-01 12:48:28.938   -- File entry --
+2026-12-01 12:48:28.938   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\rmi.dll
+2026-12-01 12:48:28.938   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.938   Dest file exists.
+2026-12-01 12:48:28.938   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.938   Installing the file.
+2026-12-01 12:48:28.954   Successfully installed the file.
+2026-12-01 12:48:28.954   -- File entry --
+2026-12-01 12:48:28.954   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\rmiregistry.exe
+2026-12-01 12:48:28.954   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.954   Dest file exists.
+2026-12-01 12:48:28.954   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.954   Installing the file.
+2026-12-01 12:48:28.970   Successfully installed the file.
+2026-12-01 12:48:28.970   -- File entry --
+2026-12-01 12:48:28.970   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\serialver.exe
+2026-12-01 12:48:28.970   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.970   Dest file exists.
+2026-12-01 12:48:28.970   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.970   Installing the file.
+2026-12-01 12:48:28.986   Successfully installed the file.
+2026-12-01 12:48:28.986   -- File entry --
+2026-12-01 12:48:28.986   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\splashscreen.dll
+2026-12-01 12:48:28.986   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:28.986   Dest file exists.
+2026-12-01 12:48:28.986   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:28.986   Installing the file.
+2026-12-01 12:48:29.018   Successfully installed the file.
+2026-12-01 12:48:29.018   -- File entry --
+2026-12-01 12:48:29.018   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\sspi_bridge.dll
+2026-12-01 12:48:29.018   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.018   Dest file exists.
+2026-12-01 12:48:29.018   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.018   Installing the file.
+2026-12-01 12:48:29.018   Successfully installed the file.
+2026-12-01 12:48:29.018   -- File entry --
+2026-12-01 12:48:29.018   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\syslookup.dll
+2026-12-01 12:48:29.018   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.018   Dest file exists.
+2026-12-01 12:48:29.034   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.034   Installing the file.
+2026-12-01 12:48:29.034   Successfully installed the file.
+2026-12-01 12:48:29.034   -- File entry --
+2026-12-01 12:48:29.034   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\ucrtbase.dll
+2026-12-01 12:48:29.034   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.034   Dest file exists.
+2026-12-01 12:48:29.034   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.034   Installing the file.
+2026-12-01 12:48:29.178   Successfully installed the file.
+2026-12-01 12:48:29.178   -- File entry --
+2026-12-01 12:48:29.178   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\vcruntime140.dll
+2026-12-01 12:48:29.178   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.178   Dest file exists.
+2026-12-01 12:48:29.178   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.178   Installing the file.
+2026-12-01 12:48:29.203   Successfully installed the file.
+2026-12-01 12:48:29.203   -- File entry --
+2026-12-01 12:48:29.203   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\vcruntime140_1.dll
+2026-12-01 12:48:29.203   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.203   Dest file exists.
+2026-12-01 12:48:29.203   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.203   Installing the file.
+2026-12-01 12:48:29.215   Successfully installed the file.
+2026-12-01 12:48:29.215   -- File entry --
+2026-12-01 12:48:29.215   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\verify.dll
+2026-12-01 12:48:29.215   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.215   Dest file exists.
+2026-12-01 12:48:29.215   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.215   Installing the file.
+2026-12-01 12:48:29.226   Successfully installed the file.
+2026-12-01 12:48:29.226   -- File entry --
+2026-12-01 12:48:29.226   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\w2k_lsa_auth.dll
+2026-12-01 12:48:29.226   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.226   Dest file exists.
+2026-12-01 12:48:29.226   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.226   Installing the file.
+2026-12-01 12:48:29.226   Successfully installed the file.
+2026-12-01 12:48:29.226   -- File entry --
+2026-12-01 12:48:29.226   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\windowsaccessbridge-64.dll
+2026-12-01 12:48:29.242   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.242   Dest file exists.
+2026-12-01 12:48:29.242   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.242   Installing the file.
+2026-12-01 12:48:29.242   Successfully installed the file.
+2026-12-01 12:48:29.242   -- File entry --
+2026-12-01 12:48:29.242   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\zip.dll
+2026-12-01 12:48:29.242   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.242   Dest file exists.
+2026-12-01 12:48:29.242   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.242   Installing the file.
+2026-12-01 12:48:29.258   Successfully installed the file.
+2026-12-01 12:48:29.258   -- File entry --
+2026-12-01 12:48:29.258   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\bin\server\jvm.dll
+2026-12-01 12:48:29.258   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:29.258   Dest file exists.
+2026-12-01 12:48:29.258   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:29.258   Installing the file.
+2026-12-01 12:48:30.867   Successfully installed the file.
+2026-12-01 12:48:30.867   -- File entry --
+2026-12-01 12:48:30.867   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\jaxp-strict.properties.template
+2026-12-01 12:48:30.882   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.882   Dest file exists.
+2026-12-01 12:48:30.883   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.883   Installing the file.
+2026-12-01 12:48:30.887   Successfully installed the file.
+2026-12-01 12:48:30.887   -- File entry --
+2026-12-01 12:48:30.887   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\jaxp.properties
+2026-12-01 12:48:30.887   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.887   Dest file exists.
+2026-12-01 12:48:30.887   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.887   Installing the file.
+2026-12-01 12:48:30.899   Successfully installed the file.
+2026-12-01 12:48:30.899   -- File entry --
+2026-12-01 12:48:30.899   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\logging.properties
+2026-12-01 12:48:30.899   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.899   Dest file exists.
+2026-12-01 12:48:30.899   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.899   Installing the file.
+2026-12-01 12:48:30.910   Successfully installed the file.
+2026-12-01 12:48:30.910   -- File entry --
+2026-12-01 12:48:30.910   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\net.properties
+2026-12-01 12:48:30.910   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.910   Dest file exists.
+2026-12-01 12:48:30.912   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.912   Installing the file.
+2026-12-01 12:48:30.914   Successfully installed the file.
+2026-12-01 12:48:30.914   -- File entry --
+2026-12-01 12:48:30.914   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\sound.properties
+2026-12-01 12:48:30.914   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.914   Dest file exists.
+2026-12-01 12:48:30.914   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.914   Installing the file.
+2026-12-01 12:48:30.930   Successfully installed the file.
+2026-12-01 12:48:30.930   -- File entry --
+2026-12-01 12:48:30.930   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\management\jmxremote.access
+2026-12-01 12:48:30.930   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.930   Dest file exists.
+2026-12-01 12:48:30.930   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.930   Installing the file.
+2026-12-01 12:48:30.930   Successfully installed the file.
+2026-12-01 12:48:30.930   -- File entry --
+2026-12-01 12:48:30.930   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\management\jmxremote.password.template
+2026-12-01 12:48:30.930   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.930   Dest file exists.
+2026-12-01 12:48:30.930   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.930   Installing the file.
+2026-12-01 12:48:30.946   Successfully installed the file.
+2026-12-01 12:48:30.946   -- File entry --
+2026-12-01 12:48:30.946   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\management\management.properties
+2026-12-01 12:48:30.946   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.946   Dest file exists.
+2026-12-01 12:48:30.946   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.946   Installing the file.
+2026-12-01 12:48:30.946   Successfully installed the file.
+2026-12-01 12:48:30.946   -- File entry --
+2026-12-01 12:48:30.946   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\security\java.security
+2026-12-01 12:48:30.946   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.946   Dest file exists.
+2026-12-01 12:48:30.946   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.946   Installing the file.
+2026-12-01 12:48:30.962   Successfully installed the file.
+2026-12-01 12:48:30.962   -- File entry --
+2026-12-01 12:48:30.962   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\security\policy\README.txt
+2026-12-01 12:48:30.962   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.962   Dest file exists.
+2026-12-01 12:48:30.962   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.962   Installing the file.
+2026-12-01 12:48:30.978   Successfully installed the file.
+2026-12-01 12:48:30.978   -- File entry --
+2026-12-01 12:48:30.978   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\security\policy\limited\default_local.policy
+2026-12-01 12:48:30.978   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.978   Dest file exists.
+2026-12-01 12:48:30.978   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.978   Installing the file.
+2026-12-01 12:48:30.978   Successfully installed the file.
+2026-12-01 12:48:30.978   -- File entry --
+2026-12-01 12:48:30.978   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\security\policy\limited\default_US_export.policy
+2026-12-01 12:48:30.978   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.978   Dest file exists.
+2026-12-01 12:48:30.978   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.978   Installing the file.
+2026-12-01 12:48:30.994   Successfully installed the file.
+2026-12-01 12:48:30.994   -- File entry --
+2026-12-01 12:48:30.994   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\security\policy\limited\exempt_local.policy
+2026-12-01 12:48:30.994   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.994   Dest file exists.
+2026-12-01 12:48:30.994   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.994   Installing the file.
+2026-12-01 12:48:30.994   Successfully installed the file.
+2026-12-01 12:48:30.994   -- File entry --
+2026-12-01 12:48:30.994   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\security\policy\unlimited\default_local.policy
+2026-12-01 12:48:30.994   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:30.994   Dest file exists.
+2026-12-01 12:48:30.994   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:30.994   Installing the file.
+2026-12-01 12:48:31.012   Successfully installed the file.
+2026-12-01 12:48:31.012   -- File entry --
+2026-12-01 12:48:31.012   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\conf\security\policy\unlimited\default_US_export.policy
+2026-12-01 12:48:31.017   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.017   Dest file exists.
+2026-12-01 12:48:31.017   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.017   Installing the file.
+2026-12-01 12:48:31.025   Successfully installed the file.
+2026-12-01 12:48:31.025   -- File entry --
+2026-12-01 12:48:31.025   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.025   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.025   Dest file exists.
+2026-12-01 12:48:31.025   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.025   Installing the file.
+2026-12-01 12:48:31.032   Successfully installed the file.
+2026-12-01 12:48:31.032   -- File entry --
+2026-12-01 12:48:31.032   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\aes.md
+2026-12-01 12:48:31.032   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.032   Dest file exists.
+2026-12-01 12:48:31.032   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.032   Installing the file.
+2026-12-01 12:48:31.043   Successfully installed the file.
+2026-12-01 12:48:31.043   -- File entry --
+2026-12-01 12:48:31.046   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.046   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.046   Dest file exists.
+2026-12-01 12:48:31.046   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.048   Installing the file.
+2026-12-01 12:48:31.057   Successfully installed the file.
+2026-12-01 12:48:31.057   -- File entry --
+2026-12-01 12:48:31.057   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\c-libutl.md
+2026-12-01 12:48:31.059   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.059   Dest file exists.
+2026-12-01 12:48:31.059   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.059   Installing the file.
+2026-12-01 12:48:31.061   Successfully installed the file.
+2026-12-01 12:48:31.061   -- File entry --
+2026-12-01 12:48:31.061   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\cldr.md
+2026-12-01 12:48:31.061   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.061   Dest file exists.
+2026-12-01 12:48:31.061   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.061   Installing the file.
+2026-12-01 12:48:31.080   Successfully installed the file.
+2026-12-01 12:48:31.080   -- File entry --
+2026-12-01 12:48:31.080   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\icu.md
+2026-12-01 12:48:31.080   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.080   Dest file exists.
+2026-12-01 12:48:31.080   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.080   Installing the file.
+2026-12-01 12:48:31.097   Successfully installed the file.
+2026-12-01 12:48:31.097   -- File entry --
+2026-12-01 12:48:31.097   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\LICENSE
+2026-12-01 12:48:31.099   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.099   Dest file exists.
+2026-12-01 12:48:31.099   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.099   Installing the file.
+2026-12-01 12:48:31.105   Successfully installed the file.
+2026-12-01 12:48:31.105   -- File entry --
+2026-12-01 12:48:31.105   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\public_suffix.md
+2026-12-01 12:48:31.105   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.105   Dest file exists.
+2026-12-01 12:48:31.105   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.105   Installing the file.
+2026-12-01 12:48:31.116   Successfully installed the file.
+2026-12-01 12:48:31.116   -- File entry --
+2026-12-01 12:48:31.116   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\siphash.md
+2026-12-01 12:48:31.116   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.116   Dest file exists.
+2026-12-01 12:48:31.118   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.118   Installing the file.
+2026-12-01 12:48:31.126   Successfully installed the file.
+2026-12-01 12:48:31.126   -- File entry --
+2026-12-01 12:48:31.126   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\unicode.md
+2026-12-01 12:48:31.126   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.126   Dest file exists.
+2026-12-01 12:48:31.126   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.128   Installing the file.
+2026-12-01 12:48:31.130   Successfully installed the file.
+2026-12-01 12:48:31.130   -- File entry --
+2026-12-01 12:48:31.130   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\wepoll.md
+2026-12-01 12:48:31.134   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.134   Dest file exists.
+2026-12-01 12:48:31.134   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.134   Installing the file.
+2026-12-01 12:48:31.137   Successfully installed the file.
+2026-12-01 12:48:31.137   -- File entry --
+2026-12-01 12:48:31.137   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.base\zlib.md
+2026-12-01 12:48:31.137   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.137   Dest file exists.
+2026-12-01 12:48:31.137   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.137   Installing the file.
+2026-12-01 12:48:31.153   Successfully installed the file.
+2026-12-01 12:48:31.153   -- File entry --
+2026-12-01 12:48:31.153   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.compiler\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.153   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.169   Dest file exists.
+2026-12-01 12:48:31.169   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.169   Installing the file.
+2026-12-01 12:48:31.185   Successfully installed the file.
+2026-12-01 12:48:31.185   -- File entry --
+2026-12-01 12:48:31.185   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.compiler\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.185   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.185   Dest file exists.
+2026-12-01 12:48:31.185   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.185   Installing the file.
+2026-12-01 12:48:31.207   Successfully installed the file.
+2026-12-01 12:48:31.207   -- File entry --
+2026-12-01 12:48:31.207   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.compiler\LICENSE
+2026-12-01 12:48:31.217   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.217   Dest file exists.
+2026-12-01 12:48:31.217   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.217   Installing the file.
+2026-12-01 12:48:31.217   Successfully installed the file.
+2026-12-01 12:48:31.217   -- File entry --
+2026-12-01 12:48:31.217   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.datatransfer\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.217   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.233   Dest file exists.
+2026-12-01 12:48:31.233   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.233   Installing the file.
+2026-12-01 12:48:31.233   Successfully installed the file.
+2026-12-01 12:48:31.233   -- File entry --
+2026-12-01 12:48:31.233   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.datatransfer\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.233   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.233   Dest file exists.
+2026-12-01 12:48:31.233   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.233   Installing the file.
+2026-12-01 12:48:31.249   Successfully installed the file.
+2026-12-01 12:48:31.249   -- File entry --
+2026-12-01 12:48:31.249   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.datatransfer\LICENSE
+2026-12-01 12:48:31.265   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.265   Dest file exists.
+2026-12-01 12:48:31.265   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.269   Installing the file.
+2026-12-01 12:48:31.282   Successfully installed the file.
+2026-12-01 12:48:31.282   -- File entry --
+2026-12-01 12:48:31.282   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.292   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.292   Dest file exists.
+2026-12-01 12:48:31.292   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.292   Installing the file.
+2026-12-01 12:48:31.303   Successfully installed the file.
+2026-12-01 12:48:31.303   -- File entry --
+2026-12-01 12:48:31.303   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.309   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.309   Dest file exists.
+2026-12-01 12:48:31.309   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.310   Installing the file.
+2026-12-01 12:48:31.312   Successfully installed the file.
+2026-12-01 12:48:31.312   -- File entry --
+2026-12-01 12:48:31.312   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\colorimaging.md
+2026-12-01 12:48:31.312   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.312   Dest file exists.
+2026-12-01 12:48:31.312   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.312   Installing the file.
+2026-12-01 12:48:31.328   Successfully installed the file.
+2026-12-01 12:48:31.328   -- File entry --
+2026-12-01 12:48:31.328   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\freetype.md
+2026-12-01 12:48:31.328   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.328   Dest file exists.
+2026-12-01 12:48:31.328   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.328   Installing the file.
+2026-12-01 12:48:31.328   Successfully installed the file.
+2026-12-01 12:48:31.328   -- File entry --
+2026-12-01 12:48:31.328   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\giflib.md
+2026-12-01 12:48:31.328   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.328   Dest file exists.
+2026-12-01 12:48:31.328   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.328   Installing the file.
+2026-12-01 12:48:31.344   Successfully installed the file.
+2026-12-01 12:48:31.344   -- File entry --
+2026-12-01 12:48:31.344   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\harfbuzz.md
+2026-12-01 12:48:31.344   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.344   Dest file exists.
+2026-12-01 12:48:31.344   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.344   Installing the file.
+2026-12-01 12:48:31.360   Successfully installed the file.
+2026-12-01 12:48:31.360   -- File entry --
+2026-12-01 12:48:31.360   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\jpeg.md
+2026-12-01 12:48:31.360   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.360   Dest file exists.
+2026-12-01 12:48:31.360   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.360   Installing the file.
+2026-12-01 12:48:31.376   Successfully installed the file.
+2026-12-01 12:48:31.376   -- File entry --
+2026-12-01 12:48:31.376   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\lcms.md
+2026-12-01 12:48:31.376   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.376   Dest file exists.
+2026-12-01 12:48:31.376   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.376   Installing the file.
+2026-12-01 12:48:31.376   Successfully installed the file.
+2026-12-01 12:48:31.376   -- File entry --
+2026-12-01 12:48:31.376   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\libpng.md
+2026-12-01 12:48:31.376   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.376   Dest file exists.
+2026-12-01 12:48:31.376   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.376   Installing the file.
+2026-12-01 12:48:31.392   Successfully installed the file.
+2026-12-01 12:48:31.392   -- File entry --
+2026-12-01 12:48:31.392   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\LICENSE
+2026-12-01 12:48:31.392   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.392   Dest file exists.
+2026-12-01 12:48:31.392   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.392   Installing the file.
+2026-12-01 12:48:31.408   Successfully installed the file.
+2026-12-01 12:48:31.408   -- File entry --
+2026-12-01 12:48:31.408   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.desktop\mesa3d.md
+2026-12-01 12:48:31.408   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.408   Dest file exists.
+2026-12-01 12:48:31.408   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.408   Installing the file.
+2026-12-01 12:48:31.424   Successfully installed the file.
+2026-12-01 12:48:31.424   -- File entry --
+2026-12-01 12:48:31.424   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.instrument\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.424   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.424   Dest file exists.
+2026-12-01 12:48:31.424   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.424   Installing the file.
+2026-12-01 12:48:31.424   Successfully installed the file.
+2026-12-01 12:48:31.440   -- File entry --
+2026-12-01 12:48:31.440   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.instrument\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.440   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.440   Dest file exists.
+2026-12-01 12:48:31.440   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.440   Installing the file.
+2026-12-01 12:48:31.440   Successfully installed the file.
+2026-12-01 12:48:31.440   -- File entry --
+2026-12-01 12:48:31.440   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.instrument\LICENSE
+2026-12-01 12:48:31.440   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.440   Dest file exists.
+2026-12-01 12:48:31.440   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.440   Installing the file.
+2026-12-01 12:48:31.455   Successfully installed the file.
+2026-12-01 12:48:31.455   -- File entry --
+2026-12-01 12:48:31.455   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.logging\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.455   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.455   Dest file exists.
+2026-12-01 12:48:31.455   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.455   Installing the file.
+2026-12-01 12:48:31.465   Successfully installed the file.
+2026-12-01 12:48:31.465   -- File entry --
+2026-12-01 12:48:31.465   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.logging\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.465   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.465   Dest file exists.
+2026-12-01 12:48:31.465   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.465   Installing the file.
+2026-12-01 12:48:31.471   Successfully installed the file.
+2026-12-01 12:48:31.471   -- File entry --
+2026-12-01 12:48:31.471   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.logging\LICENSE
+2026-12-01 12:48:31.471   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.471   Dest file exists.
+2026-12-01 12:48:31.471   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.471   Installing the file.
+2026-12-01 12:48:31.471   Successfully installed the file.
+2026-12-01 12:48:31.471   -- File entry --
+2026-12-01 12:48:31.471   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.management\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.471   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.471   Dest file exists.
+2026-12-01 12:48:31.471   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.471   Installing the file.
+2026-12-01 12:48:31.487   Successfully installed the file.
+2026-12-01 12:48:31.487   -- File entry --
+2026-12-01 12:48:31.487   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.management\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.487   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.487   Dest file exists.
+2026-12-01 12:48:31.487   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.487   Installing the file.
+2026-12-01 12:48:31.487   Successfully installed the file.
+2026-12-01 12:48:31.487   -- File entry --
+2026-12-01 12:48:31.487   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.management\LICENSE
+2026-12-01 12:48:31.487   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.503   Dest file exists.
+2026-12-01 12:48:31.503   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.503   Installing the file.
+2026-12-01 12:48:31.503   Successfully installed the file.
+2026-12-01 12:48:31.503   -- File entry --
+2026-12-01 12:48:31.503   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.management.rmi\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.503   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.503   Dest file exists.
+2026-12-01 12:48:31.503   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.503   Installing the file.
+2026-12-01 12:48:31.503   Successfully installed the file.
+2026-12-01 12:48:31.503   -- File entry --
+2026-12-01 12:48:31.519   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.management.rmi\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.519   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.519   Dest file exists.
+2026-12-01 12:48:31.519   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.519   Installing the file.
+2026-12-01 12:48:31.519   Successfully installed the file.
+2026-12-01 12:48:31.519   -- File entry --
+2026-12-01 12:48:31.519   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.management.rmi\LICENSE
+2026-12-01 12:48:31.519   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.519   Dest file exists.
+2026-12-01 12:48:31.519   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.519   Installing the file.
+2026-12-01 12:48:31.519   Successfully installed the file.
+2026-12-01 12:48:31.535   -- File entry --
+2026-12-01 12:48:31.535   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.naming\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.536   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.536   Dest file exists.
+2026-12-01 12:48:31.536   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.536   Installing the file.
+2026-12-01 12:48:31.542   Successfully installed the file.
+2026-12-01 12:48:31.542   -- File entry --
+2026-12-01 12:48:31.542   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.naming\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.543   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.543   Dest file exists.
+2026-12-01 12:48:31.543   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.543   Installing the file.
+2026-12-01 12:48:31.549   Successfully installed the file.
+2026-12-01 12:48:31.549   -- File entry --
+2026-12-01 12:48:31.549   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.naming\LICENSE
+2026-12-01 12:48:31.549   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.549   Dest file exists.
+2026-12-01 12:48:31.552   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.552   Installing the file.
+2026-12-01 12:48:31.552   Successfully installed the file.
+2026-12-01 12:48:31.552   -- File entry --
+2026-12-01 12:48:31.552   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.net.http\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.552   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.552   Dest file exists.
+2026-12-01 12:48:31.552   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.552   Installing the file.
+2026-12-01 12:48:31.565   Successfully installed the file.
+2026-12-01 12:48:31.565   -- File entry --
+2026-12-01 12:48:31.565   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.net.http\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.565   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.565   Dest file exists.
+2026-12-01 12:48:31.565   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.565   Installing the file.
+2026-12-01 12:48:31.573   Successfully installed the file.
+2026-12-01 12:48:31.573   -- File entry --
+2026-12-01 12:48:31.573   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.net.http\LICENSE
+2026-12-01 12:48:31.573   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.573   Dest file exists.
+2026-12-01 12:48:31.576   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.576   Installing the file.
+2026-12-01 12:48:31.581   Successfully installed the file.
+2026-12-01 12:48:31.581   -- File entry --
+2026-12-01 12:48:31.581   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.prefs\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.581   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.581   Dest file exists.
+2026-12-01 12:48:31.581   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.581   Installing the file.
+2026-12-01 12:48:31.581   Successfully installed the file.
+2026-12-01 12:48:31.581   -- File entry --
+2026-12-01 12:48:31.581   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.prefs\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.592   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.592   Dest file exists.
+2026-12-01 12:48:31.592   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.592   Installing the file.
+2026-12-01 12:48:31.599   Successfully installed the file.
+2026-12-01 12:48:31.599   -- File entry --
+2026-12-01 12:48:31.599   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.prefs\LICENSE
+2026-12-01 12:48:31.599   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.599   Dest file exists.
+2026-12-01 12:48:31.599   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.599   Installing the file.
+2026-12-01 12:48:31.625   Successfully installed the file.
+2026-12-01 12:48:31.625   -- File entry --
+2026-12-01 12:48:31.625   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.rmi\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.625   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.625   Dest file exists.
+2026-12-01 12:48:31.625   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.625   Installing the file.
+2026-12-01 12:48:31.647   Successfully installed the file.
+2026-12-01 12:48:31.647   -- File entry --
+2026-12-01 12:48:31.647   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.rmi\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.647   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.647   Dest file exists.
+2026-12-01 12:48:31.647   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.647   Installing the file.
+2026-12-01 12:48:31.661   Successfully installed the file.
+2026-12-01 12:48:31.661   -- File entry --
+2026-12-01 12:48:31.661   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.rmi\LICENSE
+2026-12-01 12:48:31.661   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.661   Dest file exists.
+2026-12-01 12:48:31.661   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.661   Installing the file.
+2026-12-01 12:48:31.675   Successfully installed the file.
+2026-12-01 12:48:31.675   -- File entry --
+2026-12-01 12:48:31.675   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.scripting\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.675   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.675   Dest file exists.
+2026-12-01 12:48:31.675   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.675   Installing the file.
+2026-12-01 12:48:31.689   Successfully installed the file.
+2026-12-01 12:48:31.689   -- File entry --
+2026-12-01 12:48:31.689   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.scripting\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.689   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.689   Dest file exists.
+2026-12-01 12:48:31.689   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.689   Installing the file.
+2026-12-01 12:48:31.704   Successfully installed the file.
+2026-12-01 12:48:31.704   -- File entry --
+2026-12-01 12:48:31.704   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.scripting\LICENSE
+2026-12-01 12:48:31.704   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.704   Dest file exists.
+2026-12-01 12:48:31.704   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.720   Installing the file.
+2026-12-01 12:48:31.720   Successfully installed the file.
+2026-12-01 12:48:31.736   -- File entry --
+2026-12-01 12:48:31.736   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.security.jgss\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.736   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.736   Dest file exists.
+2026-12-01 12:48:31.736   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.736   Installing the file.
+2026-12-01 12:48:31.752   Successfully installed the file.
+2026-12-01 12:48:31.752   -- File entry --
+2026-12-01 12:48:31.752   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.security.jgss\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.752   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.752   Dest file exists.
+2026-12-01 12:48:31.752   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.752   Installing the file.
+2026-12-01 12:48:31.768   Successfully installed the file.
+2026-12-01 12:48:31.768   -- File entry --
+2026-12-01 12:48:31.768   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.security.jgss\LICENSE
+2026-12-01 12:48:31.768   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.768   Dest file exists.
+2026-12-01 12:48:31.768   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.768   Installing the file.
+2026-12-01 12:48:31.783   Successfully installed the file.
+2026-12-01 12:48:31.783   -- File entry --
+2026-12-01 12:48:31.783   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.security.sasl\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.799   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.799   Dest file exists.
+2026-12-01 12:48:31.799   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.799   Installing the file.
+2026-12-01 12:48:31.815   Successfully installed the file.
+2026-12-01 12:48:31.815   -- File entry --
+2026-12-01 12:48:31.815   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.security.sasl\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.815   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.815   Dest file exists.
+2026-12-01 12:48:31.815   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.815   Installing the file.
+2026-12-01 12:48:31.831   Successfully installed the file.
+2026-12-01 12:48:31.831   -- File entry --
+2026-12-01 12:48:31.831   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.security.sasl\LICENSE
+2026-12-01 12:48:31.831   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.831   Dest file exists.
+2026-12-01 12:48:31.831   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.831   Installing the file.
+2026-12-01 12:48:31.849   Successfully installed the file.
+2026-12-01 12:48:31.849   -- File entry --
+2026-12-01 12:48:31.849   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.smartcardio\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.849   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.849   Dest file exists.
+2026-12-01 12:48:31.849   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.849   Installing the file.
+2026-12-01 12:48:31.867   Successfully installed the file.
+2026-12-01 12:48:31.867   -- File entry --
+2026-12-01 12:48:31.867   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.smartcardio\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.867   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.867   Dest file exists.
+2026-12-01 12:48:31.867   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.867   Installing the file.
+2026-12-01 12:48:31.879   Successfully installed the file.
+2026-12-01 12:48:31.879   -- File entry --
+2026-12-01 12:48:31.879   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.smartcardio\LICENSE
+2026-12-01 12:48:31.879   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.879   Dest file exists.
+2026-12-01 12:48:31.879   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.879   Installing the file.
+2026-12-01 12:48:31.895   Successfully installed the file.
+2026-12-01 12:48:31.895   -- File entry --
+2026-12-01 12:48:31.895   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.sql\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.895   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.895   Dest file exists.
+2026-12-01 12:48:31.895   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.895   Installing the file.
+2026-12-01 12:48:31.895   Successfully installed the file.
+2026-12-01 12:48:31.895   -- File entry --
+2026-12-01 12:48:31.895   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.sql\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.895   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.895   Dest file exists.
+2026-12-01 12:48:31.895   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.895   Installing the file.
+2026-12-01 12:48:31.911   Successfully installed the file.
+2026-12-01 12:48:31.911   -- File entry --
+2026-12-01 12:48:31.911   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.sql\LICENSE
+2026-12-01 12:48:31.911   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.911   Dest file exists.
+2026-12-01 12:48:31.911   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.911   Installing the file.
+2026-12-01 12:48:31.911   Successfully installed the file.
+2026-12-01 12:48:31.911   -- File entry --
+2026-12-01 12:48:31.911   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.sql.rowset\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.911   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.911   Dest file exists.
+2026-12-01 12:48:31.911   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.911   Installing the file.
+2026-12-01 12:48:31.929   Successfully installed the file.
+2026-12-01 12:48:31.929   -- File entry --
+2026-12-01 12:48:31.929   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.sql.rowset\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.929   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.929   Dest file exists.
+2026-12-01 12:48:31.929   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.929   Installing the file.
+2026-12-01 12:48:31.929   Successfully installed the file.
+2026-12-01 12:48:31.929   -- File entry --
+2026-12-01 12:48:31.929   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.sql.rowset\LICENSE
+2026-12-01 12:48:31.929   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.929   Dest file exists.
+2026-12-01 12:48:31.929   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.929   Installing the file.
+2026-12-01 12:48:31.947   Successfully installed the file.
+2026-12-01 12:48:31.947   -- File entry --
+2026-12-01 12:48:31.947   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.transaction.xa\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.947   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.947   Dest file exists.
+2026-12-01 12:48:31.947   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.947   Installing the file.
+2026-12-01 12:48:31.947   Successfully installed the file.
+2026-12-01 12:48:31.947   -- File entry --
+2026-12-01 12:48:31.947   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.transaction.xa\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.960   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.960   Dest file exists.
+2026-12-01 12:48:31.960   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.960   Installing the file.
+2026-12-01 12:48:31.960   Successfully installed the file.
+2026-12-01 12:48:31.960   -- File entry --
+2026-12-01 12:48:31.960   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.transaction.xa\LICENSE
+2026-12-01 12:48:31.960   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.960   Dest file exists.
+2026-12-01 12:48:31.960   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.960   Installing the file.
+2026-12-01 12:48:31.975   Successfully installed the file.
+2026-12-01 12:48:31.975   -- File entry --
+2026-12-01 12:48:31.975   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:31.975   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.975   Dest file exists.
+2026-12-01 12:48:31.975   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.975   Installing the file.
+2026-12-01 12:48:31.975   Successfully installed the file.
+2026-12-01 12:48:31.975   -- File entry --
+2026-12-01 12:48:31.975   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:31.975   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.975   Dest file exists.
+2026-12-01 12:48:31.975   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.975   Installing the file.
+2026-12-01 12:48:31.991   Successfully installed the file.
+2026-12-01 12:48:31.991   -- File entry --
+2026-12-01 12:48:31.991   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\bcel.md
+2026-12-01 12:48:31.991   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:31.991   Dest file exists.
+2026-12-01 12:48:31.991   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:31.991   Installing the file.
+2026-12-01 12:48:31.991   Successfully installed the file.
+2026-12-01 12:48:31.991   -- File entry --
+2026-12-01 12:48:31.991   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\dom.md
+2026-12-01 12:48:31.991   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:31.991   Dest file exists.
+2026-12-01 12:48:31.991   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:31.991   Installing the file.
+2026-12-01 12:48:32.007   Successfully installed the file.
+2026-12-01 12:48:32.007   -- File entry --
+2026-12-01 12:48:32.007   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\jcup.md
+2026-12-01 12:48:32.007   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.007   Dest file exists.
+2026-12-01 12:48:32.007   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.007   Installing the file.
+2026-12-01 12:48:32.007   Successfully installed the file.
+2026-12-01 12:48:32.007   -- File entry --
+2026-12-01 12:48:32.007   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\LICENSE
+2026-12-01 12:48:32.007   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.007   Dest file exists.
+2026-12-01 12:48:32.007   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.007   Installing the file.
+2026-12-01 12:48:32.025   Successfully installed the file.
+2026-12-01 12:48:32.025   -- File entry --
+2026-12-01 12:48:32.025   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\schema10part1.md
+2026-12-01 12:48:32.025   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.025   Dest file exists.
+2026-12-01 12:48:32.025   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.025   Installing the file.
+2026-12-01 12:48:32.025   Successfully installed the file.
+2026-12-01 12:48:32.025   -- File entry --
+2026-12-01 12:48:32.025   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\schema10part2.md
+2026-12-01 12:48:32.025   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.025   Dest file exists.
+2026-12-01 12:48:32.025   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.025   Installing the file.
+2026-12-01 12:48:32.039   Successfully installed the file.
+2026-12-01 12:48:32.039   -- File entry --
+2026-12-01 12:48:32.039   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\xalan.md
+2026-12-01 12:48:32.039   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.039   Dest file exists.
+2026-12-01 12:48:32.039   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.039   Installing the file.
+2026-12-01 12:48:32.055   Successfully installed the file.
+2026-12-01 12:48:32.055   -- File entry --
+2026-12-01 12:48:32.055   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\xerces.md
+2026-12-01 12:48:32.055   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.055   Dest file exists.
+2026-12-01 12:48:32.055   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.055   Installing the file.
+2026-12-01 12:48:32.067   Successfully installed the file.
+2026-12-01 12:48:32.067   -- File entry --
+2026-12-01 12:48:32.067   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\xhtml10.md
+2026-12-01 12:48:32.069   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.069   Dest file exists.
+2026-12-01 12:48:32.069   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.069   Installing the file.
+2026-12-01 12:48:32.078   Successfully installed the file.
+2026-12-01 12:48:32.078   -- File entry --
+2026-12-01 12:48:32.078   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\xhtml10schema.md
+2026-12-01 12:48:32.086   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.086   Dest file exists.
+2026-12-01 12:48:32.086   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.086   Installing the file.
+2026-12-01 12:48:32.097   Successfully installed the file.
+2026-12-01 12:48:32.097   -- File entry --
+2026-12-01 12:48:32.097   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\xhtml11.md
+2026-12-01 12:48:32.097   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.097   Dest file exists.
+2026-12-01 12:48:32.110   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.110   Installing the file.
+2026-12-01 12:48:32.117   Successfully installed the file.
+2026-12-01 12:48:32.117   -- File entry --
+2026-12-01 12:48:32.117   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\xhtml11schema.md
+2026-12-01 12:48:32.117   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.117   Dest file exists.
+2026-12-01 12:48:32.117   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.126   Installing the file.
+2026-12-01 12:48:32.126   Successfully installed the file.
+2026-12-01 12:48:32.126   -- File entry --
+2026-12-01 12:48:32.126   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\xmlspec.md
+2026-12-01 12:48:32.126   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.126   Dest file exists.
+2026-12-01 12:48:32.126   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.126   Installing the file.
+2026-12-01 12:48:32.142   Successfully installed the file.
+2026-12-01 12:48:32.142   -- File entry --
+2026-12-01 12:48:32.142   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml\xmlxsd.md
+2026-12-01 12:48:32.142   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.142   Dest file exists.
+2026-12-01 12:48:32.142   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.142   Installing the file.
+2026-12-01 12:48:32.155   Successfully installed the file.
+2026-12-01 12:48:32.155   -- File entry --
+2026-12-01 12:48:32.155   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml.crypto\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.157   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.157   Dest file exists.
+2026-12-01 12:48:32.157   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.157   Installing the file.
+2026-12-01 12:48:32.160   Successfully installed the file.
+2026-12-01 12:48:32.160   -- File entry --
+2026-12-01 12:48:32.160   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml.crypto\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.160   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.160   Dest file exists.
+2026-12-01 12:48:32.160   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.160   Installing the file.
+2026-12-01 12:48:32.160   Successfully installed the file.
+2026-12-01 12:48:32.160   -- File entry --
+2026-12-01 12:48:32.160   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml.crypto\LICENSE
+2026-12-01 12:48:32.174   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.174   Dest file exists.
+2026-12-01 12:48:32.174   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.174   Installing the file.
+2026-12-01 12:48:32.174   Successfully installed the file.
+2026-12-01 12:48:32.174   -- File entry --
+2026-12-01 12:48:32.174   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\java.xml.crypto\santuario.md
+2026-12-01 12:48:32.174   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.174   Dest file exists.
+2026-12-01 12:48:32.174   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.174   Installing the file.
+2026-12-01 12:48:32.190   Successfully installed the file.
+2026-12-01 12:48:32.190   -- File entry --
+2026-12-01 12:48:32.190   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.accessibility\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.190   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.190   Dest file exists.
+2026-12-01 12:48:32.190   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.190   Installing the file.
+2026-12-01 12:48:32.190   Successfully installed the file.
+2026-12-01 12:48:32.190   -- File entry --
+2026-12-01 12:48:32.190   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.accessibility\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.190   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.190   Dest file exists.
+2026-12-01 12:48:32.190   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.190   Installing the file.
+2026-12-01 12:48:32.208   Successfully installed the file.
+2026-12-01 12:48:32.208   -- File entry --
+2026-12-01 12:48:32.208   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.accessibility\LICENSE
+2026-12-01 12:48:32.208   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.208   Dest file exists.
+2026-12-01 12:48:32.208   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.208   Installing the file.
+2026-12-01 12:48:32.208   Successfully installed the file.
+2026-12-01 12:48:32.208   -- File entry --
+2026-12-01 12:48:32.208   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.attach\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.208   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.208   Dest file exists.
+2026-12-01 12:48:32.208   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.222   Installing the file.
+2026-12-01 12:48:32.222   Successfully installed the file.
+2026-12-01 12:48:32.222   -- File entry --
+2026-12-01 12:48:32.222   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.attach\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.222   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.222   Dest file exists.
+2026-12-01 12:48:32.222   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.222   Installing the file.
+2026-12-01 12:48:32.238   Successfully installed the file.
+2026-12-01 12:48:32.238   -- File entry --
+2026-12-01 12:48:32.238   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.attach\LICENSE
+2026-12-01 12:48:32.238   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.238   Dest file exists.
+2026-12-01 12:48:32.238   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.238   Installing the file.
+2026-12-01 12:48:32.238   Successfully installed the file.
+2026-12-01 12:48:32.238   -- File entry --
+2026-12-01 12:48:32.238   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.compiler\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.238   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.238   Dest file exists.
+2026-12-01 12:48:32.238   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.238   Installing the file.
+2026-12-01 12:48:32.254   Successfully installed the file.
+2026-12-01 12:48:32.254   -- File entry --
+2026-12-01 12:48:32.254   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.compiler\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.254   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.254   Dest file exists.
+2026-12-01 12:48:32.254   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.254   Installing the file.
+2026-12-01 12:48:32.254   Successfully installed the file.
+2026-12-01 12:48:32.254   -- File entry --
+2026-12-01 12:48:32.254   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.compiler\LICENSE
+2026-12-01 12:48:32.254   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.254   Dest file exists.
+2026-12-01 12:48:32.254   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.254   Installing the file.
+2026-12-01 12:48:32.270   Successfully installed the file.
+2026-12-01 12:48:32.270   -- File entry --
+2026-12-01 12:48:32.270   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.dynalink\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.270   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.270   Dest file exists.
+2026-12-01 12:48:32.270   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.270   Installing the file.
+2026-12-01 12:48:32.270   Successfully installed the file.
+2026-12-01 12:48:32.270   -- File entry --
+2026-12-01 12:48:32.270   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.dynalink\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.270   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.270   Dest file exists.
+2026-12-01 12:48:32.270   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.270   Installing the file.
+2026-12-01 12:48:32.286   Successfully installed the file.
+2026-12-01 12:48:32.286   -- File entry --
+2026-12-01 12:48:32.286   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.dynalink\dynalink.md
+2026-12-01 12:48:32.286   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.286   Dest file exists.
+2026-12-01 12:48:32.286   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.286   Installing the file.
+2026-12-01 12:48:32.286   Successfully installed the file.
+2026-12-01 12:48:32.286   -- File entry --
+2026-12-01 12:48:32.286   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.dynalink\LICENSE
+2026-12-01 12:48:32.286   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.286   Dest file exists.
+2026-12-01 12:48:32.286   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.286   Installing the file.
+2026-12-01 12:48:32.302   Successfully installed the file.
+2026-12-01 12:48:32.302   -- File entry --
+2026-12-01 12:48:32.302   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.httpserver\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.302   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.302   Dest file exists.
+2026-12-01 12:48:32.302   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.302   Installing the file.
+2026-12-01 12:48:32.302   Successfully installed the file.
+2026-12-01 12:48:32.302   -- File entry --
+2026-12-01 12:48:32.302   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.httpserver\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.318   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.318   Dest file exists.
+2026-12-01 12:48:32.318   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.318   Installing the file.
+2026-12-01 12:48:32.318   Successfully installed the file.
+2026-12-01 12:48:32.318   -- File entry --
+2026-12-01 12:48:32.318   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.httpserver\LICENSE
+2026-12-01 12:48:32.318   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.318   Dest file exists.
+2026-12-01 12:48:32.318   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.318   Installing the file.
+2026-12-01 12:48:32.318   Successfully installed the file.
+2026-12-01 12:48:32.318   -- File entry --
+2026-12-01 12:48:32.318   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.incubator.vector\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.334   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.334   Dest file exists.
+2026-12-01 12:48:32.334   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.334   Installing the file.
+2026-12-01 12:48:32.340   Successfully installed the file.
+2026-12-01 12:48:32.340   -- File entry --
+2026-12-01 12:48:32.340   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.incubator.vector\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.340   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.340   Dest file exists.
+2026-12-01 12:48:32.340   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.340   Installing the file.
+2026-12-01 12:48:32.340   Successfully installed the file.
+2026-12-01 12:48:32.340   -- File entry --
+2026-12-01 12:48:32.340   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.incubator.vector\LICENSE
+2026-12-01 12:48:32.340   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.340   Dest file exists.
+2026-12-01 12:48:32.340   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.350   Installing the file.
+2026-12-01 12:48:32.350   Successfully installed the file.
+2026-12-01 12:48:32.350   -- File entry --
+2026-12-01 12:48:32.350   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.ed\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.350   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.350   Dest file exists.
+2026-12-01 12:48:32.350   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.350   Installing the file.
+2026-12-01 12:48:32.366   Successfully installed the file.
+2026-12-01 12:48:32.366   -- File entry --
+2026-12-01 12:48:32.366   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.ed\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.366   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.366   Dest file exists.
+2026-12-01 12:48:32.366   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.366   Installing the file.
+2026-12-01 12:48:32.366   Successfully installed the file.
+2026-12-01 12:48:32.366   -- File entry --
+2026-12-01 12:48:32.366   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.ed\LICENSE
+2026-12-01 12:48:32.366   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.366   Dest file exists.
+2026-12-01 12:48:32.366   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.366   Installing the file.
+2026-12-01 12:48:32.382   Successfully installed the file.
+2026-12-01 12:48:32.382   -- File entry --
+2026-12-01 12:48:32.382   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.jvmstat\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.382   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.382   Dest file exists.
+2026-12-01 12:48:32.382   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.382   Installing the file.
+2026-12-01 12:48:32.382   Successfully installed the file.
+2026-12-01 12:48:32.382   -- File entry --
+2026-12-01 12:48:32.382   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.jvmstat\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.382   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.382   Dest file exists.
+2026-12-01 12:48:32.382   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.382   Installing the file.
+2026-12-01 12:48:32.398   Successfully installed the file.
+2026-12-01 12:48:32.398   -- File entry --
+2026-12-01 12:48:32.398   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.jvmstat\LICENSE
+2026-12-01 12:48:32.398   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.398   Dest file exists.
+2026-12-01 12:48:32.398   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.398   Installing the file.
+2026-12-01 12:48:32.398   Successfully installed the file.
+2026-12-01 12:48:32.398   -- File entry --
+2026-12-01 12:48:32.398   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.le\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.398   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.398   Dest file exists.
+2026-12-01 12:48:32.398   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.398   Installing the file.
+2026-12-01 12:48:32.414   Successfully installed the file.
+2026-12-01 12:48:32.414   -- File entry --
+2026-12-01 12:48:32.414   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.le\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.414   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.414   Dest file exists.
+2026-12-01 12:48:32.414   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.414   Installing the file.
+2026-12-01 12:48:32.424   Successfully installed the file.
+2026-12-01 12:48:32.424   -- File entry --
+2026-12-01 12:48:32.424   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.le\jline.md
+2026-12-01 12:48:32.424   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.424   Dest file exists.
+2026-12-01 12:48:32.424   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.424   Installing the file.
+2026-12-01 12:48:32.432   Successfully installed the file.
+2026-12-01 12:48:32.432   -- File entry --
+2026-12-01 12:48:32.432   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.le\LICENSE
+2026-12-01 12:48:32.432   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.432   Dest file exists.
+2026-12-01 12:48:32.432   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.432   Installing the file.
+2026-12-01 12:48:32.432   Successfully installed the file.
+2026-12-01 12:48:32.432   -- File entry --
+2026-12-01 12:48:32.432   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.md\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.432   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.432   Dest file exists.
+2026-12-01 12:48:32.432   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.432   Installing the file.
+2026-12-01 12:48:32.446   Successfully installed the file.
+2026-12-01 12:48:32.446   -- File entry --
+2026-12-01 12:48:32.446   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.md\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.446   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.446   Dest file exists.
+2026-12-01 12:48:32.446   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.446   Installing the file.
+2026-12-01 12:48:32.446   Successfully installed the file.
+2026-12-01 12:48:32.446   -- File entry --
+2026-12-01 12:48:32.446   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.md\commonmark.md
+2026-12-01 12:48:32.446   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.446   Dest file exists.
+2026-12-01 12:48:32.446   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.446   Installing the file.
+2026-12-01 12:48:32.462   Successfully installed the file.
+2026-12-01 12:48:32.462   -- File entry --
+2026-12-01 12:48:32.462   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.md\LICENSE
+2026-12-01 12:48:32.462   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.462   Dest file exists.
+2026-12-01 12:48:32.462   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.462   Installing the file.
+2026-12-01 12:48:32.462   Successfully installed the file.
+2026-12-01 12:48:32.462   -- File entry --
+2026-12-01 12:48:32.478   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.opt\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.478   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.478   Dest file exists.
+2026-12-01 12:48:32.478   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.478   Installing the file.
+2026-12-01 12:48:32.478   Successfully installed the file.
+2026-12-01 12:48:32.478   -- File entry --
+2026-12-01 12:48:32.478   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.opt\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.478   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.478   Dest file exists.
+2026-12-01 12:48:32.478   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.478   Installing the file.
+2026-12-01 12:48:32.494   Successfully installed the file.
+2026-12-01 12:48:32.494   -- File entry --
+2026-12-01 12:48:32.494   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.opt\jopt-simple.md
+2026-12-01 12:48:32.494   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.494   Dest file exists.
+2026-12-01 12:48:32.494   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.494   Installing the file.
+2026-12-01 12:48:32.510   Successfully installed the file.
+2026-12-01 12:48:32.510   -- File entry --
+2026-12-01 12:48:32.510   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.internal.opt\LICENSE
+2026-12-01 12:48:32.510   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.510   Dest file exists.
+2026-12-01 12:48:32.510   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.510   Installing the file.
+2026-12-01 12:48:32.526   Successfully installed the file.
+2026-12-01 12:48:32.526   -- File entry --
+2026-12-01 12:48:32.526   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jartool\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.526   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.526   Dest file exists.
+2026-12-01 12:48:32.526   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.526   Installing the file.
+2026-12-01 12:48:32.542   Successfully installed the file.
+2026-12-01 12:48:32.542   -- File entry --
+2026-12-01 12:48:32.542   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jartool\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.542   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.542   Dest file exists.
+2026-12-01 12:48:32.542   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.542   Installing the file.
+2026-12-01 12:48:32.558   Successfully installed the file.
+2026-12-01 12:48:32.558   -- File entry --
+2026-12-01 12:48:32.558   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jartool\LICENSE
+2026-12-01 12:48:32.558   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.558   Dest file exists.
+2026-12-01 12:48:32.558   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.558   Installing the file.
+2026-12-01 12:48:32.574   Successfully installed the file.
+2026-12-01 12:48:32.574   -- File entry --
+2026-12-01 12:48:32.574   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.javadoc\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.574   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.574   Dest file exists.
+2026-12-01 12:48:32.574   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.574   Installing the file.
+2026-12-01 12:48:32.590   Successfully installed the file.
+2026-12-01 12:48:32.590   -- File entry --
+2026-12-01 12:48:32.590   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.javadoc\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.590   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.590   Dest file exists.
+2026-12-01 12:48:32.590   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.590   Installing the file.
+2026-12-01 12:48:32.606   Successfully installed the file.
+2026-12-01 12:48:32.607   -- File entry --
+2026-12-01 12:48:32.607   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.javadoc\dejavufonts.md
+2026-12-01 12:48:32.607   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.607   Dest file exists.
+2026-12-01 12:48:32.607   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.607   Installing the file.
+2026-12-01 12:48:32.619   Successfully installed the file.
+2026-12-01 12:48:32.619   -- File entry --
+2026-12-01 12:48:32.619   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.javadoc\highlightjs.md
+2026-12-01 12:48:32.619   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.619   Dest file exists.
+2026-12-01 12:48:32.619   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.619   Installing the file.
+2026-12-01 12:48:32.631   Successfully installed the file.
+2026-12-01 12:48:32.631   -- File entry --
+2026-12-01 12:48:32.631   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.javadoc\jquery.md
+2026-12-01 12:48:32.631   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.631   Dest file exists.
+2026-12-01 12:48:32.631   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.631   Installing the file.
+2026-12-01 12:48:32.647   Successfully installed the file.
+2026-12-01 12:48:32.647   -- File entry --
+2026-12-01 12:48:32.647   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.javadoc\jqueryUI.md
+2026-12-01 12:48:32.647   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.647   Dest file exists.
+2026-12-01 12:48:32.647   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.647   Installing the file.
+2026-12-01 12:48:32.663   Successfully installed the file.
+2026-12-01 12:48:32.663   -- File entry --
+2026-12-01 12:48:32.663   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.javadoc\LICENSE
+2026-12-01 12:48:32.679   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.679   Dest file exists.
+2026-12-01 12:48:32.679   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.679   Installing the file.
+2026-12-01 12:48:32.679   Successfully installed the file.
+2026-12-01 12:48:32.679   -- File entry --
+2026-12-01 12:48:32.679   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jconsole\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.679   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.679   Dest file exists.
+2026-12-01 12:48:32.679   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.679   Installing the file.
+2026-12-01 12:48:32.695   Successfully installed the file.
+2026-12-01 12:48:32.695   -- File entry --
+2026-12-01 12:48:32.695   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jconsole\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.695   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.695   Dest file exists.
+2026-12-01 12:48:32.695   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.695   Installing the file.
+2026-12-01 12:48:32.711   Successfully installed the file.
+2026-12-01 12:48:32.711   -- File entry --
+2026-12-01 12:48:32.711   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jconsole\LICENSE
+2026-12-01 12:48:32.711   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.711   Dest file exists.
+2026-12-01 12:48:32.711   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.711   Installing the file.
+2026-12-01 12:48:32.711   Successfully installed the file.
+2026-12-01 12:48:32.711   -- File entry --
+2026-12-01 12:48:32.711   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jdi\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.711   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.711   Dest file exists.
+2026-12-01 12:48:32.711   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.711   Installing the file.
+2026-12-01 12:48:32.727   Successfully installed the file.
+2026-12-01 12:48:32.727   -- File entry --
+2026-12-01 12:48:32.727   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jdi\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.727   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.727   Dest file exists.
+2026-12-01 12:48:32.727   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.727   Installing the file.
+2026-12-01 12:48:32.739   Successfully installed the file.
+2026-12-01 12:48:32.739   -- File entry --
+2026-12-01 12:48:32.739   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jdi\LICENSE
+2026-12-01 12:48:32.739   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.739   Dest file exists.
+2026-12-01 12:48:32.743   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.743   Installing the file.
+2026-12-01 12:48:32.743   Successfully installed the file.
+2026-12-01 12:48:32.743   -- File entry --
+2026-12-01 12:48:32.743   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jdwp.agent\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.743   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.743   Dest file exists.
+2026-12-01 12:48:32.743   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.743   Installing the file.
+2026-12-01 12:48:32.756   Successfully installed the file.
+2026-12-01 12:48:32.756   -- File entry --
+2026-12-01 12:48:32.756   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jdwp.agent\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.759   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.759   Dest file exists.
+2026-12-01 12:48:32.759   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.759   Installing the file.
+2026-12-01 12:48:32.764   Successfully installed the file.
+2026-12-01 12:48:32.764   -- File entry --
+2026-12-01 12:48:32.764   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jdwp.agent\LICENSE
+2026-12-01 12:48:32.764   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.764   Dest file exists.
+2026-12-01 12:48:32.764   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.764   Installing the file.
+2026-12-01 12:48:32.775   Successfully installed the file.
+2026-12-01 12:48:32.775   -- File entry --
+2026-12-01 12:48:32.775   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jfr\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.775   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.775   Dest file exists.
+2026-12-01 12:48:32.775   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.775   Installing the file.
+2026-12-01 12:48:32.775   Successfully installed the file.
+2026-12-01 12:48:32.775   -- File entry --
+2026-12-01 12:48:32.775   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jfr\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.775   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.775   Dest file exists.
+2026-12-01 12:48:32.775   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.775   Installing the file.
+2026-12-01 12:48:32.791   Successfully installed the file.
+2026-12-01 12:48:32.791   -- File entry --
+2026-12-01 12:48:32.791   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jfr\LICENSE
+2026-12-01 12:48:32.791   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.791   Dest file exists.
+2026-12-01 12:48:32.791   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.791   Installing the file.
+2026-12-01 12:48:32.791   Successfully installed the file.
+2026-12-01 12:48:32.791   -- File entry --
+2026-12-01 12:48:32.791   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jshell\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.791   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.791   Dest file exists.
+2026-12-01 12:48:32.791   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.791   Installing the file.
+2026-12-01 12:48:32.807   Successfully installed the file.
+2026-12-01 12:48:32.807   -- File entry --
+2026-12-01 12:48:32.807   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jshell\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.807   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.807   Dest file exists.
+2026-12-01 12:48:32.807   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.807   Installing the file.
+2026-12-01 12:48:32.807   Successfully installed the file.
+2026-12-01 12:48:32.807   -- File entry --
+2026-12-01 12:48:32.807   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jshell\LICENSE
+2026-12-01 12:48:32.807   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.807   Dest file exists.
+2026-12-01 12:48:32.807   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.807   Installing the file.
+2026-12-01 12:48:32.822   Successfully installed the file.
+2026-12-01 12:48:32.822   -- File entry --
+2026-12-01 12:48:32.822   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jsobject\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.822   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.822   Dest file exists.
+2026-12-01 12:48:32.822   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.822   Installing the file.
+2026-12-01 12:48:32.822   Successfully installed the file.
+2026-12-01 12:48:32.822   -- File entry --
+2026-12-01 12:48:32.822   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jsobject\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.822   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.822   Dest file exists.
+2026-12-01 12:48:32.822   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.822   Installing the file.
+2026-12-01 12:48:32.838   Successfully installed the file.
+2026-12-01 12:48:32.838   -- File entry --
+2026-12-01 12:48:32.838   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.jsobject\LICENSE
+2026-12-01 12:48:32.838   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.838   Dest file exists.
+2026-12-01 12:48:32.838   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.838   Installing the file.
+2026-12-01 12:48:32.838   Successfully installed the file.
+2026-12-01 12:48:32.838   -- File entry --
+2026-12-01 12:48:32.838   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.854   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.854   Dest file exists.
+2026-12-01 12:48:32.854   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.854   Installing the file.
+2026-12-01 12:48:32.854   Successfully installed the file.
+2026-12-01 12:48:32.854   -- File entry --
+2026-12-01 12:48:32.854   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.854   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.854   Dest file exists.
+2026-12-01 12:48:32.854   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.854   Installing the file.
+2026-12-01 12:48:32.854   Successfully installed the file.
+2026-12-01 12:48:32.870   -- File entry --
+2026-12-01 12:48:32.870   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management\LICENSE
+2026-12-01 12:48:32.870   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.870   Dest file exists.
+2026-12-01 12:48:32.870   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.870   Installing the file.
+2026-12-01 12:48:32.870   Successfully installed the file.
+2026-12-01 12:48:32.870   -- File entry --
+2026-12-01 12:48:32.870   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management.agent\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.870   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.870   Dest file exists.
+2026-12-01 12:48:32.870   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.870   Installing the file.
+2026-12-01 12:48:32.886   Successfully installed the file.
+2026-12-01 12:48:32.886   -- File entry --
+2026-12-01 12:48:32.886   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management.agent\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.886   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.886   Dest file exists.
+2026-12-01 12:48:32.886   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.886   Installing the file.
+2026-12-01 12:48:32.886   Successfully installed the file.
+2026-12-01 12:48:32.886   -- File entry --
+2026-12-01 12:48:32.886   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management.agent\LICENSE
+2026-12-01 12:48:32.886   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.886   Dest file exists.
+2026-12-01 12:48:32.886   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.886   Installing the file.
+2026-12-01 12:48:32.902   Successfully installed the file.
+2026-12-01 12:48:32.902   -- File entry --
+2026-12-01 12:48:32.902   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management.jfr\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.902   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.902   Dest file exists.
+2026-12-01 12:48:32.902   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.902   Installing the file.
+2026-12-01 12:48:32.902   Successfully installed the file.
+2026-12-01 12:48:32.902   -- File entry --
+2026-12-01 12:48:32.902   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management.jfr\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.902   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.902   Dest file exists.
+2026-12-01 12:48:32.902   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.902   Installing the file.
+2026-12-01 12:48:32.918   Successfully installed the file.
+2026-12-01 12:48:32.918   -- File entry --
+2026-12-01 12:48:32.918   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.management.jfr\LICENSE
+2026-12-01 12:48:32.918   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.918   Dest file exists.
+2026-12-01 12:48:32.918   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.918   Installing the file.
+2026-12-01 12:48:32.918   Successfully installed the file.
+2026-12-01 12:48:32.918   -- File entry --
+2026-12-01 12:48:32.918   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.net\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.918   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.918   Dest file exists.
+2026-12-01 12:48:32.918   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.918   Installing the file.
+2026-12-01 12:48:32.934   Successfully installed the file.
+2026-12-01 12:48:32.934   -- File entry --
+2026-12-01 12:48:32.934   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.net\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.934   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.934   Dest file exists.
+2026-12-01 12:48:32.934   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.934   Installing the file.
+2026-12-01 12:48:32.934   Successfully installed the file.
+2026-12-01 12:48:32.934   -- File entry --
+2026-12-01 12:48:32.934   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.net\LICENSE
+2026-12-01 12:48:32.934   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.934   Dest file exists.
+2026-12-01 12:48:32.934   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.934   Installing the file.
+2026-12-01 12:48:32.950   Successfully installed the file.
+2026-12-01 12:48:32.950   -- File entry --
+2026-12-01 12:48:32.950   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.nio.mapmode\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.950   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.950   Dest file exists.
+2026-12-01 12:48:32.950   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.950   Installing the file.
+2026-12-01 12:48:32.950   Successfully installed the file.
+2026-12-01 12:48:32.950   -- File entry --
+2026-12-01 12:48:32.950   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.nio.mapmode\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.950   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.950   Dest file exists.
+2026-12-01 12:48:32.950   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.966   Installing the file.
+2026-12-01 12:48:32.966   Successfully installed the file.
+2026-12-01 12:48:32.966   -- File entry --
+2026-12-01 12:48:32.966   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.nio.mapmode\LICENSE
+2026-12-01 12:48:32.966   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.966   Dest file exists.
+2026-12-01 12:48:32.966   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.966   Installing the file.
+2026-12-01 12:48:32.966   Successfully installed the file.
+2026-12-01 12:48:32.966   -- File entry --
+2026-12-01 12:48:32.966   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.sctp\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:32.966   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.966   Dest file exists.
+2026-12-01 12:48:32.966   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:32.966   Installing the file.
+2026-12-01 12:48:32.982   Successfully installed the file.
+2026-12-01 12:48:32.982   -- File entry --
+2026-12-01 12:48:32.982   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.sctp\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:32.982   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:32.982   Dest file exists.
+2026-12-01 12:48:32.982   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.982   Installing the file.
+2026-12-01 12:48:32.982   Successfully installed the file.
+2026-12-01 12:48:32.998   -- File entry --
+2026-12-01 12:48:32.998   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.sctp\LICENSE
+2026-12-01 12:48:32.998   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:32.998   Dest file exists.
+2026-12-01 12:48:32.998   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:32.998   Installing the file.
+2026-12-01 12:48:33.007   Successfully installed the file.
+2026-12-01 12:48:33.007   -- File entry --
+2026-12-01 12:48:33.007   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.security.auth\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:33.007   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.007   Dest file exists.
+2026-12-01 12:48:33.007   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:33.007   Installing the file.
+2026-12-01 12:48:33.013   Successfully installed the file.
+2026-12-01 12:48:33.013   -- File entry --
+2026-12-01 12:48:33.013   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.security.auth\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:33.014   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:33.014   Dest file exists.
+2026-12-01 12:48:33.014   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.014   Installing the file.
+2026-12-01 12:48:33.022   Successfully installed the file.
+2026-12-01 12:48:33.022   -- File entry --
+2026-12-01 12:48:33.022   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.security.auth\LICENSE
+2026-12-01 12:48:33.024   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.024   Dest file exists.
+2026-12-01 12:48:33.024   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.024   Installing the file.
+2026-12-01 12:48:33.030   Successfully installed the file.
+2026-12-01 12:48:33.030   -- File entry --
+2026-12-01 12:48:33.030   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.security.jgss\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:33.030   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.030   Dest file exists.
+2026-12-01 12:48:33.030   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:33.030   Installing the file.
+2026-12-01 12:48:33.046   Successfully installed the file.
+2026-12-01 12:48:33.046   -- File entry --
+2026-12-01 12:48:33.046   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.security.jgss\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:33.046   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:33.046   Dest file exists.
+2026-12-01 12:48:33.046   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.046   Installing the file.
+2026-12-01 12:48:33.061   Successfully installed the file.
+2026-12-01 12:48:33.061   -- File entry --
+2026-12-01 12:48:33.061   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.security.jgss\LICENSE
+2026-12-01 12:48:33.061   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.061   Dest file exists.
+2026-12-01 12:48:33.061   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.061   Installing the file.
+2026-12-01 12:48:33.094   Successfully installed the file.
+2026-12-01 12:48:33.094   -- File entry --
+2026-12-01 12:48:33.094   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.unsupported\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:33.094   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.094   Dest file exists.
+2026-12-01 12:48:33.094   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:33.094   Installing the file.
+2026-12-01 12:48:33.110   Successfully installed the file.
+2026-12-01 12:48:33.110   -- File entry --
+2026-12-01 12:48:33.110   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.unsupported\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:33.110   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:33.110   Dest file exists.
+2026-12-01 12:48:33.110   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.110   Installing the file.
+2026-12-01 12:48:33.134   Successfully installed the file.
+2026-12-01 12:48:33.134   -- File entry --
+2026-12-01 12:48:33.134   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.unsupported\LICENSE
+2026-12-01 12:48:33.134   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.134   Dest file exists.
+2026-12-01 12:48:33.134   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.134   Installing the file.
+2026-12-01 12:48:33.148   Successfully installed the file.
+2026-12-01 12:48:33.148   -- File entry --
+2026-12-01 12:48:33.148   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.unsupported.desktop\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:33.148   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.148   Dest file exists.
+2026-12-01 12:48:33.148   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:33.148   Installing the file.
+2026-12-01 12:48:33.158   Successfully installed the file.
+2026-12-01 12:48:33.158   -- File entry --
+2026-12-01 12:48:33.158   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.unsupported.desktop\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:33.158   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:33.158   Dest file exists.
+2026-12-01 12:48:33.158   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.158   Installing the file.
+2026-12-01 12:48:33.158   Successfully installed the file.
+2026-12-01 12:48:33.158   -- File entry --
+2026-12-01 12:48:33.158   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.unsupported.desktop\LICENSE
+2026-12-01 12:48:33.158   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.158   Dest file exists.
+2026-12-01 12:48:33.158   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.158   Installing the file.
+2026-12-01 12:48:33.174   Successfully installed the file.
+2026-12-01 12:48:33.174   -- File entry --
+2026-12-01 12:48:33.174   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.xml.dom\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:33.190   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.190   Dest file exists.
+2026-12-01 12:48:33.190   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:33.190   Installing the file.
+2026-12-01 12:48:33.206   Successfully installed the file.
+2026-12-01 12:48:33.206   -- File entry --
+2026-12-01 12:48:33.206   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.xml.dom\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:33.208   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:33.208   Dest file exists.
+2026-12-01 12:48:33.208   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.208   Installing the file.
+2026-12-01 12:48:33.220   Successfully installed the file.
+2026-12-01 12:48:33.221   -- File entry --
+2026-12-01 12:48:33.221   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.xml.dom\LICENSE
+2026-12-01 12:48:33.223   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.223   Dest file exists.
+2026-12-01 12:48:33.223   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.223   Installing the file.
+2026-12-01 12:48:33.223   Successfully installed the file.
+2026-12-01 12:48:33.223   -- File entry --
+2026-12-01 12:48:33.223   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.zipfs\ADDITIONAL_LICENSE_INFO
+2026-12-01 12:48:33.223   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.223   Dest file exists.
+2026-12-01 12:48:33.238   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:33.238   Installing the file.
+2026-12-01 12:48:33.238   Successfully installed the file.
+2026-12-01 12:48:33.238   -- File entry --
+2026-12-01 12:48:33.238   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.zipfs\ASSEMBLY_EXCEPTION
+2026-12-01 12:48:33.238   Time stamp of our file: 2026-12-01 12:44:52.000
+2026-12-01 12:48:33.238   Dest file exists.
+2026-12-01 12:48:33.238   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.238   Installing the file.
+2026-12-01 12:48:33.254   Successfully installed the file.
+2026-12-01 12:48:33.254   -- File entry --
+2026-12-01 12:48:33.254   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\legal\jdk.zipfs\LICENSE
+2026-12-01 12:48:33.254   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.254   Dest file exists.
+2026-12-01 12:48:33.254   Time stamp of existing file: 2026-12-01 12:24:50.000
+2026-12-01 12:48:33.254   Installing the file.
+2026-12-01 12:48:33.254   Successfully installed the file.
+2026-12-01 12:48:33.254   -- File entry --
+2026-12-01 12:48:33.254   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\classlist
+2026-12-01 12:48:33.254   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.254   Dest file exists.
+2026-12-01 12:48:33.254   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:33.254   Installing the file.
+2026-12-01 12:48:33.270   Successfully installed the file.
+2026-12-01 12:48:33.270   -- File entry --
+2026-12-01 12:48:33.270   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\ct.sym
+2026-12-01 12:48:33.270   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:33.270   Dest file exists.
+2026-12-01 12:48:33.270   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:33.270   Installing the file.
+2026-12-01 12:48:35.343   Successfully installed the file.
+2026-12-01 12:48:35.343   -- File entry --
+2026-12-01 12:48:35.343   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\fontconfig.bfc
+2026-12-01 12:48:35.343   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:35.343   Dest file exists.
+2026-12-01 12:48:35.343   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:35.343   Installing the file.
+2026-12-01 12:48:35.359   Successfully installed the file.
+2026-12-01 12:48:35.359   -- File entry --
+2026-12-01 12:48:35.359   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\fontconfig.properties.src
+2026-12-01 12:48:35.359   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:35.359   Dest file exists.
+2026-12-01 12:48:35.359   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:35.359   Installing the file.
+2026-12-01 12:48:35.391   Successfully installed the file.
+2026-12-01 12:48:35.391   -- File entry --
+2026-12-01 12:48:35.391   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\jawt.lib
+2026-12-01 12:48:35.391   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:35.391   Dest file exists.
+2026-12-01 12:48:35.391   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:35.391   Installing the file.
+2026-12-01 12:48:35.407   Successfully installed the file.
+2026-12-01 12:48:35.407   -- File entry --
+2026-12-01 12:48:35.407   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\jrt-fs.jar
+2026-12-01 12:48:35.407   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:35.407   Dest file exists.
+2026-12-01 12:48:35.407   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:35.407   Installing the file.
+2026-12-01 12:48:35.477   Successfully installed the file.
+2026-12-01 12:48:35.477   -- File entry --
+2026-12-01 12:48:35.477   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\jvm.cfg
+2026-12-01 12:48:35.477   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:35.477   Dest file exists.
+2026-12-01 12:48:35.477   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:35.488   Installing the file.
+2026-12-01 12:48:35.503   Successfully installed the file.
+2026-12-01 12:48:35.503   -- File entry --
+2026-12-01 12:48:35.503   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\jvm.lib
+2026-12-01 12:48:35.503   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:35.503   Dest file exists.
+2026-12-01 12:48:35.503   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:35.503   Installing the file.
+2026-12-01 12:48:35.648   Successfully installed the file.
+2026-12-01 12:48:35.648   -- File entry --
+2026-12-01 12:48:35.648   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\modules
+2026-12-01 12:48:35.648   Time stamp of our file: 2026-12-01 12:44:48.000
+2026-12-01 12:48:35.648   Dest file exists.
+2026-12-01 12:48:35.648   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:35.648   Installing the file.
+2026-12-01 12:48:44.883   Successfully installed the file.
+2026-12-01 12:48:44.883   -- File entry --
+2026-12-01 12:48:44.883   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\psfont.properties.ja
+2026-12-01 12:48:44.883   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:44.883   Dest file exists.
+2026-12-01 12:48:44.899   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:44.899   Installing the file.
+2026-12-01 12:48:44.915   Successfully installed the file.
+2026-12-01 12:48:44.915   -- File entry --
+2026-12-01 12:48:44.915   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\psfontj2d.properties
+2026-12-01 12:48:44.915   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:44.915   Dest file exists.
+2026-12-01 12:48:44.915   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:44.915   Installing the file.
+2026-12-01 12:48:44.915   Successfully installed the file.
+2026-12-01 12:48:44.931   -- File entry --
+2026-12-01 12:48:44.931   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\tzdb.dat
+2026-12-01 12:48:44.931   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:44.931   Dest file exists.
+2026-12-01 12:48:44.931   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:44.931   Installing the file.
+2026-12-01 12:48:44.979   Successfully installed the file.
+2026-12-01 12:48:44.979   -- File entry --
+2026-12-01 12:48:44.979   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\tzmappings
+2026-12-01 12:48:44.979   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:44.979   Dest file exists.
+2026-12-01 12:48:44.979   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:44.979   Installing the file.
+2026-12-01 12:48:44.995   Successfully installed the file.
+2026-12-01 12:48:44.995   -- File entry --
+2026-12-01 12:48:44.995   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\jfr\default.jfc
+2026-12-01 12:48:44.995   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:44.995   Dest file exists.
+2026-12-01 12:48:44.995   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:44.995   Installing the file.
+2026-12-01 12:48:45.027   Successfully installed the file.
+2026-12-01 12:48:45.027   -- File entry --
+2026-12-01 12:48:45.027   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\jfr\profile.jfc
+2026-12-01 12:48:45.027   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:45.027   Dest file exists.
+2026-12-01 12:48:45.027   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:45.027   Installing the file.
+2026-12-01 12:48:45.043   Successfully installed the file.
+2026-12-01 12:48:45.043   -- File entry --
+2026-12-01 12:48:45.043   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\security\blocked.certs
+2026-12-01 12:48:45.059   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:45.059   Dest file exists.
+2026-12-01 12:48:45.059   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:45.059   Installing the file.
+2026-12-01 12:48:45.075   Successfully installed the file.
+2026-12-01 12:48:45.075   -- File entry --
+2026-12-01 12:48:45.075   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\security\cacerts
+2026-12-01 12:48:45.075   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:45.075   Dest file exists.
+2026-12-01 12:48:45.075   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:45.075   Installing the file.
+2026-12-01 12:48:45.123   Successfully installed the file.
+2026-12-01 12:48:45.123   -- File entry --
+2026-12-01 12:48:45.123   Dest filename: C:\Users\ervin\AppData\Local\Programs\INCASA\runtime\lib\security\public_suffix_list.dat
+2026-12-01 12:48:45.139   Time stamp of our file: 2026-12-01 12:44:50.000
+2026-12-01 12:48:45.139   Dest file exists.
+2026-12-01 12:48:45.139   Time stamp of existing file: 2026-12-01 12:24:48.000
+2026-12-01 12:48:45.139   Installing the file.
+2026-12-01 12:48:45.171   Successfully installed the file.
+2026-12-01 12:48:45.171   -- Icon entry --
+2026-12-01 12:48:45.171   Dest filename: C:\Users\ervin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\INCASA\INCASA Sistema de Pesaje.lnk
+2026-12-01 12:48:45.171   Creating the icon.
+2026-12-01 12:48:45.662   Successfully created the icon.
+2026-12-01 12:48:45.710   -- Icon entry --
+2026-12-01 12:48:45.710   Dest filename: C:\Users\ervin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\INCASA\Como usar INCASA.lnk
+2026-12-01 12:48:45.710   Creating the icon.
+2026-12-01 12:48:45.758   Successfully created the icon.
+2026-12-01 12:48:45.790   -- Icon entry --
+2026-12-01 12:48:45.790   Dest filename: C:\Users\ervin\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\INCASA\Desinstalar INCASA.lnk
+2026-12-01 12:48:45.790   Creating the icon.
+2026-12-01 12:48:45.821   Successfully created the icon.
+2026-12-01 12:48:45.854   -- Icon entry --
+2026-12-01 12:48:45.854   Dest filename: C:\Users\ervin\OneDrive\Escritorio\INCASA.lnk
+2026-12-01 12:48:45.854   Creating the icon.
+2026-12-01 12:48:45.875   Successfully created the icon.
+2026-12-01 12:48:45.916   Saving uninstall information.
+2026-12-01 12:48:45.916   Renaming uninstaller.
+2026-12-01 12:48:45.923   Deleting uninstall key left over from previous non administrative install.
+2026-12-01 12:48:45.923   Creating new uninstall key: HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Uninstall\{7C1F4C2E-8E0A-4F5B-9A57-1C0A1E2B3C4D}_is1
+2026-12-01 12:48:45.923   Writing uninstall key values.
+2026-12-01 12:48:45.926   Detected previous administrative 32-bit install? No
+2026-12-01 12:48:45.926   Detected previous administrative 64-bit install? No
+2026-12-01 12:48:45.932   Installation process succeeded.
+2026-12-01 12:48:45.932   Need to restart Windows? No
+2026-12-01 12:48:45.964   Deinitializing Setup.
+2026-12-01 12:48:46.002   Log closed.

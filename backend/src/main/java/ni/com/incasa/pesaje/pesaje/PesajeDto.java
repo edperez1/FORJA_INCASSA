@@ -50,14 +50,15 @@ public record PesajeDto(
         String areaDestino,
 
         /* ---- Sólo en la respuesta de POST /api/pesajes con una SALIDA ---- */
-        Cierre cierre
+        Cierre cierre,
+        String lecturaId
 ) {
     public PesajeDto conCierre(Cierre c) {
         return new PesajeDto(id, folio, tipo, codigoBobina, pesoBruto, tara, pesoNeto, unidad, estable,
                 origenLectura, cantidad, unidadProduccion, observaciones, capturadoEn, creadoEn, operario,
                 operarioId, modificadoEn, modificadoPor, bascula, modeloBascula, capacidadKg, divisionKg,
                 produccionId, produccion, produccionEstado, ordenTrabajo, producto, materia,
-                areaProceso, areaDestino, c);
+                areaProceso, areaDestino, c, lecturaId);
     }
 
     public static PesajeDto de(Pesaje p) {
@@ -71,9 +72,9 @@ public record PesajeDto(
                 p.getObservaciones(),
                 p.getCapturadoEn(), p.getCreadoEn(), p.getOperario(), p.getOperarioId(),
                 p.getModificadoEn(), p.getModificadoPor(),
-                b.getCodigo(), b.modeloCompleto(), b.getCapacidadKg().doubleValue(), b.getDivisionKg().doubleValue(),
+                b.getCodigo(), p.getModeloCaptura(), p.getCapacidadCaptura().doubleValue(), p.getDivisionCaptura().doubleValue(),
                 pr.getId(), pr.getCodigo(), pr.getEstado().name(), pr.getOrdenTrabajo(),
                 pr.getProducto().getNombre(), pr.getMateria().getNombre(),
-                pr.getAreaProceso().getNombre(), pr.getAreaDestino().getNombre(), null);
+                pr.getAreaProceso().getNombre(), pr.getAreaDestino().getNombre(), null, p.getLecturaId());
     }
 }

@@ -8,22 +8,22 @@
                   SÍ cambian con el tema, y son los únicos que deben usar los
                   componentes.
 
-   ── PALETA CORPORATIVA ────────────────────────────────────────────────────
-   Tomada de la identidad de la fachada de INCASA y del logotipo oficial
-   (`public/logo-incasa.jpg`, cuyo fondo real es #48555D, muestreado del
-   archivo). Toda la interfaz gira alrededor de estos cuatro grupos:
+   ── PALETA CORPORATIVA (diciembre 2026) ──────────────────────────────────
 
-     · GRIS PIZARRA  #2D3539 · #3F4A50 · #48555D
-       Estructura: barra lateral, cabeceras y tarjetas de alto contraste.
+     · AMARILLO   #EED601   Medición: lectura de báscula estabilizada, cifras
+                            y alertas. Siempre sobre fondo oscuro (legible).
+     · VERDE      #017A34   Acción: botones principales, estados activos y
+                            confirmaciones.
+     · VERDE PROFUNDO #00361F  Estructura de marca: barra lateral, cabeceras
+                            de tabla y hover de la acción.
+     · GRIS AZULADO   #85A0B0  Texto secundario, bordes y textos tenues
+                            sobre la barra lateral.
+     · CASI NEGRO     #152525  Texto principal y superficies del tema oscuro.
 
-     · VERDE INCASA  #008744 · #1E7E34
-       Acción: botones principales, estados activos y confirmaciones.
+     · BLANCO Y NIEVE #FFFFFF · #F8F9FA  Lienzo (no cambian).
 
-     · DORADO/ÁMBAR  #F4B400 · #E69A00
-       Medición: lectura de báscula estabilizada, cifras y alertas.
-
-     · BLANCO Y NIEVE  #FFFFFF · #F8F9FA
-       Lienzo: contraste de texto impecable sin fatiga visual.
+   Logotipo: FORJA en PNG transparente (`public/logo-forja*.png`):
+   amarillo sobre fondos oscuros y verde profundo sobre blanco.
 
    El tema se fija con  <html data-tema="claro|oscuro">  desde js/ui.js.
    ==========================================================================*/
@@ -31,32 +31,33 @@
 :root {
   /* ================= 1 · RAMPAS DE MARCA ================= */
 
-  /* --- Gris pizarra industrial --- */
-  --pz-950: #1a2023;
-  --pz-900: #232b2f;
-  --pz-850: #2d3539;   /* ★ pizarra oscuro corporativo */
-  --pz-800: #363f45;
-  --pz-700: #3f4a50;   /* ★ pizarra medio corporativo */
-  --pz-600: #48555d;   /* ★ fondo exacto del logotipo */
-  --pz-500: #5c6b74;
-  --pz-400: #7b8992;
-  --pz-300: #a3aeb5;
-  --pz-200: #c8d0d5;
-  --pz-100: #e4e8eb;
-  --pz-050: #f1f3f5;
+  /* --- Casi negro → gris azulado (estructura y neutros) --- */
+  --pz-950: #0b1717;
+  --pz-900: #101e1e;
+  --pz-850: #152525;   /* ★ casi negro corporativo */
+  --pz-800: #1c2e2e;
+  --pz-700: #263b3b;
+  --pz-600: #435b62;
+  --pz-500: #5f7a89;
+  --pz-400: #85a0b0;   /* ★ gris azulado corporativo */
+  --pz-300: #a9bdc8;
+  --pz-200: #cbd8e0;
+  --pz-100: #e4ecf0;
+  --pz-050: #f2f6f8;
 
   /* --- Verde institucional INCASA --- */
-  --verde:      #008744;   /* ★ acción principal */
-  --verde-700:  #1e7e34;   /* ★ hover / estado activo */
-  --verde-800:  #145c25;
-  --verde-300:  #4fc17f;
-  --verde-100:  #e3f5eb;
+  --verde-profundo: #00361f;   /* ★ barra lateral, cabeceras */
+  --verde:      #017a34;   /* ★ acción principal */
+  --verde-700:  #00361f;   /* ★ hover / estado activo */
+  --verde-800:  #01592a;
+  --verde-300:  #3fae6b;
+  --verde-100:  #e2f2e8;
 
-  /* --- Dorado / ámbar de calidad --- */
-  --ambar:      #f4b400;   /* ★ lectura estabilizada */
-  --ambar-700:  #e69a00;   /* ★ hover / borde */
-  --ambar-800:  #a86f00;
-  --ambar-100:  #fdf3da;
+  /* --- Amarillo de medición (antes «ámbar»: se conserva el nombre) --- */
+  --ambar:      #eed601;   /* ★ lectura estabilizada */
+  --ambar-700:  #c9b400;   /* hover / borde */
+  --ambar-800:  #6b6000;   /* texto amarillo legible sobre fondo claro */
+  --ambar-100:  #fcf8d6;
 
   /* --- Blanco y gris nieve --- */
   --blanco:     #ffffff;
@@ -104,40 +105,40 @@
   color-scheme: light;
 
   --fondo:        var(--nieve);
-  --fondo-veta:   rgba(45, 53, 57, .05);
+  --fondo-veta:   rgba(21, 37, 37, .05);
 
   --superficie:   var(--blanco);
-  --superficie-2: #f4f6f7;
-  --superficie-3: #e9edef;
-  --superficie-tenue: rgba(45, 53, 57, .055);
+  --superficie-2: #f3f6f8;
+  --superficie-3: #e6edf1;
+  --superficie-tenue: rgba(21, 37, 37, .055);
 
-  --lateral:      linear-gradient(180deg, var(--pz-700) 0%, var(--pz-850) 100%);
+  --lateral:      linear-gradient(180deg, var(--verde-profundo) 0%, var(--pz-850) 100%);
   --barra:        rgba(255, 255, 255, .92);
 
-  --borde:        #dde2e5;
-  --borde-fuerte: #bcc5ca;
+  --borde:        #d6e0e6;
+  --borde-fuerte: #b4c5cf;
 
   --texto:        var(--pz-850);
-  --texto-2:      #5a666d;
-  --texto-3:      #8b969c;
+  --texto-2:      #4a6270;
+  --texto-3:      #6b8695;
 
   --campo-fondo:  var(--blanco);
-  --campo-borde:  #d5dbdf;
+  --campo-borde:  #cbd8e0;
 
   /* La acción es verde INCASA en toda la aplicación. */
   --accion:       var(--verde);
   --accion-texto: var(--blanco);
   --accion-hover: var(--verde-700);
 
-  --sombra:      0 1px 2px rgba(45, 53, 57, .06), 0 10px 26px rgba(45, 53, 57, .07);
-  --sombra-alta: 0 24px 58px rgba(45, 53, 57, .20);
-  --brillo-ambar: 0 0 22px rgba(244, 180, 0, .32);
-  --brillo-verde: 0 0 20px rgba(0, 135, 68, .28);
+  --sombra:      0 1px 2px rgba(21, 37, 37, .06), 0 10px 26px rgba(21, 37, 37, .07);
+  --sombra-alta: 0 24px 58px rgba(21, 37, 37, .20);
+  --brillo-ambar: 0 0 22px rgba(238, 214, 1, .32);
+  --brillo-verde: 0 0 20px rgba(1, 122, 52, .28);
 
   --pill-ok:     var(--verde-100);
   --pill-ambar:  var(--ambar-100);
   --pill-error:  var(--rojo-100);
-  --pill-info:   #eaeef0;
+  --pill-info:   #e8eff3;
   --pill-neutro: var(--superficie-tenue);
 
   --ok-texto:     var(--verde-800);
@@ -152,26 +153,26 @@
 :root[data-tema="oscuro"] {
   color-scheme: dark;
 
-  --fondo:        #14191c;
-  --fondo-veta:   rgba(200, 208, 213, .04);
+  --fondo:        var(--pz-950);
+  --fondo-veta:   rgba(203, 216, 224, .04);
 
   --superficie:   var(--pz-850);
   --superficie-2: var(--pz-800);
-  --superficie-3: #414c52;
-  --superficie-tenue: rgba(200, 208, 213, .07);
+  --superficie-3: var(--pz-700);
+  --superficie-tenue: rgba(203, 216, 224, .07);
 
-  --lateral:      linear-gradient(180deg, var(--pz-850) 0%, var(--pz-950) 100%);
-  --barra:        rgba(35, 43, 47, .88);
+  --lateral:      linear-gradient(180deg, var(--verde-profundo) 0%, var(--pz-950) 100%);
+  --barra:        rgba(16, 30, 30, .88);
 
-  --borde:        rgba(200, 208, 213, .15);
-  --borde-fuerte: rgba(200, 208, 213, .3);
+  --borde:        rgba(133, 160, 176, .2);
+  --borde-fuerte: rgba(133, 160, 176, .38);
 
   --texto:        var(--nieve);
-  --texto-2:      #a9b4ba;
-  --texto-3:      #7b8992;
+  --texto-2:      var(--pz-300);
+  --texto-3:      var(--pz-400);
 
-  --campo-fondo:  rgba(20, 25, 28, .5);
-  --campo-borde:  rgba(200, 208, 213, .2);
+  --campo-fondo:  rgba(11, 23, 23, .5);
+  --campo-borde:  rgba(133, 160, 176, .28);
 
   --accion:       var(--verde);
   --accion-texto: var(--blanco);
@@ -179,30 +180,29 @@
 
   --sombra:      0 1px 2px rgba(0, 0, 0, .4), 0 10px 30px rgba(0, 0, 0, .34);
   --sombra-alta: 0 24px 64px rgba(0, 0, 0, .55);
-  --brillo-ambar: 0 0 26px rgba(244, 180, 0, .36);
-  --brillo-verde: 0 0 24px rgba(0, 135, 68, .32);
+  --brillo-ambar: 0 0 26px rgba(238, 214, 1, .36);
+  --brillo-verde: 0 0 24px rgba(1, 122, 52, .32);
 
-  --pill-ok:     rgba(0, 135, 68, .2);
-  --pill-ambar:  rgba(244, 180, 0, .16);
+  --pill-ok:     rgba(1, 122, 52, .22);
+  --pill-ambar:  rgba(238, 214, 1, .16);
   --pill-error:  rgba(198, 40, 40, .22);
-  --pill-info:   rgba(200, 208, 213, .1);
+  --pill-info:   rgba(133, 160, 176, .14);
   --pill-neutro: var(--superficie-tenue);
 
-  --ok-texto:     #56cf8c;
+  --ok-texto:     #5cc98a;
   --ambar-texto:  var(--ambar);
   --error-texto:  #ff8a80;
   --info-texto:   var(--pz-200);
 }
 
-/* La barra lateral y el cabezal de la báscula son SIEMPRE pizarra oscuro: son
+/* La barra lateral y el cabezal de la báscula son SIEMPRE oscuros: son
    «la máquina» dentro de la interfaz y no cambian con el tema. Exponen sus
    propios roles invertidos. */
 :root {
-  --inv-texto:   #eef1f2;
-  --inv-texto-2: #a6b1b7;
-  --inv-borde:   rgba(200, 208, 213, .16);
+  --inv-texto:   #eef3f5;
+  --inv-texto-2: var(--pz-400);   /* ★ gris azulado sobre la barra oscura */
+  --inv-borde:   rgba(133, 160, 176, .22);
 
-  /* Fondo exacto del logotipo: se usa detrás de la imagen para que el tile
-     se funda con la barra lateral en vez de parecer un recorte pegado. */
-  --logo-fondo: var(--pz-600);
+  /* El logotipo FORJA es transparente: no necesita placa de fondo. */
+  --logo-fondo: transparent;
 }

@@ -40,7 +40,7 @@ const PANTALLAS = {
     forma: 'forma-acceso',
     rotulo: 'Turno activo',
     titulo: 'Iniciar sesión',
-    sub: 'Identifícate para abrir la terminal de pesaje.'
+    sub: 'Identifícate para entrar al sistema.'
   },
   configuracion: {
     forma: 'forma-configuracion',
@@ -52,7 +52,7 @@ const PANTALLAS = {
     forma: 'sin-servidor',
     rotulo: 'Sin conexión',
     titulo: 'Servidor no disponible',
-    sub: 'La terminal no puede comunicarse con el sistema de pesaje.'
+    sub: 'La terminal no puede comunicarse con FORJA.'
   }
 };
 

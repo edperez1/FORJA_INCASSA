@@ -1,5 +1,6 @@
 package ni.com.incasa.pesaje.produccion;
 
+import ni.com.incasa.pesaje.kardex.MovimientoRepositorio;
 import ni.com.incasa.pesaje.pesaje.PesajeRepositorio;
 import ni.com.incasa.pesaje.pesaje.TipoPesaje;
 import org.springframework.stereotype.Component;
@@ -12,7 +13,8 @@ import java.util.Map;
 
 /**
  * Suma los pesajes vigentes de un lote de producciones en dos consultas
- * (totales y bobinas), en lugar de dos por producción.
+ * (totales y bobinas), en lugar de dos por producción. Desde el KARDEX también
+ * suma como entrada las bobinas consumidas por certificado (movimientos S).
  */
 @Component
 class Totales {
@@ -23,9 +25,11 @@ class Totales {
     }
 
     private final PesajeRepositorio pesajes;
+    private final MovimientoRepositorio movimientos;
 
-    Totales(PesajeRepositorio pesajes) {
+    Totales(PesajeRepositorio pesajes, MovimientoRepositorio movimientos) {
         this.pesajes = pesajes;
+        this.movimientos = movimientos;
     }
 
     Map<Long, DeProduccion> de(Collection<Long> ids) {
@@ -51,6 +55,16 @@ class Totales {
                 if (f[1] != null) bobinas.computeIfAbsent((Long) f[0], k -> new ArrayList<>()).add((String) f[1]);
             }
 
+            // KARDEX: bobinas consumidas por certificado (salida de bodega asociada a la
+            // producción). Cuentan como ENTRADA sin pesaje nuevo, igual que en el Excel.
+            for (Object[] f : movimientos.consumoPorProduccion(tanda)) {
+                double[] a = suma.computeIfAbsent((Long) f[0], k -> new double[5]);
+                a[0] += ((Number) f[1]).doubleValue();
+                a[2] += ((Number) f[2]).longValue();
+            }
+            for (Object[] f : movimientos.certificadosPorProduccion(tanda)) {
+                bobinas.computeIfAbsent((Long) f[0], k -> new ArrayList<>()).add("Cert. " + f[1]);
+            }
             for (Long id : tanda) {
                 double[] a = suma.get(id);
                 if (a == null) { r.put(id, DeProduccion.VACIO); continue; }

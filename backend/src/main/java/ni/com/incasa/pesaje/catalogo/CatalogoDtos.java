@@ -22,12 +22,12 @@ public final class CatalogoDtos {
     }
 
     public record BasculaDto(Long id, String codigo, String marca, String modelo, String modeloCompleto,
-                             double capacidadKg, double divisionKg, Long areaId, String area) {
+                             double capacidadKg, double divisionKg, Long areaId, String area, String tipo, String unidad) {
         static BasculaDto de(Bascula b) {
             return new BasculaDto(b.getId(), b.getCodigo(), b.getMarca(), b.getModelo(), b.modeloCompleto(),
                     b.getCapacidadKg().doubleValue(), b.getDivisionKg().doubleValue(),
                     b.getArea() == null ? null : b.getArea().getId(),
-                    b.getArea() == null ? null : b.getArea().getNombre());
+                    b.getArea() == null ? null : b.getArea().getNombre(), "plataforma", "kg");
         }
     }
 

@@ -46,11 +46,15 @@ class ContratoApiTest {
 
     @Autowired WebApplicationContext contexto;
     @Autowired JdbcTemplate jdbc;
+    @org.springframework.test.context.bean.override.mockito.MockitoBean
+    ni.com.incasa.pesaje.bascula.PuertoSerie puertoSerie;
+    @Autowired ni.com.incasa.pesaje.bascula.ServicioSerie serie;
 
     MockMvc mvc;
 
     @BeforeEach
     void preparar() throws Exception {
+        serie.desconectar(); // Las pruebas nunca abren el puerto COM del equipo real.
         mvc = MockMvcBuilders.webAppContextSetup(contexto).build();
         if (propietario == null) {
             propietario = tokenDe(configurar("dueno", CODIGO_INSTALACION).andExpect(status().isCreated()));
@@ -327,6 +331,7 @@ class ContratoApiTest {
                 .andExpect(jsonPath("$.campos.tipo").exists());
 
         Map<String, Object> inestable = pesaje(prod, "ENTRADA", 2000.0, 10.0);
+        inestable.put("origenLectura", "conectada");
         inestable.put("estable", false);
         conToken(post("/api/pesajes"), op, inestable).andExpect(jsonPath("$.campos.estable").exists());
 
@@ -339,6 +344,42 @@ class ContratoApiTest {
 
         conToken(post("/api/pesajes"), op, pesaje(987654321L, "ENTRADA", 100.0, 0.0))
                 .andExpect(jsonPath("$.campos.produccionId").exists());
+    }
+
+    @Test
+    void capturaFisicaVerificadaYNoReutilizable() throws Exception {
+        long prod = abrirProduccion();
+        var cuerpo = pesaje(prod, "ENTRADA", 1.0, 0.0);
+        cuerpo.put("origenLectura", "conectada");
+        conToken(post("/api/pesajes"), propietario, cuerpo)
+                .andExpect(status().isUnprocessableContent()).andExpect(jsonPath("$.campos.lecturaId").exists());
+        org.springframework.test.util.ReflectionTestUtils.invokeMethod(serie, "recibir",
+                "ST,+2000.0,10.0,kg\r\n".getBytes(java.nio.charset.StandardCharsets.US_ASCII));
+        @SuppressWarnings("unchecked")
+        var lecturas = (java.util.Map<String, ni.com.incasa.pesaje.bascula.LecturaBascula>)
+                org.springframework.test.util.ReflectionTestUtils.getField(serie, "lecturas");
+        String id = lecturas.keySet().iterator().next();
+        conToken(post("/api/bascula/serie/capturar"), propietario, Map.of("lecturaId", id))
+                .andExpect(status().isOk()).andExpect(jsonPath("$.lectura.bruto").value(2000.0))
+                .andExpect(jsonPath("$.venceEn").exists());
+        cuerpo.put("lecturaId", id);
+        conToken(post("/api/pesajes"), propietario, cuerpo)
+                .andExpect(status().isCreated()).andExpect(jsonPath("$.pesoBruto").value(2000.0))
+                .andExpect(jsonPath("$.tara").value(10.0)).andExpect(jsonPath("$.lecturaId").value(id));
+        conToken(post("/api/pesajes"), propietario, cuerpo)
+                .andExpect(status().isUnprocessableContent()).andExpect(jsonPath("$.campos.lecturaId").exists());
+    }
+
+    @Test
+    void configuracionSerialExigePermisoYPersiste() throws Exception {
+        String op = tokenDe(login(crearUsuario(propietario, "OPERARIO"), CLAVE));
+        conToken(get("/api/bascula/serie"), op, null).andExpect(status().isForbidden());
+        var c = ni.com.incasa.pesaje.bascula.ConfiguracionSerie.inicial("COM99");
+        var mapa = new tools.jackson.databind.ObjectMapper().convertValue(c, Map.class);
+        conToken(put("/api/bascula/serie"), propietario, mapa).andExpect(status().isOk())
+                .andExpect(jsonPath("$.configuracion.puerto").value("COM99"));
+        assertThat(jdbc.queryForObject("SELECT configuracion FROM bascula_conexion WHERE id = 1", String.class)).contains("COM99");
+        conToken(post("/api/bascula/serie/desconectar"), propietario, null).andExpect(status().isOk());
     }
 
     @Test
@@ -695,6 +736,206 @@ class ContratoApiTest {
     }
 
     /* ====================================================================
+     *  KARDEX: catálogo, recorrido de una bobina, periodos e importación
+     * ==================================================================*/
+
+    private long area(String abreviatura) {
+        return jdbc.queryForObject("SELECT id FROM area WHERE abreviatura = ?", Long.class, abreviatura);
+    }
+
+    private long productoKardex(String idKardex) {
+        return jdbc.queryForObject("SELECT id FROM producto WHERE id_kardex = ?", Long.class, idKardex);
+    }
+
+    private static String certificadoUnico() {
+        return "T" + SEC.incrementAndGet() + (System.nanoTime() % 1_000_000);
+    }
+
+    private Map<String, Object> movimiento(String tipo, long producto, Long origen, Long destino, Double peso, String cert) {
+        Map<String, Object> m = new HashMap<>();
+        m.put("tipo", tipo);
+        m.put("fecha", LocalDate.now(ZoneId.of("America/Managua")).toString());
+        m.put("productoId", producto);
+        if (origen != null) m.put("origenId", origen);
+        if (destino != null) m.put("destinoId", destino);
+        if (peso != null) m.put("pesoKg", peso);
+        if (cert != null) m.put("certificado", cert);
+        return m;
+    }
+
+    /** Una entrada E desde planta exige turno (regla del KARDEX: TRE!E/F suman A y B). */
+    private static Map<String, Object> conTurno(Map<String, Object> m) {
+        m.put("turno", "A");
+        return m;
+    }
+
+    @Test
+    void kardexCatalogoSembradoDesdeElExcel() throws Exception {
+        conToken(get("/api/kardex/catalogo"), propietario, null)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.centros[*].abreviatura", hasItems("SEM", "TRE", "GAL", "DES", "PT", "IMP")))
+                .andExpect(jsonPath("$.centros[?(@.abreviatura == 'SEM')].clase", contains("BODEGA")))
+                .andExpect(jsonPath("$.productos[?(@.idKardex == 'TRE14')].codigoContable", contains("02-02-0052")))
+                .andExpect(jsonPath("$.maquinas[*].area", hasItem("TRE")))
+                .andExpect(jsonPath("$.unidades[?(@.codigo == 'qq')].factorKg", contains(45.36)))
+                .andExpect(jsonPath("$.configuracion.certificadoAutomatico").value(false));
+        assertThat(jdbc.queryForObject("SELECT COUNT(*) FROM producto_alias", Integer.class)).isGreaterThan(300);
+    }
+
+    @Test
+    void kardexRecorridoDeUnaBobinaSinPesajeNuevo() throws Exception {
+        long sem = area("SEM"), tre = area("TRE"), gal = area("GAL");
+        long tre14 = productoKardex("TRE14");
+        String cert = certificadoUnico();
+
+        // Entrada de producción: nace el certificado.
+        Map<String, Object> e = movimiento("E", tre14, tre, sem, 1500.0, cert);
+        e.put("turno", "A");
+        conToken(post("/api/kardex/movimientos"), propietario, e)
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.certificado").value(cert));
+        conToken(get("/api/kardex/certificados/numero/" + cert), propietario, null)
+                .andExpect(jsonPath("$.estado").value("EN_BODEGA"))
+                .andExpect(jsonPath("$.pesoKg").value(1500.0));
+
+        // El mismo número no nace dos veces.
+        conToken(post("/api/kardex/movimientos"), propietario, conTurno(movimiento("E", tre14, tre, sem, 900.0, cert)))
+                .andExpect(status().isUnprocessableContent())
+                .andExpect(jsonPath("$.campos.certificado").exists());
+
+        // Salida a galvanizado SIN peso: viaja con el peso certificado.
+        long salida = idDe(conToken(post("/api/kardex/movimientos"), propietario, movimiento("S", tre14, sem, gal, null, cert))
+                .andExpect(status().isCreated())
+                .andExpect(jsonPath("$.pesoKg").value(1500.0)));
+        conToken(get("/api/kardex/certificados/numero/" + cert), propietario, null)
+                .andExpect(jsonPath("$.estado").value("EN_PLANTA"));
+        conToken(post("/api/kardex/movimientos"), propietario, movimiento("S", tre14, sem, gal, null, cert))
+                .andExpect(status().isUnprocessableContent());
+
+        // No se anula la entrada mientras haya movimientos posteriores.
+        long entrada = jdbc.queryForObject("SELECT m.id FROM movimiento m JOIN certificado c ON c.id = m.certificado_id "
+                + "WHERE c.numero = ? AND m.tipo = 'E'", Long.class, cert);
+        conToken(delete("/api/kardex/movimientos/" + entrada).param("motivo", "prueba"), propietario, null)
+                .andExpect(status().isConflict());
+        conToken(delete("/api/kardex/movimientos/" + salida).param("motivo", "prueba"), propietario, null)
+                .andExpect(status().isNoContent());
+        conToken(get("/api/kardex/certificados/numero/" + cert), propietario, null)
+                .andExpect(jsonPath("$.estado").value("EN_BODEGA"))
+                .andExpect(jsonPath("$.movimientos.length()").value(2));
+
+        conToken(get("/api/kardex/existencias").param("bodegaId", String.valueOf(sem)), propietario, null)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.filas[?(@.productoId == " + tre14 + ")].certificados", hasItem(greaterThanOrEqualTo(1))));
+    }
+
+    @Test
+    void kardexSalidaSinCertificadoNoDejaLaBodegaEnNegativo() throws Exception {
+        long producto = productoKardex("VARCC4.886");
+        conToken(post("/api/kardex/movimientos"), propietario,
+                        new HashMap<>(Map.of("tipo", "S", "fecha", LocalDate.now(ZoneId.of("America/Managua")).toString(),
+                                "productoId", producto, "origenId", area("SEM"), "destinoId", area("VAR"),
+                                "pesoKg", 999999.0, "observaciones", "sin certificado")))
+                .andExpect(status().isUnprocessableContent())
+                .andExpect(jsonPath("$.campos.pesoKg").exists());
+        // Un tipo con origen equivocado se rechaza.
+        conToken(post("/api/kardex/movimientos"), propietario, movimiento("D", producto, area("SEM"), area("PT"), 10.0, null))
+                .andExpect(status().isUnprocessableContent())
+                .andExpect(jsonPath("$.campos.origenId").exists());
+    }
+
+    @Test
+    void kardexBorrarEntradaConsumidaNoDejaLaBodegaEnNegativo() throws Exception {
+        long sem = area("SEM"), tre = area("TRE"), gal = area("GAL");
+        long tre14 = productoKardex("TRE14");
+        // Peso enorme: ninguna otra prueba deja tanta existencia, así el saldo sin esta entrada sería negativo.
+        long entrada = idDe(conToken(post("/api/kardex/movimientos"), propietario,
+                conTurno(movimiento("E", tre14, tre, sem, 9_000_000.0, null)))
+                .andExpect(status().isCreated()));
+        Map<String, Object> s = movimiento("S", tre14, sem, gal, 9_000_000.0, null);
+        s.put("observaciones", "prueba de existencia");
+        long salida = idDe(conToken(post("/api/kardex/movimientos"), propietario, s).andExpect(status().isCreated()));
+
+        conToken(delete("/api/kardex/movimientos/" + entrada + "/eliminar"), propietario, null)
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.error").value("EXISTENCIA_INSUFICIENTE"));
+        // Borrando primero la salida, la entrada ya se puede borrar.
+        conToken(delete("/api/kardex/movimientos/" + salida + "/eliminar"), propietario, null).andExpect(status().is2xxSuccessful());
+        conToken(delete("/api/kardex/movimientos/" + entrada + "/eliminar"), propietario, null).andExpect(status().is2xxSuccessful());
+    }
+
+    @Test
+    void kardexNoSeCierraUnMesSiElAnteriorConMovimientosSigueAbierto() throws Exception {
+        Map<String, Object> m = movimiento("I", productoKardex("TRE14"), null, area("SEM"), 10.0, null);
+        m.put("fecha", "2019-03-10");
+        long id = idDe(conToken(post("/api/kardex/movimientos"), propietario, m).andExpect(status().isCreated()));
+        conToken(post("/api/kardex/periodos/cerrar"), propietario, Map.of("anio", 2019, "mes", 4))
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.error").value("PERIODO_ANTERIOR_ABIERTO"));
+        conToken(delete("/api/kardex/movimientos/" + id + "/eliminar"), propietario, null).andExpect(status().is2xxSuccessful());
+    }
+
+    @Test
+    void kardexPeriodoCerradoNoAdmiteMovimientos() throws Exception {
+        conToken(post("/api/kardex/periodos/cerrar"), propietario, Map.of("anio", 2020, "mes", 1))
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.estado").value("CERRADO"));
+        Map<String, Object> m = movimiento("I", productoKardex("TRE14"), null, area("SEM"), 10.0, null);
+        m.put("fecha", "2020-01-15");
+        conToken(post("/api/kardex/movimientos"), propietario, m)
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.error").value("PERIODO_CERRADO"));
+        conToken(post("/api/kardex/periodos/reabrir"), propietario, Map.of("anio", 2020, "mes", 1))
+                .andExpect(status().isUnprocessableContent());
+        conToken(post("/api/kardex/periodos/reabrir"), propietario, Map.of("anio", 2020, "mes", 1, "observaciones", "prueba"))
+                .andExpect(jsonPath("$.estado").value("ABIERTO"));
+    }
+
+    @Test
+    void kardexImportaLaHojaMovimientosUnaSolaVez() throws Exception {
+        String c1 = certificadoUnico(), c2 = certificadoUnico();
+        String csv = "Base,Origen,Bodega,Maq,Turn,Trans,Fecha,Peso (kg),Cert.\n"
+                + "TRE14,02,SEM,1,A,E,05/11/2026,1200," + c1 + "\n"
+                + "SEMTRE14,01,GAL,,,S,06/11/2026,1200," + c1 + "\n"
+                + "GALP10,05,SEM,,B,E,06/11/2026,2040," + c2 + "\n"
+                + "TREDOX,02,DES,,,E,06/11/2026,0,\n";
+        Map<String, Object> cuerpo = Map.of("archivo", "prueba-" + c1 + ".csv", "contenido", csv);
+        conToken(post("/api/kardex/importaciones/previsualizar"), propietario, cuerpo)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.validas").value(3))
+                .andExpect(jsonPath("$.conError").value(1))
+                .andExpect(jsonPath("$.certificadosNuevos").value(2))
+                .andExpect(jsonPath("$.guardado").value(false));
+        conToken(post("/api/kardex/importaciones"), propietario, cuerpo).andExpect(status().isConflict());
+        conToken(post("/api/kardex/importaciones").param("omitirErrores", "true"), propietario, cuerpo)
+                .andExpect(status().isOk())
+                .andExpect(jsonPath("$.guardado").value(true));
+        conToken(get("/api/kardex/certificados/numero/" + c1), propietario, null)
+                .andExpect(jsonPath("$.estado").value("EN_PLANTA"))
+                .andExpect(jsonPath("$.registro").value("IMPORTACION"));
+        conToken(post("/api/kardex/importaciones").param("omitirErrores", "true"), propietario, cuerpo)
+                .andExpect(status().isConflict())
+                .andExpect(jsonPath("$.error").value("IMPORTACION_REPETIDA"));
+    }
+
+    @Test
+    void kardexBobinaConsumidaPorCertificadoEsEntradaDeLaProduccion() throws Exception {
+        long sem = area("SEM"), tre = area("TRE"), gal = area("GAL");
+        long tre14 = productoKardex("TRE14");
+        String cert = certificadoUnico();
+        conToken(post("/api/kardex/movimientos"), propietario, conTurno(movimiento("E", tre14, tre, sem, 1000.0, cert)))
+                .andExpect(status().isCreated());
+        long prod = abrirProduccion();
+        Map<String, Object> s = movimiento("S", tre14, sem, gal, null, cert);
+        s.put("produccionId", prod);
+        conToken(post("/api/kardex/movimientos"), propietario, s).andExpect(status().isCreated());
+        conToken(get("/api/producciones/" + prod), propietario, null)
+                .andExpect(jsonPath("$.produccion.kgEntrada").value(1000.0))
+                .andExpect(jsonPath("$.produccion.bobinas", hasItem("Cert. " + cert)));
+        // Ya hay entrada: la salida se pesa sin haber pesado de nuevo la bobina.
+        conToken(post("/api/pesajes"), propietario, pesaje(prod, "SALIDA", 980.0, 0.0)).andExpect(status().isCreated());
+    }
+
+    /* ====================================================================
      *  Utilidades
      * ==================================================================*/
 
@@ -771,7 +1012,8 @@ class ContratoApiTest {
         m.put("tara", tara);
         m.put("unidad", "kg");
         m.put("estable", true);
-        m.put("origenLectura", "conectada");
+        // Las pruebas de negocio usan contingencia; las físicas exigen trama del adaptador de prueba.
+        m.put("origenLectura", "manual");
         return m;
     }
 

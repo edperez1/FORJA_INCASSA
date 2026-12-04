@@ -8,6 +8,10 @@
  *    vista-producciones.js  Producciones            (CONSULTAR)
  *    vista-historial.js     Historial de pesajes    (CONSULTAR)
  *    vista-reportes.js      Reportes gerenciales    (CONSULTAR)
+ *    vista-movimientos.js   KARDEX · movimientos     (CONSULTAR / REGISTRAR_MOVIMIENTOS)
+ *    vista-inventario.js    KARDEX · inventario      (CONSULTAR)
+ *    vista-kardex.js        KARDEX · reportes        (CONSULTAR)
+ *    vista-control.js       KARDEX · control         (CONSULTAR / GESTIONAR_INVENTARIO)
  *    vista-admin.js         Administración          (GESTIONAR_* / VER_AUDITORIA)
  *
  *  Ninguna llamada de red vive aquí: todo pasa por API.* (js/api.js).
@@ -35,6 +39,11 @@ import { VistaProducciones } from './vista-producciones.js';
 import { VistaHistorial } from './vista-historial.js';
 import { VistaReportes } from './vista-reportes.js';
 import { montarAdmin } from './vista-admin.js';
+import { VistaMovimientos } from './vista-movimientos.js';
+import { VistaInventario } from './vista-inventario.js';
+import { VistaKardex } from './vista-kardex.js';
+import { VistaControl } from './vista-control.js';
+import { catalogoKardex } from './kardex-comun.js';
 import {
   $, $$, aviso, miles, fechaHora, hora, iniciales, hoyISO, marcarCampos,
   iniciarTema, montarInterruptorTema, sesion, actualizarSesion, cerrarSesion, puede
@@ -43,6 +52,10 @@ import {
 const TITULOS = {
   pesaje: 'Pesaje en vivo',
   producciones: 'Producciones',
+  movimientos: 'KARDEX',
+  inventario: 'Inventario',
+  kardex: 'Reportes del KARDEX',
+  control: 'Control de inventario',
   historial: 'Historial de pesajes',
   reportes: 'Reportes gerenciales',
   admin: 'Administración',
@@ -75,6 +88,12 @@ const App = {
       aviso('No se pudo cargar el panel', error.message, 'error');
       return;
     }
+
+    // Configuración del KARDEX: la generación automática del certificado de
+    // pesaje se conserva pero, salvo que el backend la active, no se usa.
+    try {
+      Estado.kardex = (await catalogoKardex()).configuracion;
+    } catch { Estado.kardex = { certificadoAutomatico: false }; }
 
     this.aplicarPermisos();
     this.pintarUsuario();
@@ -128,7 +147,7 @@ const App = {
   /** ¿Puede este usuario abrir la vista? Mismo criterio que el menú. */
   permitida(vista) {
     const item = $(`.menu__item[data-vista="${vista}"]`);
-    return Boolean(item) && !item.hidden;
+    return Boolean(item) && !item.hidden && !item.hasAttribute('data-desactivado');
   },
 
   enrutar() {
@@ -148,7 +167,7 @@ const App = {
     let inicial = null;
     try { inicial = sessionStorage.getItem(CLAVE_VISTA); } catch { /* */ }
     if (!inicial || !this.permitida(inicial)) {
-      inicial = ['pesaje', 'producciones', 'admin', 'perfil'].find(v => this.permitida(v));
+      inicial = ['movimientos', 'pesaje', 'producciones', 'admin', 'perfil'].find(v => this.permitida(v));
     }
     this.ir(inicial);
   },
@@ -181,6 +200,10 @@ const App = {
         break;
       case 'producciones': VistaProducciones.alMostrar(); break;
       case 'historial':    VistaHistorial.alMostrar(); break;
+      case 'movimientos':  this.mostrarKardex(VistaMovimientos, 'movimientos'); break;
+      case 'inventario':   this.mostrarKardex(VistaInventario, 'inventario'); break;
+      case 'kardex':       this.mostrarKardex(VistaKardex, 'kardex'); break;
+      case 'control':      this.mostrarKardex(VistaControl, 'control'); break;
       case 'reportes':     VistaReportes.alMostrar(); break;
       case 'admin':
         montarAdmin($('#vista-admin'))
@@ -191,6 +214,12 @@ const App = {
         break;
       case 'perfil':       this.pintarPerfil(); break;
     }
+  },
+
+  /** Las vistas del KARDEX se montan la primera vez que se abren. */
+  mostrarKardex(vista, id) {
+    if (!vista.raiz) vista.montar($('#vista-' + id));
+    else vista.alMostrar();
   },
 
   cerrarMenuMovil() {

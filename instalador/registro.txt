@@ -1,0 +1,427 @@
+﻿JDK     : C:\Users\ervin\AppData\Local\Programs\Eclipse Adoptium\jdk-25.0.3.9-hotspot
+Maven   : C:\Users\ervin\AppData\Local\Programs\Apache\apache-maven-3.10.0\bin\mvn.cmd
+pnpm    : C:\Users\ervin\AppData\Local\pnpm\bin\pnpm.ps1
+java.exe : openjdk version "25.0.3" 2026-04-21 LTS
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:48 char:1
++ & "$env:JAVA_HOME\bin\java.exe" -version
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (openjdk version "25.0.3" 2026-04-21 LTS:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+OpenJDK Runtime Environment Temurin-25.0.3+9 (build 25.0.3+9-LTS)
+OpenJDK 64-Bit Server VM Temurin-25.0.3+9 (build 25.0.3+9-LTS, mixed mode, sharing)
+
+==> 1/5 Frontend (pnpm build:java)
+
+==> 2/5 Backend + pruebas (mvn package)
+
+==> 3/5 Icono
+
+==> 4/5 Aplicación con Java incluido (jpackage)
+   Portable: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\salida\INCASA-Portable-3.1.0.zip
+
+==> 5/5 Instalador
+Inno Setup 6 Command-Line Compiler
+Copyright (C) 1997-2026 Jordan Russell. All rights reserved.
+Portions Copyright (C) 2000-2026 Martijn Laan. All rights reserved.
+Portions Copyright (C) 2001-2004 Alex Yackimoff. All rights reserved.
+https://www.innosetup.com
+
+Compiler engine version: Inno Setup 6.7.3
+Non-commercial use only
+
+Preprocessing
+   Reading file: C:\Users\ervin\AppData\Local\Programs\Inno Setup 6\ISPPBuiltins.iss
+Parsing [Setup] section, line 8
+Parsing [Setup] section, line 9
+Parsing [Setup] section, line 10
+Parsing [Setup] section, line 11
+Parsing [Setup] section, line 12
+Parsing [Setup] section, line 13
+Parsing [Setup] section, line 14
+Parsing [Setup] section, line 15
+Parsing [Setup] section, line 16
+Parsing [Setup] section, line 17
+Parsing [Setup] section, line 18
+Parsing [Setup] section, line 19
+Parsing [Setup] section, line 20
+Parsing [Setup] section, line 21
+Parsing [Setup] section, line 22
+Reading file (WizardImageFile)
+Reading file (WizardSmallImageFile)
+Preparing Setup program executable
+   Verification successful
+   Updating icons (Setup.e32)
+   Updating version info (Setup.e32)
+Determining language code pages
+Parsing [Languages] section, line 25
+   Reading file: C:\Users\ervin\AppData\Local\Programs\Inno Setup 6\Languages\Spanish.isl
+   Messages in script file
+Reading default messages from Default.isl
+Parsing [Languages] section, line 25
+   Reading file: C:\Users\ervin\AppData\Local\Programs\Inno Setup 6\Languages\Spanish.isl
+Parsing [LangOptions], [Messages], and [CustomMessages] sections
+   Messages in script file
+Reading [Code] section
+Parsing [Tasks] section, line 28
+Parsing [Icons] section, line 34
+Parsing [Icons] section, line 35
+Parsing [Icons] section, line 36
+Parsing [Icons] section, line 37
+Parsing [Run] section, line 40
+Parsing [UninstallRun] section, line 43
+Parsing [Files] section, line 31
+Creating setup files
+   Verification successful
+   Updating icons (Setup.exe)
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\COMO-USAR-INCASA.txt
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\INCASA.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\app\.jpackage.xml
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\app\INCASA.cfg
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\app\pesaje-3.0.0.jar
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\release
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-console-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-console-l1-2-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-datetime-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-debug-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-errorhandling-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-fibers-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-fibers-l1-1-1.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-file-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-file-l1-2-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-file-l2-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-handle-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-heap-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-interlocked-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-kernel32-legacy-l1-1-1.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-libraryloader-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-localization-l1-2-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-memory-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-namedpipe-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-processenvironment-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-processthreads-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-processthreads-l1-1-1.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-profile-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-rtlsupport-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-string-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-synch-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-synch-l1-2-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-sysinfo-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-sysinfo-l1-2-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-timezone-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-core-util-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-conio-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-convert-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-environment-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-filesystem-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-heap-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-locale-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-math-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-multibyte-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-private-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-process-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-runtime-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-stdio-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-string-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-time-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\api-ms-win-crt-utility-l1-1-0.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\attach.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\awt.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\dt_shmem.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\dt_socket.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\extnet.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\fontmanager.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\freetype.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\instrument.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\j2gss.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\j2pcsc.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jaas.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jabswitch.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jaccessinspector.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jaccesswalker.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jar.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jarsigner.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\java.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\java.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\javaaccessbridge.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\javac.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\javadoc.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\javajpeg.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\javaw.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jawt.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jconsole.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jdb.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jdwp.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jfr.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jimage.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jli.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jrunscript.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jshell.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jsound.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jsvml.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\jwebserver.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\keytool.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\kinit.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\klist.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\ktab.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\lcms.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\management.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\management_agent.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\management_ext.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\mlib_image.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\msvcp140.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\net.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\nio.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\prefs.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\rmi.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\rmiregistry.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\serialver.exe
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\splashscreen.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\sspi_bridge.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\syslookup.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\ucrtbase.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\vcruntime140.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\vcruntime140_1.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\verify.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\w2k_lsa_auth.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\windowsaccessbridge-64.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\zip.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\bin\server\jvm.dll
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\jaxp-strict.properties.template
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\jaxp.properties
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\logging.properties
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\net.properties
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\sound.properties
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\management\jmxremote.access
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\management\jmxremote.password.template
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\management\management.properties
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\security\java.security
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\security\policy\README.txt
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\security\policy\limited\default_local.policy
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\security\policy\limited\default_US_export.policy
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\security\policy\limited\exempt_local.policy
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\security\policy\unlimited\default_local.policy
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\conf\security\policy\unlimited\default_US_export.policy
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\aes.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\c-libutl.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\cldr.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\icu.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\public_suffix.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\siphash.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\unicode.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\wepoll.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.base\zlib.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.compiler\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.compiler\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.compiler\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.datatransfer\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.datatransfer\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.datatransfer\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\colorimaging.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\freetype.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\giflib.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\harfbuzz.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\jpeg.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\lcms.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\libpng.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.desktop\mesa3d.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.instrument\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.instrument\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.instrument\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.logging\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.logging\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.logging\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.management\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.management\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.management\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.management.rmi\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.management.rmi\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.management.rmi\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.naming\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.naming\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.naming\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.net.http\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.net.http\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.net.http\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.prefs\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.prefs\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.prefs\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.rmi\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.rmi\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.rmi\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.scripting\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.scripting\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.scripting\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.security.jgss\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.security.jgss\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.security.jgss\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.security.sasl\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.security.sasl\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.security.sasl\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.smartcardio\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.smartcardio\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.smartcardio\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.sql\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.sql\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.sql\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.sql.rowset\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.sql.rowset\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.sql.rowset\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.transaction.xa\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.transaction.xa\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.transaction.xa\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\bcel.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\dom.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\jcup.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\schema10part1.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\schema10part2.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\xalan.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\xerces.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\xhtml10.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\xhtml10schema.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\xhtml11.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\xhtml11schema.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\xmlspec.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml\xmlxsd.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml.crypto\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml.crypto\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml.crypto\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\java.xml.crypto\santuario.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.accessibility\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.accessibility\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.accessibility\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.attach\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.attach\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.attach\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.compiler\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.compiler\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.compiler\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.dynalink\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.dynalink\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.dynalink\dynalink.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.dynalink\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.httpserver\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.httpserver\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.httpserver\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.incubator.vector\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.incubator.vector\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.incubator.vector\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.ed\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.ed\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.ed\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.jvmstat\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.jvmstat\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.jvmstat\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.le\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.le\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.le\jline.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.le\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.md\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.md\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.md\commonmark.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.md\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.opt\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.opt\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.opt\jopt-simple.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.internal.opt\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jartool\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jartool\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jartool\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.javadoc\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.javadoc\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.javadoc\dejavufonts.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.javadoc\highlightjs.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.javadoc\jquery.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.javadoc\jqueryUI.md
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.javadoc\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jconsole\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jconsole\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jconsole\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jdi\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jdi\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jdi\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jdwp.agent\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jdwp.agent\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jdwp.agent\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jfr\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jfr\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jfr\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jshell\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jshell\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jshell\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jsobject\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jsobject\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.jsobject\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management.agent\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management.agent\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management.agent\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management.jfr\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management.jfr\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.management.jfr\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.net\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.net\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.net\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.nio.mapmode\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.nio.mapmode\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.nio.mapmode\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.sctp\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.sctp\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.sctp\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.security.auth\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.security.auth\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.security.auth\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.security.jgss\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.security.jgss\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.security.jgss\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.unsupported\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.unsupported\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.unsupported\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.unsupported.desktop\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.unsupported.desktop\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.unsupported.desktop\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.xml.dom\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.xml.dom\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.xml.dom\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.zipfs\ADDITIONAL_LICENSE_INFO
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.zipfs\ASSEMBLY_EXCEPTION
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\legal\jdk.zipfs\LICENSE
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\classlist
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\ct.sym
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\fontconfig.bfc
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\fontconfig.properties.src
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\jawt.lib
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\jrt-fs.jar
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\jvm.cfg
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\jvm.lib
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\modules
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\psfont.properties.ja
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\psfontj2d.properties
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\tzdb.dat
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\tzmappings
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\jfr\default.jfc
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\jfr\profile.jfc
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\security\blocked.certs
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\security\cacerts
+   Compressing: C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\trabajo\imagen\INCASA\runtime\lib\security\public_suffix_list.dat
+   Compressing Setup program executable
+   Updating version info (Setup.exe)
+   Updating manifest (Setup.exe)
+
+
+Successful compile (155.000 sec). Resulting Setup program filename is:
+C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\salida\INCASA-Setup-3.1.0.exe
+
+==> Listo
+

@@ -18,6 +18,16 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 public class PesajeApplication {
 
     public static void main(String[] args) {
+        // Instalador de demostración (perfil «escritorio»): icono en la bandeja,
+        // una sola instancia y el navegador se abre solo. En planta no cambia nada.
+        if (Escritorio.activo()) {
+            if (Escritorio.yaEstaAbierto()) return;   // ya corría: sólo abre el navegador
+            Escritorio.mostrarIcono();
+            SpringApplication app = new SpringApplication(PesajeApplication.class);
+            app.setHeadless(false);                   // la bandeja necesita AWT
+            Escritorio.listo(app.run(args));
+            return;
+        }
         SpringApplication.run(PesajeApplication.class, args);
     }
 }

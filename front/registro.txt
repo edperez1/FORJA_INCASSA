@@ -1,0 +1,1144 @@
+﻿[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.21 kB Ôöé gzip:   2.92 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.47 kB Ôöé gzip:   7.65 kB
+../backend/src/main/resources/static/assets/acceso-Bg-CxTvO.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-Dfk3Q2RQ.css                                         36.34 kB Ôöé gzip:   7.20 kB
+../backend/src/main/resources/static/assets/panel-ooOH202t.css                                      38.93 kB Ôöé gzip:   8.22 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-DVsAXsoo.js                                       4.04 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-C8xGzWYe.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-NylgUB-9.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-Bc75h3cI.js                                      255.81 kB Ôöé gzip:  67.47 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DVMr3ypg.js                               439.48 kB Ôöé gzip: 142.52 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 651ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.21 kB Ôöé gzip:   2.92 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.47 kB Ôöé gzip:   7.65 kB
+../backend/src/main/resources/static/assets/acceso-Bg-CxTvO.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-Dfk3Q2RQ.css                                         36.34 kB Ôöé gzip:   7.20 kB
+../backend/src/main/resources/static/assets/panel-ooOH202t.css                                      38.93 kB Ôöé gzip:   8.22 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-DVsAXsoo.js                                       4.04 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-C8xGzWYe.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-NylgUB-9.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-Bc75h3cI.js                                      255.81 kB Ôöé gzip:  67.47 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DVMr3ypg.js                               439.48 kB Ôöé gzip: 142.52 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 346ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.21 kB Ôöé gzip:   2.92 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.47 kB Ôöé gzip:   7.65 kB
+../backend/src/main/resources/static/assets/acceso-Bg-CxTvO.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-Dfk3Q2RQ.css                                         36.34 kB Ôöé gzip:   7.20 kB
+../backend/src/main/resources/static/assets/panel-ooOH202t.css                                      38.93 kB Ôöé gzip:   8.22 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-DVsAXsoo.js                                       4.04 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-C8xGzWYe.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-NylgUB-9.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-Bc75h3cI.js                                      255.81 kB Ôöé gzip:  67.47 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DVMr3ypg.js                               439.48 kB Ôöé gzip: 142.52 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 311ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.21 kB Ôöé gzip:   2.92 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.47 kB Ôöé gzip:   7.65 kB
+../backend/src/main/resources/static/assets/acceso-Bg-CxTvO.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-Dfk3Q2RQ.css                                         36.34 kB Ôöé gzip:   7.20 kB
+../backend/src/main/resources/static/assets/panel-ooOH202t.css                                      38.93 kB Ôöé gzip:   8.22 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-DVsAXsoo.js                                       4.04 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-C8xGzWYe.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-NylgUB-9.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-Bc75h3cI.js                                      255.81 kB Ôöé gzip:  67.47 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DVMr3ypg.js                               439.48 kB Ôöé gzip: 142.52 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 339ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.21 kB Ôöé gzip:   2.92 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.47 kB Ôöé gzip:   7.65 kB
+../backend/src/main/resources/static/assets/acceso-DUAGkELm.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-y-WszZah.css                                         36.40 kB Ôöé gzip:   7.20 kB
+../backend/src/main/resources/static/assets/panel-zAWgSt4n.css                                      38.93 kB Ôöé gzip:   8.22 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-BGeB8AJw.js                                       4.04 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-DVTNE9ZT.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-DYsLg1u3.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-DQ66Zkty.js                                      255.81 kB Ôöé gzip:  67.47 kB
+../backend/src/main/resources/static/assets/reportes-pdf-BYl9M-Gy.js                               439.48 kB Ôöé gzip: 142.50 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 1.34s[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/index.html                                                      9.88 kB Ôöé gzip:   2.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.51 kB Ôöé gzip:   7.66 kB
+../backend/src/main/resources/static/assets/acceso-DUAGkELm.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-BQFWaU8j.css                                         36.40 kB Ôöé gzip:   7.21 kB
+../backend/src/main/resources/static/assets/panel-C0L00M2z.css                                      38.88 kB Ôöé gzip:   8.21 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-DXZoWfKV.js                                       4.04 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-pptFTTiK.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-m1ag-KWp.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-CFdbSDpz.js                                      255.81 kB Ôöé gzip:  67.48 kB
+../backend/src/main/resources/static/assets/reportes-pdf-Cw7h9GtU.js                               439.60 kB Ôöé gzip: 142.57 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 588ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/index.html                                                      9.88 kB Ôöé gzip:   2.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.51 kB Ôöé gzip:   7.66 kB
+../backend/src/main/resources/static/assets/acceso-DUAGkELm.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-BQFWaU8j.css                                         36.40 kB Ôöé gzip:   7.21 kB
+../backend/src/main/resources/static/assets/panel-C0L00M2z.css                                      38.88 kB Ôöé gzip:   8.21 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-DXZoWfKV.js                                       4.04 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-pptFTTiK.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-Cv1Eon8A.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-B7efzLnL.js                                      255.81 kB Ôöé gzip:  67.48 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DxQXVWuz.js                               439.62 kB Ôöé gzip: 142.58 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 559ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.06 kB Ôöé gzip:   2.95 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.50 kB Ôöé gzip:   7.66 kB
+../backend/src/main/resources/static/assets/acceso-DUAGkELm.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-BQFWaU8j.css                                         36.40 kB Ôöé gzip:   7.21 kB
+../backend/src/main/resources/static/assets/panel-C0L00M2z.css                                      38.88 kB Ôöé gzip:   8.21 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-BkrAlBil.js                                       4.02 kB Ôöé gzip:   1.83 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-pptFTTiK.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-Cv1Eon8A.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-B7efzLnL.js                                      255.81 kB Ôöé gzip:  67.48 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DxQXVWuz.js                               439.62 kB Ôöé gzip: 142.58 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 601ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.07 kB Ôöé gzip:   2.93 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.51 kB Ôöé gzip:   7.66 kB
+../backend/src/main/resources/static/assets/acceso-DUAGkELm.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-BQFWaU8j.css                                         36.40 kB Ôöé gzip:   7.21 kB
+../backend/src/main/resources/static/assets/panel-C0L00M2z.css                                      38.88 kB Ôöé gzip:   8.21 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-Dyx3FTbB.js                                       4.01 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-pptFTTiK.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-Cv1Eon8A.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-B7efzLnL.js                                      255.81 kB Ôöé gzip:  67.48 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DxQXVWuz.js                               439.62 kB Ôöé gzip: 142.58 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 566ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.06 kB Ôöé gzip:   2.92 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.51 kB Ôöé gzip:   7.66 kB
+../backend/src/main/resources/static/assets/acceso-DUAGkELm.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-BQFWaU8j.css                                         36.40 kB Ôöé gzip:   7.21 kB
+../backend/src/main/resources/static/assets/panel-C0L00M2z.css                                      38.88 kB Ôöé gzip:   8.21 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-Dyx3FTbB.js                                       4.01 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-pptFTTiK.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-Cv1Eon8A.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-B7efzLnL.js                                      255.81 kB Ôöé gzip:  67.48 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DxQXVWuz.js                               439.62 kB Ôöé gzip: 142.58 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 555ms[39m
+[36mvite v8.2.2 [32mbuilding client environment for production...[36m[39m
+transforming...
+Ô£ô 2050 modules transformed.
+rendering chunks...
+computing gzip size...
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-C8zxqsMH.woff        5.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-Bs14ezHR.woff        5.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-CtgKGIh5.woff      5.75 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BIfNGwUT.woff      5.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-500-normal-DZ4AoWbu.woff2       6.04 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-CsrJDWc5.woff     6.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-vietnamese-700-normal-apsD3J7v.woff2       6.06 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-CNlPk46_.woff     6.07 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DhIzd8Tb.woff     6.09 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-fK1oJ5dG.woff        6.39 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DgdngZtN.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-BEb3_waV.woff        6.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-500-normal-BqneJy0T.woff2     6.97 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-ext-700-normal-BDQ-w_bc.woff2     7.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Ael50iVv.woff          7.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-O_YjL27c.woff          7.27 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-500-normal-DjeaNLFD.woff2    7.52 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-700-normal-DYeBwlKR.woff2    7.63 kB
+../backend/src/main/resources/static/assets/barlow-condensed-vietnamese-600-normal-A5AYRdjN.woff2    7.69 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-400-normal-DG4YqDda.woff2       8.20 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-500-normal-e4dixQRQ.woff2       8.41 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-500-normal-Bq9vWWag.woff2         8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-vietnamese-600-normal-DpPYBSTl.woff2       8.46 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-cyrillic-700-normal-Bp80XfeI.woff2         8.67 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-D9ESIMu3.woff             8.76 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-CuWXN6rf.woff             9.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-D-CqTdkO.woff             9.22 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-400-normal-_efipK4i.woff2            9.94 kB
+../backend/src/main/resources/static/index.html                                                     10.06 kB Ôöé gzip:   2.92 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-Dsrv2Tcn.woff     10.28 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-600-normal-DzTrcv_p.woff2           10.36 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-greek-500-normal-JMMifIXV.woff2           10.37 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-DB5PtV2g.woff     10.59 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-Bz0x94Yp.woff     10.61 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Cwsjk1Jb.woff        11.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CZ70TYgx.woff        11.76 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-B1RE8WP7.woff     11.86 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-Clv9cIcR.woff     11.97 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-BIHFfxf0.woff     11.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-400-normal-g30qAdWV.woff2    12.14 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-600-normal-DUMzJB7m.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-ext-500-normal-Cs5J6C77.woff2    12.30 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-CB9ihrfo.woff            13.15 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-CNHXzs6v.woff            13.21 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-700-normal-Dhimjc7-.woff2       13.38 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-ext-500-normal-CAhNIIs5.woff2       13.43 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff         13.51 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff         13.85 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-BGq0mW3O.woff         13.88 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-500-normal-yA5ONLQ9.woff2    14.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-RBey6euL.woff        14.36 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-600-normal-18ESti3H.woff2    14.51 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-ext-700-normal-CwuXbfVR.woff2    14.64 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-D0aIdm-b.woff        14.73 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DIrixKbi.woff        14.77 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2        14.80 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-500-normal-DSY6xOcd.woff2           14.88 kB
+../backend/src/main/resources/static/assets/ibm-plex-mono-latin-700-normal-7sUh57Bg.woff2           14.90 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-500-normal-CocWQlwt.woff2        15.00 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-cyrillic-600-normal-71GNu3SW.woff2        15.04 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-400-normal-C5H60-Va.woff2       15.98 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-600-normal-DOrvGEcy.woff2       16.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-ext-500-normal-DakdToA3.woff2       16.45 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-HIEiP5Ov.woff         18.60 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-Dmwat-ge.woff         18.82 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-BFJEwTuo.woff         18.89 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-500-normal-BgYH2mbd.woff2        21.42 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CYLoc0-x.woff            22.10 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-600-normal-DepVgxBB.woff2        22.30 kB
+../backend/src/main/resources/static/assets/barlow-condensed-latin-700-normal-v1xN8_Wq.woff2        22.44 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-400-normal-CDDApCn2.woff2           22.58 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-Cu4Hd6ag.woff            23.87 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-BgVn5rGT.woff            23.91 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-500-normal-6ng42L7E.woff2           24.18 kB
+../backend/src/main/resources/static/assets/ibm-plex-sans-latin-600-normal-CuJfVYMP.woff2           24.25 kB
+../backend/src/main/resources/static/app.html                                                       39.51 kB Ôöé gzip:   7.66 kB
+../backend/src/main/resources/static/assets/acceso-DUAGkELm.css                                      4.32 kB Ôöé gzip:   1.48 kB
+../backend/src/main/resources/static/assets/ui-BQFWaU8j.css                                         36.40 kB Ôöé gzip:   7.21 kB
+../backend/src/main/resources/static/assets/panel-C0L00M2z.css                                      38.88 kB Ôöé gzip:   8.21 kB
+../backend/src/main/resources/static/assets/rolldown-runtime-hePW80VL.js                             0.71 kB Ôöé gzip:   0.42 kB
+../backend/src/main/resources/static/assets/acceso-Dyx3FTbB.js                                       4.01 kB Ôöé gzip:   1.82 kB
+../backend/src/main/resources/static/assets/purify.es-ChwZkWde.js                                   26.81 kB Ôöé gzip:  10.65 kB
+../backend/src/main/resources/static/assets/ui-pptFTTiK.js                                          30.10 kB Ôöé gzip:  10.08 kB
+../backend/src/main/resources/static/assets/index.es-Cv1Eon8A.js                                   151.44 kB Ôöé gzip:  48.92 kB
+../backend/src/main/resources/static/assets/html2canvas-DCcDvdvP.js                                199.50 kB Ôöé gzip:  46.77 kB
+../backend/src/main/resources/static/assets/panel-B7efzLnL.js                                      255.81 kB Ôöé gzip:  67.48 kB
+../backend/src/main/resources/static/assets/reportes-pdf-DxQXVWuz.js                               439.62 kB Ôöé gzip: 142.58 kB
+
+node : [33m[33m[INEFFECTIVE_DYNAMIC_IMPORT] [0mjs/kardex-modales.js is dynamically imported by 
+js/produccion-modales.js but also statically imported by js/vista-inventario.js, js/vista-kardex.js, 
+js/vista-movimientos.js, dynamic import will not move module into another chunk.
+At C:\lokito\Forja\FORJA_INCASSA\FORJA_INCASSA\instalador\crear-instalador.ps1:58 char:11
++   $null | node $vite build --outDir ..\backend\src\main\resources\sta ...
++           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([33m[33m[INEF... another chunk.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+[39m
+[32mÔ£ô built in 590ms[39m
